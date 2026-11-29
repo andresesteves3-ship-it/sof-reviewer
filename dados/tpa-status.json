@@ -1,13 +1,13 @@
 {
  "ok": true,
  "erro": "",
- "atualizado": "2026-11-29T07:12:53.606Z",
- "ultimoSucesso": "2026-11-29T07:12:53.606Z",
+ "atualizado": "2026-11-29T07:58:59.325Z",
+ "ultimoSucesso": "2026-11-29T07:58:59.325Z",
  "dias": [
   {
    "data": "29/11/2026",
    "reqs": 5,
-   "escaladas": 0
+   "escaladas": 2
   },
   {
    "data": "30/11/2026",
@@ -15,9 +15,45 @@
    "escaladas": 0
   }
  ],
- "da9": [],
- "novos": 0,
- "total": 548,
- "diag": {},
+ "da9": [
+  {
+   "req": "25053642-1",
+   "data": "29/11/2026",
+   "n": 14,
+   "erro": "",
+   "aviso": ""
+  },
+  {
+   "req": "25053644-1",
+   "data": "29/11/2026",
+   "n": 5,
+   "erro": "",
+   "aviso": ""
+  }
+ ],
+ "novos": 2,
+ "total": 550,
+ "diag": {
+  "da9": [
+   {
+    "tag": "A",
+    "id": "",
+    "name": "",
+    "val": "",
+    "tit": "Gera DA9 da Requisição Selecionada (Exce",
+    "vis": false,
+    "on": "return SubmitClickConfirm('IWIMAGE5','', true, '');"
+   },
+   {
+    "tag": "IMG",
+    "id": "IWIMAGE5",
+    "name": "IWIMAGE5",
+    "val": "",
+    "tit": "Gera DA9 da Requisição Selecionada (Exce",
+    "vis": true,
+    "on": ""
+   }
+  ]
+ },
  "falhasSeguidas": 0
 }
