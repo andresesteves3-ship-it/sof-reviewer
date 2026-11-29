@@ -1,4 +1,4 @@
 {
- "v": "0.187.2",
- "resumo": "Alerta do DA9 na linha inteira, cancelar registro da reoferta e período sem quebra."
+ "v": "0.187.3",
+ "resumo": "Operação: período 01x07 no dia certo quando a planilha põe a data na linha 07:00."
 }
