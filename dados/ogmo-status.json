@@ -1,8 +1,8 @@
 {
  "ok": true,
  "erro": "",
- "atualizado": "2026-11-29T19:30:55.237Z",
- "ultimoSucesso": "2026-11-29T19:30:55.237Z",
+ "atualizado": "2026-11-29T19:41:21.539Z",
+ "ultimoSucesso": "2026-11-29T19:41:21.539Z",
  "total": 25,
  "dias": [
   {
@@ -29,7 +29,7 @@
   "equipesLidas": 14,
   "canceladasPuladas": 1,
   "canceladasLidas": 0,
-  "semAtualizar": 2,
+  "semAtualizar": 1,
   "ontemRepetido": 1,
   "quemPediu": {
    "lidas": 0,
@@ -45,22 +45,14 @@
  },
  "tempos": {
   "visualizar": 0,
-  "login": 9467,
+  "login": 10229,
   "dias": {
-   "29/11/2026": 5782,
-   "30/11/2026": 333379,
+   "29/11/2026": 6223,
+   "30/11/2026": 244242,
    "28/11/2026": 0
   },
-  "total": 348680
+  "total": 260730
  },
  "pdfsSeparados": true,
- "falhasSeguidas": 0,
- "pdfs": {
-  "em": "2026-11-29T19:40:10.963Z",
-  "ms": 157384,
-  "feitos": 8,
-  "erros": 3,
-  "faltam": 0
- },
- "pdfsEm": "2026-11-29T19:40:10.963Z"
+ "falhasSeguidas": 0
 }
