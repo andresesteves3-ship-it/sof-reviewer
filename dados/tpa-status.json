@@ -1,8 +1,8 @@
 {
  "ok": true,
  "erro": "",
- "atualizado": "2026-11-29T20:00:46.343Z",
- "ultimoSucesso": "2026-11-29T20:00:46.343Z",
+ "atualizado": "2026-11-29T23:00:55.935Z",
+ "ultimoSucesso": "2026-11-29T23:00:55.935Z",
  "dias": [
   {
    "data": "29/11/2026",
@@ -11,7 +11,8 @@
   },
   {
    "data": "30/11/2026",
-   "erro": "O site do OGMO deu \"500 - Erro de servidor interno\" (tela de requisições)."
+   "reqs": 13,
+   "escaladas": 0
   }
  ],
  "da9": [],
