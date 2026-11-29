@@ -1,15 +1,15 @@
 {
  "ok": true,
  "erro": "",
- "atualizado": "2026-11-29T05:00:50.281Z",
- "ultimoSucesso": "2026-11-29T05:00:50.281Z",
+ "atualizado": "2026-11-29T11:00:50.441Z",
+ "ultimoSucesso": "2026-11-29T11:00:50.441Z",
  "diag": {
   "cartoes": 3,
-  "comPrevisao": 3,
+  "comPrevisao": 2,
   "amostra": [
    "BBG MASTER | TÉRMINO PREVISTO / 1 dez / no ritmo real 16 jan / 14,4 dias após o prazo",
    "BRIGHTON | TÉRMINO PREVISTO / 29 nov / no ritmo real 29 nov / dentro do prazo",
-   "HAPPY DELTA1 | TÉRMINO PREVISTO / — / no ritmo real 28 nov / PRANCHA T/DIA"
+   "HAPPY DELTA | TÉRMINO PREVISTO / — / no ritmo real — / operação concluída"
   ]
  },
  "falhasSeguidas": 0
