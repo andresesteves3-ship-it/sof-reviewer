@@ -1,12 +1,12 @@
 {
  "ok": true,
  "erro": "",
- "atualizado": "2026-12-01T11:10:19.610Z",
- "ultimoSucesso": "2026-12-01T11:10:19.610Z",
+ "atualizado": "2026-12-01T11:43:55.405Z",
+ "ultimoSucesso": "2026-12-01T11:43:55.405Z",
  "dias": [
   {
    "data": "01/12/2026",
-   "reqs": 8,
+   "reqs": 9,
    "escaladas": 4
   },
   {
