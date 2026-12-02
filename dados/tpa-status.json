@@ -1,38 +1,38 @@
 {
  "ok": true,
  "erro": "",
- "atualizado": "2026-12-02T14:00:53.007Z",
- "ultimoSucesso": "2026-12-02T14:00:53.007Z",
+ "atualizado": "2026-12-02T20:01:04.090Z",
+ "ultimoSucesso": "2026-12-02T20:01:04.090Z",
  "dias": [
   {
    "data": "02/12/2026",
-   "reqs": 4,
-   "escaladas": 4
+   "reqs": 8,
+   "escaladas": 6
   },
   {
    "data": "03/12/2026",
-   "reqs": 0,
+   "reqs": 2,
    "escaladas": 0
   }
  ],
  "da9": [
   {
-   "req": "25053677-1",
+   "req": "25053679-1",
    "data": "02/12/2026",
    "n": 11,
    "erro": "",
    "aviso": ""
   },
   {
-   "req": "25053678-1",
+   "req": "25053680-1",
    "data": "02/12/2026",
    "n": 1,
    "erro": "",
    "aviso": ""
   }
  ],
- "novos": 0,
- "total": 568,
+ "novos": 2,
+ "total": 570,
  "diag": {
   "da9": [
    {
