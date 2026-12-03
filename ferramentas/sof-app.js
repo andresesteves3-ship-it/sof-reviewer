@@ -716,6 +716,28 @@ function checkGangs(errors){
   });
 }
 
+// v0.192.2: linha com volumes precisa ter peso (e Period Total com volumes não pode ficar com peso 0)
+function checkVolSemPeso(out){
+  if(!colInfo||colInfo.w===undefined)return;
+  const key=colInfo.vol!==undefined?'vol':(colInfo.t!==undefined?'t':null); if(!key)return;
+  const nm=key==='vol'?'volumes':'carretas', semW=r=>r.w===null||Math.abs(r.w)<1e-9, hr=r=>{const v=r.values||[];return (v[3]||'')+(v[4]?'–'+v[4]:'')};
+  rows.forEach(r=>{
+    if(r.isGrandTotal||!inTable(r))return;
+    const q=r[key];if(!(q>0)||!semW(r))return;
+    if(r.isPeriodTotal){out.push(issue('Period Total com '+nm+' e sem peso',[['Linha',ond(r.sheet,r.row)],['Data',r.operationalDate||'—'],[key==='vol'?'Volumes':'Carretas',fmtN(q)],['Peso',r.w===null?'vazio':'0,000']],
+      'O período tem produção, então o peso não pode ficar zerado. Preencha o peso das linhas de produção e confira a fórmula do total.','ALTO',{k:'ptsw',t:'Period Total com '+nm+' e sem peso',c:['Linha','Data','Qtd.','Peso'],v:[ond(r.sheet,r.row),r.operationalDate||'—',fmtN(q),r.w===null?'vazio':'0,000']}));return}
+    out.push(issue('Linha com '+nm+' e sem peso',[['Linha',ond(r.sheet,r.row)],['Data',r.operationalDate||'—'],['Horário',hr(r)||'—'],['Terno',r.gang||'—'],['Porão',r.hold||'—'],[key==='vol'?'Volumes':'Carretas',fmtN(q)]],
+      'Toda linha com produção precisa do peso. Preencha o peso (ou confira se a quantidade está na linha certa).','ALTO',{k:'lsw',t:'Linhas com '+nm+' e sem peso',c:['Linha','Data','Horário','Terno','Porão','Qtd.'],v:[ond(r.sheet,r.row),r.operationalDate||'—',hr(r)||'—',r.gang||'—',r.hold||'—',fmtN(q)]}));
+  });
+  /* inverso (aviso): linha de carga/descarga com peso e sem quantidade */
+  if(key==='vol')rows.forEach(r=>{
+    if(r.isPeriodTotal||r.isGrandTotal||!inTable(r))return;
+    if(!(r.w>0)||(r.vol!==null&&r.vol!==0))return;if(!/loading|discharg/i.test(rowText(r)))return;
+    out.push(issue('Linha com peso e sem volumes',[['Linha',ond(r.sheet,r.row)],['Data',r.operationalDate||'—'],['Horário',hr(r)||'—'],['Peso',fmtN(r.w)]],
+      'Confira se faltou a quantidade. Alguns navios não contam volumes; nesse caso, ignore.','ATENÇÃO',{k:'wsv',t:'Linhas com peso e sem volumes',c:['Linha','Data','Horário','Peso'],v:[ond(r.sheet,r.row),r.operationalDate||'—',hr(r)||'—',fmtN(r.w)]}));
+  });
+}
+
 // 3) Volumes com casas decimais (volume deve ser número inteiro)
 function checkFractionalVolumes(out){
   if(!colInfo)return;
@@ -1272,6 +1294,7 @@ function analyzeCore(opts){
   const volRaw=[], pesoRaw=[];
   safe('Somatórias de volumes e peso',()=>checkVW(volRaw,pesoRaw));
   safe('Volumes com casas decimais',()=>checkFractionalVolumes(volRaw));
+  safe('Volumes sem peso',()=>checkVolSemPeso(pesoRaw));
   const cl=safe('Pendências',()=>buildChecklist(),{ok:[],wait:[],pend:[]});
   lastRaw={anom:failIssues().concat(errors,alerts),eng:english.slice(),vol:volRaw,peso:pesoRaw,plano:planoRaw,pend:cl.pend,cl};
   loadIgn(); migraIgn(lastRaw.anom.concat(lastRaw.eng,lastRaw.vol,lastRaw.peso,lastRaw.plano,lastRaw.pend));
