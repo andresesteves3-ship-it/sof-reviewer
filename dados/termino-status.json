@@ -1,14 +1,13 @@
 {
  "ok": true,
  "erro": "",
- "atualizado": "2026-12-03T17:01:03.620Z",
- "ultimoSucesso": "2026-12-03T17:01:03.620Z",
+ "atualizado": "2026-12-03T23:00:54.257Z",
+ "ultimoSucesso": "2026-12-03T23:00:54.257Z",
  "diag": {
-  "cartoes": 2,
-  "comPrevisao": 2,
+  "cartoes": 1,
+  "comPrevisao": 1,
   "amostra": [
-   "BBG MASTER | TÉRMINO PREVISTO / 3 dez / no ritmo real 5 dez / 17,1 dias após o prazo",
-   "BRIGHTON | TÉRMINO PREVISTO / 30 nov / no ritmo real 30 nov / 1,0 dia após o prazo"
+   "BBG MASTER | TÉRMINO PREVISTO / 4 dez / no ritmo real 5 dez / 17,3 dias após o prazo"
   ]
  },
  "falhasSeguidas": 0
