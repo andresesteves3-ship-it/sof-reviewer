@@ -716,6 +716,27 @@ function checkGangs(errors){
   });
 }
 
+// v0.195.0: remarks — numeração em sequência e Letters of Protest citadas x item final
+function checkRemarks(out){
+  if(!workbook||!rows.length)return;const nm=rows[0].sheet,ws=workbook.Sheets[nm];if(!ws||!ws['!ref'])return;
+  const rg=XLSX.utils.decode_range(ws['!ref']);let r0=-1;const txt=[];
+  for(let r=rg.s.r;r<=rg.e.r;r++){const c=ws[XLSX.utils.encode_cell({r,c:1})],v=String(c&&c.v!=null?c.v:'').trim();if(r0<0){if(/remarks/i.test(v)){r0=r;const t=v.replace(/^.*?remarks\s*:?\s*/i,'');if(t)txt.push(t)}continue}if(/signature/i.test(v))break;if(v)txt.push(v)}
+  if(r0<0)return;const all=txt.join(' ').replace(/\s+/g,' ').trim();if(!all)return;
+  const nums=[],re1=/(?:^|\s)(\d{1,2})\)\s/g;let m;while((m=re1.exec(all)))nums.push(+m[1]);
+  const lin='Linha '+(r0+1);
+  const salto=nums.findIndex((n,i)=>n!==i+1);
+  if(nums.length&&salto>=0)out.push(issue('Remarks com numeração fora de sequência',[['Linha',ond(nm,r0+1)],['Números encontrados',nums.join(', ')],['Esperado',nums.map((_,i)=>i+1).join(', ')]],'Renumere os remarks em sequência (1), 2), 3)…).','ATENÇÃO'));
+  const P=all.split(/(?:^|\s)(?=\d{1,2}\)\s)/),fim=P.find(x=>/statement of facts is only valid with letters? of protest/i.test(x));
+  const cit=new Set(),rx=/letters?\s+of\s+protest\s*(?:no\.?|n[ºo°]\.?|number)?\s*(\d{1,3})/ig;
+  P.filter(x=>x!==fim).forEach(x=>{let q;rx.lastIndex=0;while((q=rx.exec(x)))cit.add(('0'+q[1]).slice(-2))});
+  if(!cit.size&&!fim)return;
+  const fl=new Set();if(fim)(fim.match(/\d{1,3}/g)||[]).filter(n=>!/^\d\)$/.test(n)).forEach(n=>fl.add(('0'+n).slice(-2)));
+  if(fim){const nr=(fim.match(/^\s*(\d{1,2})\)/)||[])[1];if(nr)fl.delete(('0'+nr).slice(-2))}
+  const falta=[...cit].filter(n=>!fl.has(n)),sobra=[...fl].filter(n=>!cit.has(n));
+  if(cit.size&&!fim)out.push(issue('Remarks citam Letter of Protest sem o item final',[['Linha',ond(nm,r0+1)],['LOPs citadas',[...cit].sort().join(', ')]],'Inclua o item "This Statement of Facts is only valid with Letters of Protest … attached."','ATENÇÃO'));
+  else if(falta.length||sobra.length)out.push(issue('Letters of Protest do item final não batem com as citadas',[['Linha',ond(nm,r0+1)],['Citadas nos remarks',[...cit].sort().join(', ')||'—'],['No item final',[...fl].sort().join(', ')||'—']],'Confira os números das Letters of Protest no último remark.','ATENÇÃO'));
+}
+
 // v0.192.2: linha com volumes precisa ter peso (e Period Total com volumes não pode ficar com peso 0)
 function checkVolSemPeso(out){
   if(!colInfo||colInfo.w===undefined)return;
@@ -1295,6 +1316,7 @@ function analyzeCore(opts){
   safe('Somatórias de volumes e peso',()=>checkVW(volRaw,pesoRaw));
   safe('Volumes com casas decimais',()=>checkFractionalVolumes(volRaw));
   safe('Volumes sem peso',()=>checkVolSemPeso(pesoRaw));
+  safe('Remarks',()=>checkRemarks(alerts));
   const cl=safe('Pendências',()=>buildChecklist(),{ok:[],wait:[],pend:[]});
   lastRaw={anom:failIssues().concat(errors,alerts),eng:english.slice(),vol:volRaw,peso:pesoRaw,plano:planoRaw,pend:cl.pend,cl};
   loadIgn(); migraIgn(lastRaw.anom.concat(lastRaw.eng,lastRaw.vol,lastRaw.peso,lastRaw.plano,lastRaw.pend));
