@@ -1,13 +1,13 @@
 {
  "ok": true,
  "erro": "",
- "atualizado": "2026-12-03T23:00:54.257Z",
- "ultimoSucesso": "2026-12-03T23:00:54.257Z",
+ "atualizado": "2026-12-04T05:00:56.128Z",
+ "ultimoSucesso": "2026-12-04T05:00:56.128Z",
  "diag": {
   "cartoes": 1,
   "comPrevisao": 1,
   "amostra": [
-   "BBG MASTER | TÉRMINO PREVISTO / 4 dez / no ritmo real 5 dez / 17,3 dias após o prazo"
+   "BBG MASTER | TÉRMINO PREVISTO / 4 dez / no ritmo real 4 dez / 17,4 dias após o prazo"
   ]
  },
  "falhasSeguidas": 0
