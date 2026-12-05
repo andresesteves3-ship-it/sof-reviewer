@@ -1,8 +1,8 @@
 {
  "ok": true,
  "erro": "",
- "atualizado": "2026-12-05T17:04:51.908Z",
- "ultimoSucesso": "2026-12-05T17:04:51.908Z",
+ "atualizado": "2026-12-05T20:00:53.743Z",
+ "ultimoSucesso": "2026-12-05T20:00:53.743Z",
  "dias": [
   {
    "data": "05/12/2026",
@@ -11,8 +11,7 @@
   },
   {
    "data": "06/12/2026",
-   "reqs": 0,
-   "escaladas": 0
+   "erro": "O site do OGMO devolveu uma página em branco (tela de requisições)."
   }
  ],
  "da9": [],
