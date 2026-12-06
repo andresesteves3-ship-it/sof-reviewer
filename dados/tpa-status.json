@@ -1,8 +1,8 @@
 {
  "ok": true,
  "erro": "",
- "atualizado": "2026-12-06T14:00:55.329Z",
- "ultimoSucesso": "2026-12-06T14:00:55.329Z",
+ "atualizado": "2026-12-06T16:34:27.700Z",
+ "ultimoSucesso": "2026-12-06T16:34:27.700Z",
  "dias": [
   {
    "data": "06/12/2026",
@@ -31,7 +31,7 @@
    "aviso": ""
   }
  ],
- "novos": 1,
+ "novos": 0,
  "total": 579,
  "diag": {
   "da9": [
