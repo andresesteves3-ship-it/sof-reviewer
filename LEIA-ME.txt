@@ -1710,3 +1710,488 @@ Subir: index.html, sw.js, versao.json
 - Agora no meu turno e sino: aviso "SOF com itens a confirmar ou ocorrências do Revisor" (tipo sof).
 - Como usar: guia novo "Operação: produção, estiva e Comercial" (5 passos) e "SOF: Maker e Revisor" (4 passos do Maker + Revisor). "Como usar esta tela" da Operação abre o guia.
 Subir: index.html, sw.js, versao.json, ferramentas/cais.js, ferramentas/ajuda/op-1.webp a op-5.webp, ferramentas/ajuda/sofmk-1.webp a sofmk-4.webp
+
+=== Versão 0.157.1 ===
+- Dobra parada conta só dias úteis: dbUteisMs soma o tempo em dias de semana sem feriado nem ponto facultativo (feriadoRJ). Vale para a etiqueta, a faixa Reforçar, o sino, o Resumo e a Liderança.
+- Prazo em /painel/config/dbPrazo {n,por,em} (1 a 3; padrão 2). Select "Parada depois de" no cartão das dobras, só para a Liderança.
+Subir: index.html, sw.js, versao.json
+
+=== Versão 0.158.0 ===
+- Baía 3D (ferramentas/baia3d.js, Three.js r128 local; motor do cais 3D do Início). window.Baia3D.montar({palco,cabs:BY_CAB,verm,clique,movido}). Sem WebGL ou com falha (15 s): mapa 2D de antes.
+- Posição: correção (/painel/baia/pos) > inspeção > tabela de berços (/painel/baia/bercos {l:[{k,ini,fim}],esp}) pelo destino da Praticagem ou LOCAL do Line Up; tamanho pelo LOA (nova coluna lida do Line Up).
+- Indicadores (#byKpi), ficha do navio (produção da aba Operação, ternos, manobra, escala da Área, pendências), linha do tempo 0–48 h (#byTl, berço disputado), arrastar no mapa, modo TV.
+- Início: o cais 3D saiu (caisLigado() = false); fica a grade de cartões.
+Subir: index.html, sw.js, versao.json, ferramentas/baia3d.js
+
+=== Versão 0.159.0 ===
+- SOF por cliente (navios BBC). /painel/sofm/<k>/cli {on, lotes:{id:{cod,desc,cli,o}}}. Linha: r.lt (ou o código da carga na descrição).
+- O que se edita é o SOF Total Operation (Client = TOTAL OPERATION; Cargo description = "CÓDIGO // descrição; …"). O SOF de cada cliente é gerado na exportação (smDocCliente): começa na chegada; carga de outro cliente (e as paradas entre cargas de outros clientes) vira "Discharging another customer's cargo."; termina na última carga do cliente + "Discharging operation completed."; Commenced/Completed pela 1ª e última carga dele.
+- Conferir e exportar: soma dos clientes × total, PDF/Excel de cada SOF; exportar Excel "Todos". Importar a planilha de um cliente lê só as cargas dele.
+Subir: index.html, sw.js, versao.json
+
+=== Versão 0.159.1 ===
+- "NOME (NAVIO)" = balsa + navio-mãe (bmParte). frenteDaReqInfo: navio só casa com navio (nome sem espaços); balsa casa pelo navio-mãe (uma balsa aberta = ela; várias = nome da balsa sem "BALSA" e sem espaços; senão não marca e diz o motivo). ENLONAMENTO fica de fora.
+- Usado na marcação automática (frentePorNavio), no aviso/prazo de requisição (reqProx), no Início e na passagem (reqEhDaFrente). Requisições: ".rq-semf" mostra por que não marcou.
+Subir: index.html, sw.js, versao.json
+
+=== Versão 0.160.0 ===
+- Equipe › Acompanhamento (eqRenderAc): rotinas devidas por plantão (rotDList dos navios do dia × 2 períodos + 3 administrativas, dividido por quem estava escalado), feitas no plantão, extras (fora do plantão), fiz por colegas (reg.u) / colegas por mim, requisições feitas (células de estiva) e % da equipe, navios finalizados (u_envdoc.ass), Plano B dia + extra (planob/pbadm marcado fora de 07–19). Botão Números / %. Saíram "Passagens com pendência" e "Req. no prazo".
+- u_envdoc: ao marcar (ou "Feito por outra pessoa") abre "Quem assinou os documentos?" (envAssAbre) → marca.ass. Navios com envdoc sem nome (até 120 dias) aparecem em #rtAssBox nas Rotinas.
+Subir: index.html, sw.js, versao.json
+
+=== Versão 0.160.1 ===
+- Acompanhamento: títulos curtos (explicação no title), sem subtítulos; tabela .eq-ac compacta em .eq-acw; nota dentro de <details> "Como cada número é calculado".
+Subir: index.html, sw.js, versao.json
+
+=== Versão 0.161.0 ===
+- Anomalias: /painel/anom/<id> {fid,key,rot,area,dia,per,quem,qu,grav,mot,trat,st,reg,trt,ci,des,dec,canc,ret,avulsa,h}. Situação: aberta → tratada → ciente | desacordo → mantida | retirada | (devolvida = tratada de novo, ret+1). cancelada e retirada saem do indicador.
+- Liderança: botão direito numa célula marcada (navio ou administrativa) → "Sinalizar anomalia" (rtMenuExtra, ação mx 'anom'). Gravidade (Crítico, Grave, Alto, Baixo, Sem impacto), motivo e tratamento; "Tratada" só com os dois preenchidos. Área vem da rotina (AN_RID).
+- Equipe › Anomalias (#eqAnom): contagem por gravidade, "Pendentes de decisão" (Manter / Aceitar o desacordo / Devolver com retificação), lista com filtros, Editar, Cancelar (com motivo), Tratado, Histórico, + Anomalia avulsa. Separa Sala e Área (anDoAmb).
+- Assistente: aviso fixo no Início e nas Rotinas + sino até dar Ciente ou Desacordo (com motivo). Liderança recebe no sino os desacordos.
+- Acompanhamento: coluna Anomalias (total do mês + bolinhas por gravidade).
+Subir: index.html, sw.js, versao.json
+
+=== Versão 0.162.0 ===
+- Equipe › Evolução (#eqEvo, só Liderança): evCalc(mm) usa EQ.acD (mesmo cálculo do Acompanhamento). Pontos = tarefas × pesos (/painel/config/pesos; padrão PES_PAD) + 50% nas extras. Índice Geral = Produção 60% (pontos/dia ÷ maior da equipe) + Cumprimento 25% (feitas no plantão ÷ devidas) + Qualidade 15% (100 − descontos de anomalias e não feitos sem contestação). Categoria: ±10% da média.
+- Cartões com gráfico em linha (assistente × média tracejada, 6 meses), chips do que puxou, Destaques do mês, detalhe dos pontos (clique no cartão), Pesos dos pontos.
+- Fechar o mês: /painel/indice/<AAAA-MM> {em,por,media,pes,l:{k:{nome,ig,p,c,q,cat,dt,pts,pd,ch,n}}} + PDF (janela de impressão) ou Excel (ExcelJS).
+- Meu perfil › Minha evolução (#pfEvo): só assistente da Sala, só com mês fechado, sem pontos e sem nomes.
+Subir: index.html, sw.js, versao.json
+
+=== Versão 0.162.1 ===
+- Correção do Acompanhamento/Evolução: rotinas devidas iam para o plantão do período da célula. Agora vão para o plantão responsável (tsTurno do momento devido): fechamento (ROT_POS) do período P = plantão do período seguinte; estiva = plantão do prazoReq; demais = plantão do período; administrativas = plantão. "Feita no plantão" = x.em dentro de um plantão em que a pessoa estava escalada (antes era o período da chave).
+Subir: index.html, sw.js, versao.json
+
+=== Versão 0.162.2 ===
+- Plano B no Acompanhamento/Evolução: 1 por registro em /solic/planob/<dia> (última versão; r.u ou r.por), mês por r.em; pbD = enviado num plantão da pessoa (tsTurno + escT), pbX = fora. Células _planob_/_pbadm_ ignoradas nas rotinas (devidas e feitas). eqAcCarrega carrega solic/planob desde o mês. PES_PAD.pb = 5.
+Subir: index.html, sw.js, versao.json
+
+=== Versão 0.162.3 ===
+- Evolução: evPdf refeito (A4 retrato; KPIs, classificação com barras, destaques, cartão por assistente com gráfico, números e chips; fontes copiadas do painel). Excel removido (evXlsx). evFecha bloqueia mês sem marcações; "Só abrir o relatório" quando já fechado. evSnapOk: mês fechado com tudo zero não entra no gráfico nem em Minha evolução.
+Subir: index.html, sw.js, versao.json
+
+=== Versão 0.162.4 ===
+- SOF Maker: sofNavios() = opNavios() sem balsas (ehBalsa). Usado na lista, no selo do Início (sofResumoIni), no sino, na importação sem navio e na ponte do Revisor. Nota na lista para balsa sem navio-mãe na lista; chip "Operação por balsa" no cartão do navio-mãe (sofBalsasDe). Aba Operação continua com as balsas.
+Subir: index.html, sw.js, versao.json
+
+=== Versão 0.162.5 ===
+- Fechamento guarda o relatório pronto: /painel/indiceRel/<AAAA-MM>/<ts> {em,por,h} (cada fechamento é uma versão); indice/<mm> ganha n (vezes) e hist. evRelHtml (HTML sem fontes), evAbreHtml (põe fontes e impressão), evAbreSalvo (abre a versão guardada; meses fechados antes desta versão pedem novo fechamento).
+- Evolução: card "Meses fechados" (evMesesHtml: Abrir relatório, Versões anteriores). Liderança: botão #ldRelBt abre o último mês fechado.
+Subir: index.html, sw.js, versao.json
+
+=== Versão 0.162.6 ===
+- Baía 3D: byNavios liga a balsa ao navio-mãe (n.maeN pelo nome entre parênteses, atracado ou fundeado); sem navio-mãe = n.blSo, no próprio berço (LOA padrão 60 m) ou "sem posição". Balsa conta em "em operação" (frente aberta ou est op), na lista "Navios na baía", no berço disputado (sozinha) e na falta de requisição. baia3d.js: balsa ao lado do navio-mãe fundeado (maeP.fundM); balsa sozinha encostada no cais.
+- Linha do tempo: .by-tl sem estouro (botão Agora não cobre a legenda).
+Subir: index.html, sw.js, versao.json, ferramentas/baia3d.js
+
+=== Versão 0.163.0 ===
+- Baía 3D, operação animada (só na linha do tempo em "Agora"): byOpAnim(n) = ternos do período atual (OGMO via reqEhDaFrente + pdReqTernos; senão planilha nt), pás = operadores do Plano B do período (solic/planob linhas navio q[p]), rest = falta carregar (cab.qt), par = paralisação em andamento por terno (X.par['m'+dia_p]).
+- baia3d.js: OPS por navio (opMonta/opAnima): guindaste sobre esteira (balsa sozinha e potássio) ou guindastes de bordo (demais; os fixos somem), caçamba no cabo, pás carregadeiras entre pilha e caçamba, pilha que diminui. YG = piso do pátio. Animação a ~25 qps com setTimeout; para com a aba oculta, reduce-motion ou botão #byAnimBt (localStorage painelBaiaAnim; celular começa desligado).
+Subir: index.html, sw.js, versao.json, ferramentas/baia3d.js
+
+=== Versão 0.163.1 ===
+- Baía 3D: o.cheio (produção ÷ quantidade da planilha; senão Line Up prog) define a carga da balsa e dos porões (vazio = sem carga). Animação ligada por padrão no computador (desligada só em tela de toque). byCarrega lê solic/planob (cache 5 min). Ficha: "Operação agora" (byOpAgoraHtml) com ternos, fonte, operadores, falta carregar e avisos do dado que falta.
+Subir: index.html, sw.js, versao.json, ferramentas/baia3d.js
+
+=== Versão 0.163.2 ===
+- Baía: ficha da balsa atracada sozinha (n.blSo) mostra Corrigir cabeços e Arrastar no mapa (antes só navios).
+Subir: index.html, sw.js, versao.json
+
+=== Versão 0.163.3 ===
+- baia3d.js: pilha no pátio (faixa clara, 2,6–5,4 da beira, altura YT); pá com carga na concha (enche na pilha, despeja na caçamba); guindaste espera a caçamba encher (ciclo OP_P = 10 s; despejo das pás sincronizado com a espera), leva, despeja e devolve vazia. chaoY: altura do piso pela distância da beira.
+Subir: index.html, sw.js, versao.json, ferramentas/baia3d.js
+
+=== Versão 0.163.4 ===
+- Operação: opLayout(rows) acha as colunas pelo cabeçalho (antes da 1ª linha de turno): sequências 1..n de números = peso por porão e caçambas (navio: por porão; balsa com "Convés": por terno); "TERNOS" = coluna de ternos. Sem cabeçalho = posições antigas. Balsa: p.tt [{t,trk}]; opTP0 divide o peso do convés pelas caçambas de cada terno (sem confirmação). opCab lê "QUANTIDADE: 5.700,00" na mesma célula. per.semCols = aba com números mas sem períodos reconhecidos → aviso. Justificativa abaixo da prancha vale para a balsa de gusa.
+Subir: index.html, sw.js, versao.json
+
+=== Versão 0.163.5 ===
+- Operação: opNomeEnvio(n,dia,p) = "BALSA (AT.|AL. MÃE)" pela requisição do OGMO do período (senão: navio-mãe em operação/aberto = AL., senão AT.); Tally Sheet, e-mail e assunto. Balsa: "Convés" no lugar de porões (x.bal / per.bal).
+- Rotinas: marca auto 'plan' ganha conf {por,u,em,reg?} (plConfirma: sugere o escalado do plantão responsável — plResp = início do período seguinte; menu conf/desconf). autorM(plan) = conf.por (sem conf não conta). Sino 'plconf|' para o escalado; Acompanhamento mostra quantas estão sem autor.
+Subir: index.html, sw.js, versao.json
+
+=== Versão 0.163.6 ===
+- opParal(rows,hdr): colunas pelo cabeçalho da tabela (Início, Término, Terno / Porão, Descrição/STOPPAGES; padrão B, C, D, F); terno aceita º/°/texto e vários ("1°, 2° / Convés" = ternos 1 e 2); Convés = porão 1.
+Subir: index.html, sw.js, versao.json
+
+=== Versão 0.163.7 ===
+- CAUSA REAL das paralisações vazias: a consulta do Google (gviz) tipa cada coluna pela maioria do intervalo. Na aba inteira (A1:V400) as colunas B e C são texto ("seg.", "07:00 às 13:00") e os horários de início/término da tabela de paradas voltam null. opLeNavio faz uma 3ª leitura só da tabela (A<linha depois do título>:V+300; a linha vem do N da 2ª leitura), onde B e C são hora. Se falhar, usa a leitura antiga.
+Subir: index.html, sw.js, versao.json
+
+=== Versão 0.163.8 ===
+- Tally Sheet (estiva) sem Obs. e sem bloquear pela justificativa; e-mail ao Comercial sem "Cordialmente," e sem fundo amarelo na Produção (pedido do usuário).
+Subir: index.html, sw.js, versao.json
+
+=== Versão 0.163.9 ===
+- scripts/ogmo.js: CAUSA provável das falhas "Perdi a tela de requisições" com página vazia: escolherFiltros trocava a 2ª lista 1,5 s depois da 1ª, com o IntraWeb ainda recarregando (OGMO lento) — dois envios ao mesmo tempo e a tela voltava vazia. Agora telaPronta() espera documento completo, sem GSubmitting, com as listas; só troca a lista que não está certa; trocarData também espera. frameDaTela espera 30 s e detecta página em branco; a entrada (abrirInicio) inclui a 1ª tela com a data nas 3 tentativas; "Perdi a tela" conta como falha do site (o workflow faz a 2ª chance em 9 min). Erro inclui o estado da página (carregando/completa, envio pendente, tamanho).
+- Testado contra um OGMO falso que devolve página vazia quando chegam dois envios juntos (o código antigo falha; o novo passa, inclusive com 9 s por recarga).
+Subir: scripts/ogmo.js, index.html, sw.js, versao.json
+
+=== Versão 0.164.0 ===
+- Requisição de balsa: só a balsa ATRACADA (AT.) de navio de ferro gusa usa frente própria nas Rotinas (carga do navio pela frente ou pelo Line Up). Ao largo (AL.) e balsa de outra carga: a requisição marca a estiva do navio-mãe (célula mostra "via balsa X" no título). Sem AT./AL.: usa a frente da balsa, se houver; senão, o navio-mãe.
+- Se o navio-mãe tem requisição própria no mesmo período, ela marca a célula; a da balsa só aparece agrupada em Requisições.
+- O aviso "não marcou nas Rotinas" só aparece quando falta algo de fato (balsa de gusa atracada sem frente, ou navio-mãe fora das Rotinas). Início, passagem e "requisição do próximo período" seguem a mesma regra.
+Subir: index.html, sw.js, versao.json
+
+=== Versão 0.164.1 ===
+- CAUSA: na 0.163.9 a troca de data esperava só 1,2 s. O OGMO atualiza a lista depois de alguns segundos; a integração via o campo já com 25/11 e lia a lista ainda de 24/11. Resultado: "Amanhã" com as requisições de hoje.
+- scripts/ogmo.js: trocarData guarda os números da lista antes da troca e espera a lista mudar (ou o OGMO terminar o envio), até 20 s. Depois de ler um dia, se algum nº de requisição já apareceu em outro dia da mesma leitura, dá erro e tenta de novo.
+- Painel: rqSaneia() em rqLer: dia lido por último com nº repetido vira erro (lista vazia, não marca nas Rotinas).
+ARQUIVO DO ROBÔ MUDOU: envie também scripts/ogmo.js
+Subir: scripts/ogmo.js, index.html, sw.js, versao.json
+
+=== Versão 0.164.2 ===
+- CAUSA: a integração copia "Ontem" da leitura anterior (fora das 3 em 3 h). Uma leitura antiga (da 0.163.9) tinha gravado em 23/11 as requisições de 24/11. A trava da 0.164.1 no painel achou números repetidos e confiou na cópia antiga: "Hoje" ficou vazio com erro.
+- Painel: rqSaneia confia primeiro na leitura nova, por ordem de leitura; a cópia anterior perde.
+- scripts/ogmo.js: não copia o "Ontem" anterior se ele tiver nº de requisição de outro dia; lê de novo.
+ARQUIVO DO ROBÔ MUDOU: envie também scripts/ogmo.js
+Subir: scripts/ogmo.js, index.html, sw.js, versao.json
+
+=== Versão 0.164.3 ===
+- CAUSA REAL do Ontem/Amanhã errados desde a 0.163.9: no OGMO a data nova só vale depois que um filtro (Porto/Período) recarrega a lista. A 0.163.9 pulava o filtro que já estava certo, então a lista ficava no dia anterior. Até a 0.163.8 o robô sempre escolhia os dois filtros de novo.
+- scripts/ogmo.js: escolherFiltros volta a escolher sempre Porto e Período (um por vez, esperando a tela entre eles: a correção da tela em branco continua). trocarData volta à espera de 2,5 s.
+- Testado em OGMO falso que só troca a lista depois do filtro: 0.163.8 ok, 0.163.9 lê o dia errado, 0.164.3 ok. Tela em branco (envios juntos): 0.164.3 ok.
+ARQUIVO DO ROBÔ MUDOU: envie scripts/ogmo.js
+Subir: scripts/ogmo.js, index.html, sw.js, versao.json
+
+=== Versão 0.165.0 ===
+- Requisição só de VIGIA (todas as funções da categoria VIGIA, ou faina "VIGIAS" quando a composição não foi lida) é do CCOS: rqEhVigia(r).
+- Requisições: vai para Ocultos com a etiqueta "Vigia · CCOS · não entra nas Rotinas".
+- Não marca estiva (autoMarcar), não conta como requisição feita (avisos, Início, passagem, Liderança, requisição do próximo período), pedido de estiva = "não se aplica".
+- Limpeza: marcas "✓ OGMO" que vieram de requisição só de vigia saem sozinhas (marca confirmada à mão fica).
+Subir: index.html, sw.js, versao.json
+
+=== Versão 0.166.0 ===
+- Chat com anexos (como no WhatsApp): Ctrl+V de print abre a prévia com legenda; tabela copiada do Excel vira imagem (grade, cabeçalho em negrito, cor de fundo e alinhamento quando vierem na cópia), com opção "Enviar como texto"; botão 📎 com Câmera (celular), Foto e Documento (PDF, Excel, Word…, até 5 MB); arrastar arquivo para o chat. Foto reduzida para 1600 px (JPEG). Na conversa: miniatura (abre grande, Baixar) ou cartão do documento (Baixar).
+- Banco: chat/anx/<id> {k,em,d,nome,mime} e chat/anxi/<id> {k,em,tam,tipo}; mensagem ganha a {id,tipo,nome,tam,mime,mini,w,h}. Apagar a mensagem apaga o anexo. Anexos com mais de 30 dias saem na limpeza da liderança ("anexo expirado"). Administração › Anexos do chat mostra o uso.
+- Notificação: "📷 Foto" / "📎 nome do documento".
+- REGRAS DO BANCO MUDARAM: suba o firebase-regras.json (a integração das regras publica sozinha). Sem as regras novas, o envio de anexo é recusado.
+Subir: index.html, sw.js, versao.json, firebase-regras.json
+
+=== Versão 0.167.0 ===
+- CAUSA: a integração não abria a composição de requisição cancelada; vigia cancelada parecia requisição de terno e marcava "✕ CANC" na estiva (e, desmarcada, "PAUSADA").
+- scripts/ogmo.js: cancelada usa a composição da leitura anterior; se nunca foi lida, abre a composição uma vez (1 tentativa, sem equipes nem PDF). diag.canceladasLidas.
+- Painel: autoMarcar já ignora vigia; agora também apaga o nx_ (PAUSADA) e a CANC que vieram de requisição de vigia.
+ARQUIVO DO ROBÔ MUDOU: envie scripts/ogmo.js
+Subir: scripts/ogmo.js, index.html, sw.js, versao.json (e firebase-regras.json, se ainda não subiu o da 0.166.0)
+
+=== Versão 0.168.0 ===
+- CAUSA da CANC que ia e voltava: painéis em versões diferentes abertos ao mesmo tempo; o antigo marcava CANC da vigia e o novo apagava.
+- Trava de versão: /painel/config/autoVer {v,em,por}. O painel mais novo renova a cada 2 min. Painel mais antigo (com o mais novo ativo nos últimos 30 min) não faz marcações automáticas (autoMarcar, opMarcaProd, luHistChecar, rtSaneia) e mostra a faixa vermelha #avDesat.
+- Atualização sozinha: versão nova (versao.json) ou faixa vermelha + 10 min sem mexer (ou aba escondida há 10 min), sem janela aberta, sem campo em foco e sem texto no chat → recarrega.
+- Só vale a partir desta versão: painéis que ainda estão em versão antiga precisam de Ctrl+F5 uma vez.
+Subir: index.html, sw.js, versao.json (e scripts/ogmo.js e firebase-regras.json se ainda não subiu os da 0.167.0 e 0.166.0)
+
+=== Versão 0.169.0 ===
+- Andamento real da leitura do OGMO, igual ao da integração do Geport. scripts/ogmo.js grava /painel/ogprog {ini,em,etapa entrar|dias|ler|salvar|fim|erro,dia,i,n,req,navio,per,passo,ordem,dias{dd-mm-aaaa:{n,f,ok,erro,copia}},fim,ok,total,ms,msg} no máximo a cada 2 s, sem esperar a resposta (5 s de limite). Sem login, banco fora ou erro: a leitura segue igual (testado: banco lento, banco fora, login recusado, sem login, site fora).
+- .github/workflows/ogmo.yml: passa FB_ROBO_EMAIL e FB_ROBO_PASS (os Secrets já existem) para as duas leituras.
+- Painel: quadro #rqAnd em Requisições (dia, requisição, navio, período, etapa e % real; resumo no fim). O botão "Atualizar OGMO agora" usa a % real.
+ARQUIVOS DA INTEGRAÇÃO MUDARAM: envie scripts/ogmo.js e .github/workflows/ogmo.yml
+Volta em 1 minuto: a pasta voltar-0.168.0 (ogmo.js e ogmo.yml, entregue junto) no lugar dos novos.
+Subir: scripts/ogmo.js, .github/workflows/ogmo.yml, index.html, sw.js, versao.json
+
+=== Versão 0.170.0 ===
+- Escala (Área): aeNavios = frentes abertas nas Rotinas (status != encerrada) + navios em operação do Line Up (sem frente encerrada). Sai só quando a frente é encerrada. Balsa: só a de ferro gusa (aeBalsaOk → maeGusa); as outras ficam no navio-mãe. TBN fora.
+- Botão "+ Navio" (#aeNvAdd): navios em operação/previstos do Line Up e frentes abertas que ainda não estão na escala; inclui com manual:1 (pode tirar com ✕).
+- A Escala busca frentes e Line Up ao abrir e a cada 3 min (aeAtualizaDados), sem redesenhar enquanto alguém edita.
+Subir: index.html, sw.js, versao.json
+
+=== Versão 0.171.0 ===
+- Operação (Tally Sheet, e-mail do Comercial, cartões): coluna pela carga — opUnid: potássio = Carretas, ferro gusa = Caçambas (com Média), demais e carga desconhecida = Volumes (antes "Truck"). opCargaT usa a carga do Line Up ou da frente.
+- Pesos com 3 casas em toda a aba Operação (linha, Total do dia, Total do navio, Total da imagem, Média) e na ficha da Baía.
+Subir: index.html, sw.js, versao.json
+
+=== Versão 0.171.1 ===
+- CAUSA do "23/nov" no HAPPY DELTA: na planilha do modelo novo (PL_SHIP_003) a data da coluna A é o dia operacional do bloco 07:00→01:00; no modelo antigo é o dia do calendário da linha 01:00. Os dois põem a data na mesma linha, e o painel lia tudo como o modelo antigo (1 dia a menos).
+- opAjustaDia(per, cab): se o 1º período com produção termina antes do INÍCIO do cabeçalho (menos 1 h), soma 1 dia em todos os períodos (desde que não caia no futuro). Modelo antigo não muda.
+- Envio já registrado no dia errado (23/11 13x19 do HAPPY DELTA) aparece de novo como "a enviar" no dia 24: use "Marcar como já enviados" ou envie de novo.
+Subir: index.html, sw.js, versao.json
+
+=== Versão 0.172.0 ===
+- SOF Maker, SOF por cliente: na exportação (PDF e Excel) a área de cargas vira a tabela do modelo da operação: PORT OF LOADING · BILL OF LADING / MATE'S RECEIPT · CLIENT / SHIPPER · CARGO DESCRIPTION · UN. · WEIGHT (mt) · PORT OF DISCHARGING, uma linha por carga + TOTAL (fórmulas SUM). Total Operation = todas as cargas; SOF do cliente = só as dele. UN. e WEIGHT = soma da produção lançada com a carga.
+- O resto do SOF desce o número de linhas necessário (smGrade E; smXlsxBuf reescreve as linhas 24 até a 30+E com estilo; fórmulas e mesclagens deslocadas).
+- Carga ganhou "Porto de embarque" (importação) / "Porto de destino" (exportação). Carga nova copia o porto da anterior; ao digitar o porto numa carga, as cargas sem porto recebem o mesmo.
+- SOF de uma carga só (sem SOF por cliente) continua igual.
+Subir: index.html, sw.js, versao.json
+
+=== Versão 0.172.1 ===
+- Operação › Comercial: só navios cuja frente tem a rotina envcom (rotDDe; o especialista que faz o envio, ex.: Mário Zam, tira a rotina). Navio sem frente: especialista pela carga (opFrDe/opTemRot/opEspDe). Linha no fim: "Sem envio ao Comercial: NAVIO (especialista X)". Indicador do Início usa a mesma regra. Estiva sem mudança (a equipe manda a produção ao grupo da estiva).
+Subir: index.html, sw.js, versao.json
+
+=== Versão 0.173.0 ===
+- SOF por cliente: cada carga tem "Manifesto · un." (mq) e "Manifesto · peso (t)" (mw). A tabela de cargas do SOF (PDF e Excel) usa o manifesto; carga sem manifesto usa a produção lançada e aparece em Conferir ("falta a quantidade e o peso do manifesto"). As colunas de produção continuam no quadro, para comparar.
+- Correção: digitar o porto ou o manifesto não redesenha mais o quadro (antes o campo seguinte perdia o que estava sendo digitado).
+Subir: index.html, sw.js, versao.json
+
+=== Versão 0.173.1 ===
+- CAUSA: o banco (Firebase) não guarda objeto vazio. SOF criado e salvo sem nenhum período voltava sem "per"; o "+ Incluir período" dava erro (SM.doc.per indefinido) e não fazia nada.
+- smDocOk(d) ao abrir e ao receber o SOF de outra pessoa: garante per, cab e cli.lotes. smIncluir: erro ao ler a planilha não impede incluir (inclui com linhas em branco e avisa).
+Subir: index.html, sw.js, versao.json
+
+=== Versão 0.174.0 ===
+- Baía 3D (ferramentas/baia3d.js):
+  1) Avenida e faixas com a normal média dos trechos (nrmS, com esquadria): não dobram na curva do cabeço 100. Armazéns longe das curvas e sem pilha de gusa de cenário.
+  2) Balsa que só existe na requisição do OGMO do período (ex.: GREGA III (AT. HAPPY DELTA)) aparece a contrabordo do navio-mãe (byNavios, id ogb_*); os guindastes do navio trabalham para o lado da balsa.
+  3) Pátio no mesmo nível do cais (terra sobe para CY+0.41; YT = CY+0.42).
+  4) Carga por tipo (byCarga: gusa | pot | carr | geral): gusa = pilha + pás; carretel = carretéis deitados; carga geral = caixas e tubos; potássio = 15 carretas (8 em tela pequena) em fila: avenida → costado → carregadas pelo guindaste → saem. Na descarga (Import) o pátio enche e o porão esvazia com a produção; no embarque, o contrário. A carga no porão e no gancho também segue o tipo.
+Subir: index.html, sw.js, versao.json, ferramentas/baia3d.js
+
+=== Versão 0.174.1 ===
+- Baía › ficha › "Operação agora": saíram os avisos "Os guindastes/As pás não aparecem"; título em linha própria; "falta descarregar" e "descarregado" na importação. (Parada em andamento continua aparecendo.)
+Subir: index.html, sw.js, versao.json (e ferramentas/baia3d.js, se ainda não subiu o da 0.174.0)
+
+=== Versão 0.175.0 ===
+- SOF Maker › Exportar PDF: opção "Papel timbrado" (marcada por padrão, lembrada neste computador). Usa as imagens da LOP (ferramentas/lop/timbre-logo.png e timbre-rodape.jpg): logo no topo e faixa no rodapé repetidos em cada página (position:fixed na impressão + tabela de fora com thead/tfoot para reservar o espaço). O SOF fica um pouco mais estreito (margem dos lados). Vale para Total Operation, clientes e Stowage Plan. Excel sem mudança.
+Subir: index.html, sw.js, versao.json
+
+=== Versão 0.176.0 ===
+- SOF Maker: "Deck" na lista do Hold (e na validação do Excel), para carga que fica no convés do navio.
+- Stowage Plan: a carga do Deck aparece separada (faixa "DECK" no desenho e linha "Deck" na tabela) e entra no total. No Excel, o total (H6) soma o Deck e a célula M9 mostra o Deck.
+- Planilha de produção: em navio (não balsa), uma coluna "DECK" ou "CONVÉS" encostada nos porões (peso e quantidade) vira Hold Deck no período. A balsa continua igual (Convés = porão 1).
+- Revisor: linha com Hold "Deck" não gera alerta de porão; o total do Stowage Plan pode ser porões + Deck.
+Subir: index.html, sw.js, versao.json, ferramentas/sof-app.js
+
+=== Versão 0.177.0 ===
+- Stowage Plan (PDF, desenho novo): saem as colunas "% of total" e "Distribution" e o % dentro do porão.
+- Desenho escolhido pela carga do navio (gusa, potássio e outros granéis = Granel; o resto = Carga geral). Campo "Desenho" na tela do Stowage para trocar à mão.
+- Carga geral: cada carga do porão vira um bloco numerado, colocado por Posição (Porão todo, Vante, Meio, Ré), Nível (Lower hold, Tween deck) e Lado (Toda a largura, Bombordo, Boreste, Centro). Carga do Deck fica sobre a tampa do porão escolhido. Vista de cima do Lower hold e, se houver, do Tween deck (proa à direita, bombordo em cima).
+- Tabela: Hold, Nº, Cargo, Stowage position, Volumes, Peso, com subtotal por porão. Com SOF por cliente, a carga vem do lote; sem lote, da carga digitada do porão (o Deck também tem campo).
+- A posição fica em stw/pos/<porão>_<carga>. Mesmo tipo de carga em dois lugares do mesmo porão = um bloco só (use lotes diferentes).
+- Excel do Stowage sem mudança (modelo de 5 porões).
+Subir: index.html, sw.js, versao.json
+
+=== Versão 0.178.0 ===
+- Operação: a última leitura fica no localStorage (painelOpCache, até 2 dias). Ao abrir ou recarregar, a tela mostra esses dados na hora. Durante a leitura, cada navio é trocado quando termina (a tela não esvazia). Se um navio falhar na leitura nova, ficam os dados anteriores.
+- Operação: comparação com a leitura anterior. Período novo ou com peso/quantidade diferente ganha o selo "novo"/"mudou" (some com clique ou depois de 3 h). Navio que entra ou sai aparece num aviso (botão OK).
+- Operação: ao abrir a aba, nova leitura só depois de 10 min (antes, 2 min).
+- Justificativa (terno abaixo da prancha): se a janela não abrir, aparece o motivo (antes não acontecia nada).
+- SOF Maker: "Faltando no SOF" lista os períodos que faltam entre o primeiro e o último. "Outro período…" inclui qualquer data e período. Faixa "Desfazer" por 30 s depois de excluir um período.
+- SOF por cliente: o cliente só encerra quando a soma descarregada dele chega ao manifesto (quantidade; sem quantidade, peso) ou quando o Total tem "operation completed". Antes disso o SOF dele vai até o último período, sem linha de encerramento e com Completed em branco. A lista "SOF por cliente" mostra o andamento ("3 de 10 volumes · em andamento", "sem manifesto · em andamento", "concluído").
+Subir: index.html, sw.js, versao.json
+
+=== Versão 0.178.1 ===
+- Operação: corrigido erro da 0.178.0. O aviso de navio novo/saiu foi inserido no meio do if/else das abas: a aba Produção caía em opEnvHtml (tela da Estiva) e dava "Cannot convert undefined or null to object", e a leitura parava com esse erro. Agora o aviso entra depois da escolha da aba.
+- Desenhar a tela durante a leitura não interrompe mais a leitura (opPintaSeguro). Se um navio falhar na tela, o motivo fica no título do status ("Aviso para o administrador").
+Subir: index.html, sw.js, versao.json
+
+=== Versão 0.178.2 ===
+- Operação: a troca de aba ficava presa quando o desenho de um navio dava erro na Estiva/Comercial (o erro parava o opPinta e a tela antiga ficava). Agora cada navio é desenhado em separado (opNavFalha): o navio com erro mostra um aviso com o motivo e o resto da aba aparece. A imagem da Estiva também mostra o motivo se falhar.
+Subir: index.html, sw.js, versao.json
+
+=== Versão 0.178.3 ===
+- Operação: causa do "Cannot convert undefined or null to object" (BRIGHTON). A divisão porão × terno era salva como {1:{1:…}}; o Firebase devolve isso como lista com a posição 0 vazia e o opTernosDe quebrava. Agora salva como {p1:{t1:…}} (opTpEnc) e, ao ler, aceita os dois formatos e ignora posições vazias (opTpNorm, opTpNormAll). Ternos já confirmados continuam valendo.
+Subir: index.html, sw.js, versao.json
+
+=== Versão 0.179.0 ===
+- Operação: leitura nova da planilha de produção (opLayout2/opPeriodos).
+  · Coluna do turno = a que mais tem "HH:MM às HH:MM" (qualquer coluna); aceita "07x13", "7h-13h", turno de 12 h.
+  · Porões = sequências de números no cabeçalho, começando em qualquer porão (ex.: só o porão 2). Sem números: cabeçalho "Porão N" com células "quantidade / peso".
+  · Balsa = cabeçalho "Convés" com o peso numa coluna só (navio com coluna Convés/Deck ao lado dos porões continua navio).
+  · Turno não escrito: deduzido pela ordem das linhas (só quando a aba quase não tem turno escrito, ou na linha da data). Período fica com o selo "turno deduzido".
+  · Para na tabela de paralisações (PARALISAÇÕES/STOPPAGE/Terno / Porão).
+  · Conferência: cada período é comparado com a coluna TOTAL P/ TURNO; diferença → "⚠ confira" (com os números no título).
+  · "sem colunas" só aparece quando o cabeçalho não foi achado; aba sem produção mostra "Ainda sem produção".
+  · Leitura vai até a coluna Z (antes V).
+- "Ensinar esta aba": a equipe escreve as letras das colunas (peso, quantidade, 1º porão, turno, data, ternos). Fica em /painel/operacao/cfg/map/<navio> e vale para todos. "Voltar ao automático" apaga.
+- Testado com as 96 abas da planilha real (inclusive ocultas), lidas pelo navegador do painel: 90 iguais à leitura antiga, PHILIPPAKOS passou a ser lida (antes 0), 5 abas com "confira" por diferença real com o TOTAL P/ TURNO (RUDDY, FEDERAL MONTREAL, HEEMSKERKGRACHT, MV SARITA).
+Subir: index.html, sw.js, versao.json
+
+=== Versão 0.180.0 ===
+- SOF (PDF e Excel): as linhas dos períodos (da linha depois do cabeçalho DATE/DAY até antes do total geral, sem PERIOD TOTAL) ficam com vertical = centro e altura +15% (L.vm em smGrade). No PDF, essas linhas usam line-height 1 (tr.vm), para o texto não encostar na borda.
+Subir: index.html, sw.js, versao.json
+
+=== Versão 0.180.1 ===
+- SOF: o cabeçalho DATE/DAY…, os PERIOD TOTAL e o TOTAL DISCHARGED/LOADED também ficam centralizados e +15% (antes só as linhas dos períodos). PDF com 2px de folga em cima.
+Subir: index.html, sw.js, versao.json
+
+=== Versão 0.180.2 ===
+- SOF inteiro centralizado na vertical (PDF e Excel): todas as linhas têm vm; altura +15% até o total geral (rodapé de assinaturas com a altura do modelo).
+- PDF: linha nunca mais baixa que a letra + 5,5 pt (senão o texto encostava em cima, ex.: KEY EVENTS); line-height 1 e 4 px de folga em cima (centro óptico).
+- Excel: todas as células com valor até a última linha com vertical = middle.
+Subir: index.html, sw.js, versao.json
+
+=== Versão 0.181.0 ===
+- SOF Maker › Períodos: cada linha tem ↑ ↓ (smLinMove), a alça ⋮⋮ para arrastar (HTML5 drag, só dentro do mesmo período) e Alt+↑/Alt+↓ com o cursor na linha (o cursor acompanha a linha).
+- Botão "Ordenar por horário" (smOrdena): ordena por From (sem From, usa To); empate pelo To e depois pela ordem atual (os ternos do mesmo horário ficam juntos). No 19x01, horário depois da meia-noite conta como do mesmo turno.
+- Os mesmos ↑ ↓ ⋮⋮ também na tabela do SOF importado.
+Subir: index.html, sw.js, versao.json
+
+=== Versão 0.182.0 ===
+- Total da carga (Operação: "X t de Y t · %", barra; Baía: andamento; Central): vem do Line Up (opQtLU: soma o peso das linhas do Line Up com a mesma atracação/cod). Sem peso no Line Up, usa a QUANTIDADE da planilha (cab.qtPlan). opQtAjusta aplica na leitura e no cache.
+- Se a QUANTIDADE da planilha difere do Line Up em mais de 1%, aparece o chip cinza "Planilha: X t".
+- Line Up: o "Em operação · %" usa a produção lida da planilha ÷ total (opPctNavio); sem produção lida, fica o % do Line Up.
+Subir: index.html, sw.js, versao.json
+
+=== Versão 0.183.0 ===
+- Aba Baía liberada para todos os assistentes (menu, rota #baia e atalho do chat). Operador (ehOp) continua sem acesso. O botão de editar berços segue só para Liderança/técnico.
+Subir: index.html, sw.js, versao.json
+
+=== Versão 0.184.0 ===
+- Baía: "em operação" quando o Geport diz, OU produção lida (Operação), OU frente aberta, OU terno requisitado no OGMO para o período atual (byEmOp). % pela produção (byPct = opPctNavio; sem produção, % do Line Up). Vale para lista, rótulo 3D, números do topo e carga no navio.
+- Baía 3D (ferramentas/baia3d.js): campo man: 'pm' (prático marcado: no fundeio, rebocador sai da base perto do cais e para ao lado, ~18 s), 'man' (em manobra: da hora marcada da entrada até 3 h ou até atracar; navio 3,2 afastado dos cabeços com rebocadores na proa e na popa e cabo), 'sai' (desatracando: da hora marcada da saída até 2 h; navio 1,8 afastado com rebocador na proa). Sem animação (toque/reduzir movimento) o rebocador já aparece no lugar final.
+- Lista da Baía: "Prático marcado · HH:MM", "Em manobra (atracando)", "Desatracando".
+- Sino: "Navio em manobra" quando a hora marcada da entrada chega e o navio ainda não atracou (uma vez por manobra). "Prático marcado" já vinha das novidades da Praticagem.
+- Ícone de âncora para a Baía no menu Mais.
+Subir: index.html, sw.js, versao.json, ferramentas/baia3d.js
+
+=== Versão 0.185.0 ===
+- Baía 3D: cais mais baixo (CY 1,05 → 0,35 em ferramentas/baia3d.js; pátio, faixas e cabeços acompanham).
+- Berço disputado (byConflitos): só quando a sobreposição passa de um vão entre cabeços (ov >= 2). Dividir o cabeço da ponta ou um vão = "Encostado no …" (informativo, sem alerta). Navio com posição estimada pelo berço e LOA 0 no Line Up fica fora da conta.
+- Ficha: "LOA 199 m (Line Up)" ou "LOA não informado no Line Up (posição pelo berço inteiro)" quando a posição vem do berço. Itens informativos não acendem alerta.
+Subir: index.html, sw.js, versao.json, ferramentas/baia3d.js
+
+=== Versão 0.185.1 ===
+- Baía › lista "Navios na baía": o % usava o do Geport (r.prog). Agora usa byPct (produção ÷ total). luPctR(r) também no quadro de progresso da Liderança, na imagem do Line Up e no "quanto falta". Mesmo número em Line Up, Baía, Operação e Liderança.
+Subir: index.html, sw.js, versao.json
+
+=== Versão 0.186.0 ===
+- Robô TPA (scripts/tpa.js): além de nome/matrícula, conta os TPAs por função em cada equipe do DA9 (funcoesDasLinhas: título da função em maiúsculas + linhas de TPA). Grava em dados/da9.json (em claro, só números): eq: {"1": {"ESTIVADOR GUINCHEIRO": 1, ...}}, faina, navio. Testado com um DA9 real (14 TPAs, 9 funções, tudo certo).
+- O robô relê o DA9 (no máximo a cada 40 min) até 1 h depois do início do período, para pegar a reoferta. Novo horário no .github/workflows/tpa.yml: 05:05, 11:05, 17:05 e 20:05 (além dos de sempre).
+- Painel: da9FaltasReq compara a composição de cada terno (OGMO) com o DA9. Só acusa a categoria que aparece no DA9 daquele terno (ex.: capatazia em DA9 separado não gera alarme falso). Aviso no sino (vermelho se faltar guincheiro) e faixa na requisição (tela Requisições).
+- "Pedir reoferta": abre o e-mail (mailto) para operacoes@ogmorj.com.br com assunto "PEDIDO REOFERTA - NAVIO - dd/mm - 13x19" e o texto no padrão (saudação pela hora, faina, terno, quantidade e função). O texto também vai para a área de transferência. Ninguém envia sozinho.
+- "Abrir dobra": Solicitações › Dobra com navio, data, período, função e ternos (com as vagas em branco) preenchidos.
+Subir: index.html, sw.js, versao.json, scripts/tpa.js, .github/workflows/tpa.yml
+
+=== Versão 0.186.1 ===
+- Prazo da requisição de terno do 01x07: 18:45 (antes 19:35, que é o horário do DA9). PRAZO_REQ, texto da rotina "Requisição de Estiva", ajuda e PDF. Avisos de "Agora no meu turno" e do sino: 16:45, 17:45 e 18:15.
+Subir: index.html, sw.js, versao.json
+
+=== Versão 0.186.2 ===
+- Operação › Ternos e porões (opTpAbre): sem confirmação salva, a janela abre em branco (antes vinha marcada com a sugestão da tabela de paralisações). Período já confirmado mostra a divisão salva. O resto do painel não mudou (sem confirmação, imagem e médias continuam usando a divisão automática).
+Subir: index.html, sw.js, versao.json
+
+=== Versão 0.186.3 ===
+- Por que não houve alerta no BRIGHTON (27/11, req 25053607-1): o scripts/tpa.js da 0.186.0 não estava no repositório; o robô seguiu sem contar as funções (dados/da9.json sem "eq").
+- Painel: da9Fn ignora DE/DO/DA ("CONTRA MESTRE PORÃO" = "CMP - CONTRA MESTRE DE PORÃO"); não exige mais escalada=SIM (DA9 lido basta); a categoria conta como "no DA9" se aparecer em qualquer equipe da requisição (antes era por terno e escondia a capatazia do 1º terno); nomes no aviso/e-mail como na requisição.
+- Robô: DA9 lido pela versão antiga (sem contagem) é relido na próxima rodada, até 1 h depois do início do período.
+Subir: index.html, sw.js, versao.json, scripts/tpa.js, .github/workflows/tpa.yml
+
+=== Versão 0.186.4 ===
+- scripts/tpa.js: o início do período para a releitura do DA9 era calculado com new Date(...) no fuso do GitHub (UTC), 3 h antes do real. Às 11:05 o robô achou que o 13x19 já tinha passado e não releu (status: da9 []). Agora usa Date.UTC(..., hora + 3). Testado com o DA9 real 25053607-1 (4 equipes, 9 TPAs).
+Subir: index.html, sw.js, versao.json, scripts/tpa.js
+
+=== Versão 0.186.5 ===
+- Alerta do DA9 (Requisições): linha de resumo "⚠ DA9: faltam N em X ternos · Guincheiro em Y" com Pedir reoferta / Abrir dobra ao lado; clique abre a tabela função × terno (guincheiro em vermelho, primeiro). Aberto/fechado fica lembrado neste computador (painelDa9Ab). Vermelho só com falta de guincheiro; senão amarelo. Sino curto: "NAVIO 13x19: faltam N no DA9 (guincheiro em Y ternos)".
+Subir: index.html, sw.js, versao.json
+
+=== Versão 0.186.6 ===
+- Requisições: botão "Atualizar DA9 agora" (rqDa9Ag) — dispara tpa.yml com inputs.reler=1 e acompanha pelo tpa-status.json; ao terminar recarrega da9.json e os alertas.
+- Linha de status: "… · DA9 lido em dd/mm hh:mm · X de Y escaladas" (hoje); se a última leitura falhou, "DA9: última leitura com erro".
+- Robô (scripts/tpa.js): TPA_RELER=1 relê o DA9 de toda requisição escalada cujo período começou há menos de 6 h ou ainda vai começar. Workflow (.github/workflows/tpa.yml) ganhou o input "reler" e passa TPA_RELER ao robô. Sem esse arquivo novo, o botão responde erro 422 (mensagem explica).
+Subir: index.html, sw.js, versao.json, scripts/tpa.js, .github/workflows/tpa.yml
+
+=== Versão 0.187.0 ===
+- Requisições › alerta do DA9 › "Pedir reoferta" abre uma janela (não abre mais o Outlook direto).
+- Na janela: uma linha por terno e função que faltou, com caixa para marcar e quantidade que pode mudar. Prévia do e-mail atualiza na hora.
+- Botões: "Copiar e-mail" (para, assunto e texto), "Abrir no Outlook" e "Criar imagem para WhatsApp" (modelo do Line Up; copiar ou baixar JPEG).
+- O pedido fica registrado (Firebase painel/rqreof) e o alerta mostra "✓ reoferta pedida às HH:MM por Nome". O alerta some quando o DA9 relido mostrar a função completa.
+Subir: index.html, sw.js, versao.json
+
+=== Versão 0.187.1 ===
+- Imagem para WhatsApp da reoferta: título "FALTAS" (era "PEDIDO DE REOFERTA").
+Subir: index.html, sw.js, versao.json
+
+=== Versão 0.187.2 ===
+- Requisições: o alerta do DA9 agora fica numa linha própria abaixo da requisição (largura toda da tabela), não mais espremido na última coluna.
+- "✓ Reoferta pedida às HH:MM por Nome (como)" fica numa linha própria, com "Cancelar registro" (2 cliques: "Confirmar cancelamento"). Apaga painel/rqreof/r<req> e registra no histórico.
+- Período (ex.: 01-07) não quebra mais em duas linhas.
+Subir: index.html, sw.js, versao.json
+
+=== Versão 0.187.3 ===
+- Operação (leitura da planilha de produção): quando a data fica na linha 07:00 e o bloco do dia é 07x13 → 13x19 → 19x01 → 01x07 (ex.: HAPPY DELTA), o 01x07 agora fica no mesmo dia do bloco. Antes ia para o dia anterior. Também corrige o 1º bloco sem data (ex.: 24/nov ia para 23/nov).
+- Só vale quando a coluna do turno está escrita na planilha. Abas em que o turno é deduzido continuam como antes.
+Subir: index.html, sw.js, versao.json
+- Administração › Regras: o aviso "regras de outra versão" agora confere o firebase-regras.json do GitHub. Se o arquivo do GitHub é antigo, pede para subir o arquivo (o botão Publicar regras agora publica o arquivo do GitHub, então não resolve nesse caso).
+- IMPORTANTE nesta versão: suba também o firebase-regras.json (o do GitHub é anterior à 0.166.0).
+Subir: index.html, sw.js, versao.json, firebase-regras.json
+
+=== Versão 0.188.0 ===
+- Ternos e porões (opTpAbre/opResto): na divisão de porão digita só caçambas; peso = caçambas × (peso do porão ÷ caçambas do porão), 3 casas; o último terno fica com o resto.
+- Envio à estiva (Tally Sheet) e ao Comercial (opLinhasT): ternos sem produção entram com 0 e "-". Período já terminado com ternos na planilha e sem produção também entra (opPeriodos marca z:true). Média do período sem produção = média do período anterior.
+- SOF (smLinhasPlan): terno em mais de um porão vira uma linha por porão; troca estimada pela proporção das caçambas, arredondada a 5 min; linhas do mesmo terno ficam juntas.
+- Reoferta: só "Copiar e-mail" e "Abrir no Outlook" registram. A imagem não registra. Rodapé da imagem: "Requisição nº X · informado por Nome às HH:MM".
+Subir: index.html, sw.js, versao.json (e firebase-regras.json, se ainda não subiu o da 0.187.3)
+
+=== Versão 0.188.1 ===
+- Reoferta: só "Copiar e-mail" registra (Outlook e imagem não).
+- SOF › Stowage Plan: botão "Dividir por porão" (data-smdivm → smDivMulti) para linhas antigas com h "2/3": troca pela proporção das caçambas da divisão confirmada (opTP), 5 min; sem divisão confirmada, divide em partes iguais. Linhas ficam para conferir (ok:false).
+- SOF › Períodos: faixa "Pendências nos períodos" (smPendLista: checks da etapa + itens do Revisor com período e linha), cada item vai à linha (smVai). Clicar no número amarelo da aba Períodos vai à primeira pendência.
+Subir: index.html, sw.js, versao.json
+
+=== Versão 0.189.0 ===
+- SOF › Stowage Plan por destino: com SOF por cliente e 2+ portos diferentes nas cargas (campo pol do lote), smStwPlanos() lista os planos; smStwVals(ate,pk) soma só as linhas cujo lote tem aquele porto. Ajustes de cada plano ficam em sofm/<id>/stw/pl/d_<slug do porto> (porto, data, desc, carga, pos, nh, modo, pdf); o porto do plano vem preenchido com o porto da carga.
+- PDF: uma página de Stowage por plano. Excel: "STOWAGE PLAN", "STOWAGE PLAN 2"… (valores, sem fórmula; desenho em todas). SOF do cliente: só o plano do porto dele (smDocCliente achata o plano em stw).
+- Conferir: carga sem porto; soma dos planos ≠ total.
+- Correção: SM.divMsg zera ao abrir outro SOF.
+Subir: index.html, sw.js, versao.json
+
+=== Versão 0.190.0 ===
+- SOF › Stowage Plan: Porões = 1 (porão único). smStwVals: nh 1 permitido; posição com de/ate (0..4, Ré→Vante) em stw.pos[k].de/ate → o.zz; smStwBlocos usa o.zz. smStwSvg/smStwPlano: caixa única "CARGO HOLD", linhas das faixas, vista de cima do convés (WEATHER DECK) com SV.it.D. Tabela do PDF: "Lower hold · Mid → Fwd-mid · Port".
+- Porão único lembrado por navio: painel/sofpu/<slug do navio> = true (lido ao abrir o SOF → SM.pu).
+- Excel: aviso (peso todo no H#1). PDF "Modelo antigo" não é usado com porão único.
+Subir: index.html, sw.js, versao.json
+
+=== Versão 0.191.0 ===
+- Line Up: planilhaParaLU guarda ln (linha real da planilha). luConfere diz navio, linha, ID e motivo (frente encerrada com planilha < 100%). luRawId: 2ª linha com o mesmo Geport e ID diferente vira 'lid_<ID>' e aparece.
+- Dobra: dbDupChk antes de dbGeraSalva (nova) e de dbSalva (avulsa). Mesmo navio+data+período+função, fora canceladas/excluídas. Mesmos trabalhadores: motivo obrigatório (rec.dup, hist obs). Parecida: confirmação.
+- Chat: botão ⧉ (chGuia) abre #chatguia (tela cheia). Heartbeat localStorage painelChatGuia (4 s); outras guias escondem o pop-up (chGuiaVigia) e não tocam som (chAvisa).
+Subir: index.html, sw.js, versao.json
+
+=== Versão 0.192.0 ===
+- Observações estruturadas: painel/obsn/<frente id ou _geral>/<id> = {t, imp (info|aten|urg), fix, cie, dia, por, u, em, lid, ed, rem, cs{fbChave(u):{n,em}}, chatOff}. Sem fix vale só para o dia (dia). Texto antigo (obs/<dia>/<k>) aparece como cartão "Informativa" (id leg_<dia>); editar/retirar grava em obsn.
+- Passagem de serviço usa obsTx() (com [URGENTE]/[ATENÇÃO]). Chat "levar para a passagem" cria observação geral.
+- Chat: faixa "Fixadas" inclui observações fixadas + (Urgente ou criadas pela Liderança) de frentes abertas (obsChatFix); Liderança tira com ✕ (chatOff).
+- Ciente: avisosObs no sino; Liderança vê "Observação fixada saiu do chat" por 2 dias após encerrar a frente.
+- Line Up e Operação: chip "📌 N observações" (obsChip).
+- Realtime: VIVO_RT.obsn e rtAplica com obsn.
+Subir: index.html, sw.js, versao.json
+
+=== Versão 0.192.1 ===
+- Equipe › Comunicados: "Quem recebe" = "Um navio (comunicado do navio)…" (comNav, comImp, comFix). Grava em painel/obsn/<frente>/<id> com tit, cie:true, lid:true. Lista "Comunicados de navio" (comNavRender) com cientes, Fixar/Desafixar e Retirar.
+Subir: index.html, sw.js, versao.json
+
+=== Versão 0.192.2 ===
+- Revisor (ferramentas/sof-app.js): checkVolSemPeso — linha com volumes/carretas > 0 e peso vazio/0 = ALTO (data, horário, terno, porão); Period Total com volumes e peso 0 = ALTO; linha de loading/discharging com peso e sem volumes = ATENÇÃO. SOF_V = 0.192.2 (recarrega o sof-app.js).
+- SOF do painel (smChecks): linha com volumes e sem peso = erro em Conferir e exportar, leva ao campo Weight.
+Subir: index.html, sw.js, versao.json, ferramentas/sof-app.js
+
+=== Versão 0.193.0 ===
+- progStart.fim → progAvisa: toast (#progToast), item no sino (avisosProg, 2 h) e notificação do sistema se a guia estiver em segundo plano e a permissão existir. Só no navegador de quem clicou.
+- smPdf: TIM (timbrado) só no SOF; tabela do timbrado fecha antes do Stowage; Stowage em @page stw (A4 paisagem, 7 mm), com fundo branco por cima do timbrado fixo. SM_PDF_JUNTA: mede a página e põe break-before (.sm-pb-q) antes do penúltimo período quando "2 últimos períodos + Remarks + assinatura" não cabem no resto da página (senão tenta só o último período).
+Subir: index.html, sw.js, versao.json
+
+=== Versão 0.194.0 ===
+- Operação › Produção (opFluNav): dias em <details class="pd-dia"> e 4 blocos por dia (opPdBloco). Situação (opPdSit): now (período não fechado), just (ternos a confirmar ou abaixo da prancha sem justificativa), env (falta Atualizar Produção/Estiva/Comercial), ok. Botão Enviar (data-opgo) abre a aba Estiva/Comercial com só aquele período escolhido. Abertos: 2 últimos dias + dias com ação; OP.diaAb lembra.
+- Barra de progresso mais grossa nos cards da Operação; resumo do card com "a enviar" e "precisam de ação".
+Subir: index.html, sw.js, versao.json
+
+=== Versão 0.195.0 ===
+- SOF › etapa Remarks (SM_ET rmk; smRmkHtml). Dados em sofm/<id>/rmk = {off2, fecha, it:[{t}]}. smRmkLista monta 1) Tally Sheet, 2) inspeção (se não off2), itens, e o fechamento "This Statement of Facts is only valid with Letters of Protest … attached." com as LOPs citadas (smRmkLops).
+- smGrade: item 1 na linha rod[3], item 2 na rod[4] (mesclada), demais nas linhas rod[7..15] (estilo da rod[4], mescladas B:N, altura pelo tamanho do texto). PDF e Excel usam a mesma grade.
+- Modelos: equipamento/LOP (smRmkDlg) e chuva (smRmkChuva). Conferir: remark vazio; remarks > 2600 caracteres.
+- Importar planilha: smRmkLeXls lê a coluna B do quadro até "Signature" e separa por "N)".
+- Revisor (sof-app.js): checkRemarks — numeração em sequência e LOPs citadas x item final. SOF_V 0.195.0.
+Subir: index.html, sw.js, versao.json, ferramentas/sof-app.js
+
+=== Versão 0.195.1 ===
+- Correção: o aviso de integração (0.193.0) usava a classe .pg-t, a mesma da tabela "Pagamento da dobra" (ficou verde e quebrada). Agora é .pgx-t. Pelo mesmo motivo, as classes do novo visual da Produção passaram de pd-* para opd-* (pd-dia e pd-fd já existiam em Pedidos).
+Subir: index.html, sw.js, versao.json
+
+=== Versão 0.196.0 ===
+- opGrade (Estiva/Comercial) no visual da Produção: faixa por dia (.ope-dia) e 4 blocos (.opd-b.ope-b) com botão .ope-sel (data-opsel). Classes: ope-ok (enviado), ope-mud, ope-env, ope-ac (precisa de ação), ope-on (escolhido).
+- CSS: ".op-nav{margin:0;padding-left:18px}" (antigo) virou ".op-nav ul{…}" — tirava o espaço entre os cards de navio.
+Subir: index.html, sw.js, versao.json
+
+=== Versão 0.196.1 ===
+- Revisão geral para a 1.0 (auditoria de contraste nos 2 temas, 3 perfis, celular 390 px e 27 janelas): 0 pontos abaixo do limite depois das correções.
+- ferramentas/gera_escuro.py: cores fora das tabelas TX/BG agora são convertidas pela família da cor (vermelho, âmbar, verde, azul, roxo, cinza). Fundo claro forte (marca-texto) fica igual. Regras escuras escritas à mão não são sobrescritas. .rk-prev fica clara (prévia de documento). Cor inline #B3121D e #1E7B3C tem regra no tema escuro.
+- CSS claro: aba escolhida (.rq-tabs) com var(--trl-red-dark); .ag-robos.ok #1E6B2E; .ae-obr #9A5B00; .an-alto #B54708; .sm-mv #66686D; .sm-fim small e .sm-stwpl (escolhida) small sem transparência; .opd-fut com borda tracejada (sem opacity); tema escuro: .fx-passos li.ok b com texto escuro.
+- Perfil › Notificações: textos sem o nome interno do serviço.
+Subir: index.html, sw.js, versao.json, ferramentas/gera_escuro.py
+
+=== Versão 0.197.0 ===
+- findMatch(r,models,todos): devolve também exs (todos os modelos exatos, um por modelo); com todos=true o near não tem limite de 4 diferenças.
+- ctConferir: (1) modelo marcado em painel/ctesc/<chave> (chave = ctEscKey: 'n'+slug(grupo)+'_'+bloco) — compara só com ele; (2) sem marca e com 2+ exatos, fica o de faina igual (info.auto) e info.amb = quantos continuam iguais. Candidatos guardam _b (título do bloco).
+- ctCelula virou ctCelula0 + ctEscBt (botão "Escolher modelo" / "⚠ N modelos iguais" / "📌 Modelo marcado por… · trocar" / "Escolhido pela faina · trocar"). Janela #ctEscDlg (ctEscAbre, ctEscLista). Histórico: "Marcou o modelo do catálogo" e "Desfez o modelo marcado do catálogo".
+- CSS novo: .ct-escb, .ct-escl, .ct-esclk, .ct-escls, .ct-esci (sem colisão com classes antigas). Tema escuro regenerado.
+Subir: index.html, sw.js, versao.json
