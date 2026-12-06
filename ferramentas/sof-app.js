@@ -849,11 +849,42 @@ function checkGrotescos(errors,alerts,all){
 
 // Cabeçalho × corpo: o tipo de operação escrito no cabeçalho (Commenced/Completed Loading ou Discharging)
 // precisa ser o mesmo da operação descrita nas linhas do SOF.
+// v0.198.0: linha de produção sem terno (Gang) ou sem porão (Hold)
+function checkSemTernoPorao(out){
+  if(!colInfo||(colInfo.g===undefined&&colInfo.h===undefined))return;
+  const vazio=v=>{v=String(v==null?'':v).trim();return !v||/^[-–—]+$/.test(v)}, hr=r=>{const v=r.values||[];return (v[3]||'')+(v[4]?'–'+v[4]:'')};
+  rows.forEach(r=>{
+    if(r.isPeriodTotal||r.isGrandTotal||!inTable(r))return;
+    if(!((r.vol>0)||(r.w>0)||(r.t>0)))return;
+    const falta=[];if(colInfo.g!==undefined&&vazio(r.gang))falta.push('terno (Gang)');if(colInfo.h!==undefined&&vazio(r.hold))falta.push('porão (Hold)');
+    if(!falta.length)return;
+    const prod=[r.vol>0?fmtN(r.vol)+' volume(s)':'',r.t>0?fmtN(r.t)+' carreta(s)':'',r.w>0?fmtN(r.w)+' t':''].filter(Boolean).join(' · ');
+    const ft=falta.join(' e ');
+    out.push(issue('Produção sem '+ft,[['Linha',ond(r.sheet,r.row)],['Data',r.operationalDate||'—'],['Horário',hr(r)||'—'],['Produção',prod],['Falta',ft]],
+      'Linha com produção é período de operação, não paralisação. Informe o terno e o porão (ou Deck).','ALTO',
+      {k:'semtp',t:'Produção sem terno ou porão',c:['Linha','Data','Horário','Produção','Falta'],v:[ond(r.sheet,r.row),r.operationalDate||'—',hr(r)||'—',prod,ft]}));
+  });
+}
+// v0.198.0: tipo de operação do corpo do SOF (sem contar as linhas de total)
+function opDoCorpo(all){let nl=0,nd=0;
+  all.filter(r=>!r.isPeriodTotal&&!r.isGrandTotal&&timePairs(r).length>=2&&!/total/i.test(rowText(r))).forEach(r=>{const t=rowText(r).toLowerCase();nl+=(t.match(/\b(loading|loaded|load)\b/g)||[]).length;nd+=(t.match(/\b(discharg\w*|unload\w*|offload\w*)\b/g)||[]).length});
+  return {op:nd>=2&&nd>=3*nl?'disch':nl>=2&&nl>=3*nd?'load':null,nl,nd}}
+// v0.198.0: total geral (TOTAL LOADED / TOTAL DISCHARGED) x operação
+function checkTotalOp(errors,all){
+  const o=opDoCorpo(all);if(!o.op)return;
+  all.filter(r=>r.isGrandTotal||/\btotal\s+(loaded|discharged|embarcado|descarregado)\b/i.test(rowText(r))).forEach(r=>{
+    const t=rowText(r),lbl=(t.match(/total\s+(loaded|discharged|embarcado|descarregado)/i)||[])[0];if(!lbl)return;
+    const ehLoad=/loaded|embarcado/i.test(lbl);if((o.op==='disch')!==ehLoad)return;
+    const certo=o.op==='disch'?'TOTAL DISCHARGED':'TOTAL LOADED';
+    errors.push(issue('Total geral não confere com a operação',[['Linha',ond(r.sheet,r.row)],['Está escrito',lbl.toUpperCase()],['No corpo do SOF',o.op==='disch'?'descarga ('+o.nd+' menção(ões) a discharging)':'carregamento ('+o.nl+' menção(ões) a loading)']],
+      'Troque o texto do total geral para “'+certo+'”.','CRÍTICO',{k:'totop',t:'Total geral não confere com a operação',c:['Linha','Está escrito','Correto'],v:[ond(r.sheet,r.row),lbl.toUpperCase(),certo]}));
+  });
+}
+
 function checkHeaderOp(errors,all){
-  if(!hdrInfo)return;const F=hdrInfo.fields;let nl=0,nd=0;
-  /* só linhas da tabela de eventos (com horário de início e fim) e totais: o próprio cabeçalho não conta */
-  all.filter(r=>timePairs(r).length>=2||/total/i.test(rowText(r))).forEach(r=>{const t=rowText(r).toLowerCase();nl+=(t.match(/\b(loading|loaded|load)\b/g)||[]).length;nd+=(t.match(/\b(discharg\w*|unload\w*|offload\w*)\b/g)||[]).length});
-  const op=nd>=2&&nd>=3*nl?'disch':nl>=2&&nl>=3*nd?'load':null;if(!op)return;
+  if(!hdrInfo)return;const F=hdrInfo.fields;
+  /* v0.198.0: só linhas de eventos; as linhas de total não contam (um TOTAL LOADED errado não pode decidir a operação) */
+  const O=opDoCorpo(all),op=O.op,nl=O.nl,nd=O.nd;if(!op)return;
   const errados=['commenced','completed'].map(k=>F[k]).filter(f=>f&&f.label&&(op==='disch'?/load/i:/disch/i).test(f.label));
   if(!errados.length)return;
   const certo=op==='disch'?'Commenced Discharging / Completed Discharging':'Commenced Loading / Completed Loading';
@@ -1273,6 +1304,7 @@ function analyzeCore(opts){
   safe('Equipes (Gang)',()=>checkGangs(errors));
   safe('Cabeçalho',()=>checkHeader(errors,alerts));
   safe('Cabeçalho × operação',()=>checkHeaderOp(errors,all));
+  safe('Total geral × operação',()=>checkTotalOp(errors,all));
   safe('Erros grotescos',()=>checkGrotescos(errors,alerts,all));
   /* o que o revisor NÃO conseguiu conferir (para não parecer que está tudo certo) */
   safe('Cobertura da revisão',()=>{const falta=[];
@@ -1316,6 +1348,7 @@ function analyzeCore(opts){
   safe('Somatórias de volumes e peso',()=>checkVW(volRaw,pesoRaw));
   safe('Volumes com casas decimais',()=>checkFractionalVolumes(volRaw));
   safe('Volumes sem peso',()=>checkVolSemPeso(pesoRaw));
+  safe('Produção sem terno ou porão',()=>checkSemTernoPorao(pesoRaw));
   safe('Remarks',()=>checkRemarks(alerts));
   const cl=safe('Pendências',()=>buildChecklist(),{ok:[],wait:[],pend:[]});
   lastRaw={anom:failIssues().concat(errors,alerts),eng:english.slice(),vol:volRaw,peso:pesoRaw,plano:planoRaw,pend:cl.pend,cl};
@@ -1383,6 +1416,8 @@ const GROUPS=[
   ['Preenchimento',/^Células vazias/],
   ['Registros duplicados',/duplicado/],
   ['Produção em linha paralisada',/^Produção lançada em linha paralisada/],
+  ['Produção sem terno ou porão',/^Produção sem /],
+  ['Total geral × operação',/^Total geral/],
   ['Fórmulas',/^Referência de fórmula/],
   ['Motivos a esclarecer',/requer esclarecimento/]
 ];
