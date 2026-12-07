@@ -323,7 +323,7 @@
      "vis": 1796647295608,
      "de": "",
      "para": "BRASKEM",
-     "ult": 1796649509026,
+     "ult": 1796654719671,
      "st": "prevista"
     }
    ]
@@ -2823,7 +2823,7 @@
      "vis": 1796481033533,
      "de": "",
      "para": "TECONTPROLONG",
-     "ult": 1796649509026,
+     "ult": 1796654719671,
      "st": "prevista"
     },
     {
@@ -2833,7 +2833,7 @@
      "vis": 1796481033533,
      "de": "TECONTPROLONG",
      "para": "",
-     "ult": 1796649509026,
+     "ult": 1796654719671,
      "st": "prevista"
     }
    ]
@@ -6204,70 +6204,6 @@
     }
    ]
   },
-  "BREMERHAVEN EXPRESS BREMERHAVEN EXPRESS": {
-   "est": "concluida",
-   "ev": [
-    {
-     "t": 1793719788972,
-     "e": "apareceu"
-    },
-    {
-     "t": 1793995490662,
-     "e": "alterada"
-    },
-    {
-     "t": 1794000248556,
-     "e": "alterada"
-    },
-    {
-     "t": 1794061391411,
-     "e": "concluida"
-    }
-   ],
-   "man": [
-    {
-     "pob": "07/11 09:30",
-     "navio": "BREMERHAVEN EXPRESS BREMERHAVEN EXPRESS",
-     "m": "S",
-     "de": "TECONT3",
-     "para": "",
-     "secao": "BAIA DE GUANABARA"
-    }
-   ],
-   "nome": "BREMERHAVEN EXPRESS BREMERHAVEN EXPRESS",
-   "mov": [
-    {
-     "m": "E",
-     "pob": "06/11 16:00",
-     "ts": 1793991600000,
-     "vis": 1793719788972,
-     "de": "",
-     "para": "TECONT3",
-     "ult": 1793999371760,
-     "st": "realizada"
-    },
-    {
-     "m": "S",
-     "pob": "07/11 09:30",
-     "ts": 1794054600000,
-     "vis": 1793995490662,
-     "de": "TECONT3",
-     "para": "",
-     "ult": 1794061061145,
-     "st": "realizada"
-    },
-    {
-     "m": "S",
-     "pob": "07/11 15:30",
-     "ts": 1794076200000,
-     "vis": 1793719788972,
-     "de": "TECONT3",
-     "para": "",
-     "ult": 1793994545605,
-     "st": "remarcada"
-    }
-   ]
-  },
   "AIDASOL AIDASOL": {
    "est": "concluida",
    "ev": [
@@ -7574,6 +7510,10 @@
     {
      "t": 1796397346048,
      "e": "alterada"
+    },
+    {
+     "t": 1796654719671,
+     "e": "alterada"
     }
    ],
    "man": [
@@ -7586,7 +7526,7 @@
      "secao": "BAIA DE GUANABARA"
     },
     {
-     "pob": "08/12 00:00",
+     "pob": "08/12 01:30",
      "navio": "MSC DIVINA MSC DIVINA",
      "m": "S",
      "de": "A4",
@@ -7679,7 +7619,7 @@
      "vis": 1796397346048,
      "de": "",
      "para": "A4",
-     "ult": 1796649509026,
+     "ult": 1796654719671,
      "st": "prevista"
     },
     {
@@ -7700,6 +7640,16 @@
      "de": "A4",
      "para": "",
      "ult": 1796649509026,
+     "st": "remarcada"
+    },
+    {
+     "m": "S",
+     "pob": "08/12 01:30",
+     "ts": 1796704200000,
+     "vis": 1796654719671,
+     "de": "A4",
+     "para": "",
+     "ult": 1796654719671,
      "st": "prevista"
     },
     {
@@ -7709,7 +7659,7 @@
      "vis": 1795627651416,
      "de": "",
      "para": "A4",
-     "ult": 1796649509026,
+     "ult": 1796654719671,
      "st": "prevista"
     },
     {
@@ -7719,7 +7669,7 @@
      "vis": 1795627651416,
      "de": "A4",
      "para": "",
-     "ult": 1796649509026,
+     "ult": 1796654719671,
      "st": "prevista"
     }
    ]
@@ -7905,7 +7855,7 @@
      "vis": 1795627651416,
      "de": "",
      "para": "A4",
-     "ult": 1796649509026,
+     "ult": 1796654719671,
      "st": "prevista"
     },
     {
@@ -7915,7 +7865,7 @@
      "vis": 1795627651416,
      "de": "A4",
      "para": "",
-     "ult": 1796649509026,
+     "ult": 1796654719671,
      "st": "prevista"
     },
     {
@@ -7925,7 +7875,7 @@
      "vis": 1795631780922,
      "de": "",
      "para": "TPASSAGE2",
-     "ult": 1796649509026,
+     "ult": 1796654719671,
      "st": "prevista"
     },
     {
@@ -7935,7 +7885,7 @@
      "vis": 1795631780922,
      "de": "TPASSAGE2",
      "para": "",
-     "ult": 1796649509026,
+     "ult": 1796654719671,
      "st": "prevista"
     },
     {
@@ -7945,7 +7895,7 @@
      "vis": 1795700727400,
      "de": "",
      "para": "A4",
-     "ult": 1796649509026,
+     "ult": 1796654719671,
      "st": "prevista"
     },
     {
@@ -7955,7 +7905,7 @@
      "vis": 1795700727400,
      "de": "A4",
      "para": "",
-     "ult": 1796649509026,
+     "ult": 1796654719671,
      "st": "prevista"
     }
    ]
@@ -8533,7 +8483,7 @@
      "vis": 1796600625661,
      "de": "TECONT1",
      "para": "",
-     "ult": 1796649509026,
+     "ult": 1796654719671,
      "st": "prevista"
     }
    ]
@@ -19817,7 +19767,7 @@
      "vis": 1796525132862,
      "de": "",
      "para": "TECONTPROLONG",
-     "ult": 1796649509026,
+     "ult": 1796654719671,
      "st": "prevista"
     },
     {
@@ -19837,7 +19787,7 @@
      "vis": 1796481033533,
      "de": "TECONTPROLONG",
      "para": "",
-     "ult": 1796649509026,
+     "ult": 1796654719671,
      "st": "prevista"
     }
    ]
@@ -19877,7 +19827,7 @@
      "vis": 1795458658025,
      "de": "",
      "para": "TECONTPROLONG",
-     "ult": 1796649509026,
+     "ult": 1796654719671,
      "st": "prevista"
     },
     {
@@ -19887,7 +19837,7 @@
      "vis": 1795458658025,
      "de": "TECONTPROLONG",
      "para": "",
-     "ult": 1796649509026,
+     "ult": 1796654719671,
      "st": "prevista"
     }
    ]
@@ -20903,7 +20853,7 @@
      "vis": 1795631780922,
      "de": "",
      "para": "A5",
-     "ult": 1796649509026,
+     "ult": 1796654719671,
      "st": "prevista"
     },
     {
@@ -20913,7 +20863,7 @@
      "vis": 1795631780922,
      "de": "A5",
      "para": "",
-     "ult": 1796649509026,
+     "ult": 1796654719671,
      "st": "prevista"
     },
     {
@@ -20923,7 +20873,7 @@
      "vis": 1795700727400,
      "de": "",
      "para": "A4",
-     "ult": 1796649509026,
+     "ult": 1796654719671,
      "st": "prevista"
     },
     {
@@ -20933,7 +20883,7 @@
      "vis": 1795700727400,
      "de": "A4",
      "para": "",
-     "ult": 1796649509026,
+     "ult": 1796654719671,
      "st": "prevista"
     }
    ]
@@ -22153,7 +22103,7 @@
    ]
   },
   "SEVEN OCEANIC SEVEN OCEANIC": {
-   "est": "concluida",
+   "est": "marcada",
    "ev": [
     {
      "t": 1795905734829,
@@ -22198,11 +22148,15 @@
     {
      "t": 1796643447651,
      "e": "concluida"
+    },
+    {
+     "t": 1796654719671,
+     "e": "apareceu"
     }
    ],
    "man": [
     {
-     "pob": "07/12 07:00",
+     "pob": "07/12 19:00",
      "navio": "SEVEN OCEANIC SEVEN OCEANIC",
      "m": "S",
      "de": "WPT 61",
@@ -22281,6 +22235,16 @@
      "para": "",
      "ult": 1796641226387,
      "st": "realizada"
+    },
+    {
+     "m": "S",
+     "pob": "07/12 19:00",
+     "ts": 1796680800000,
+     "vis": 1796654719671,
+     "de": "WPT 61",
+     "para": "",
+     "ult": 1796654719671,
+     "st": "prevista"
     }
    ]
   },
@@ -22807,7 +22771,7 @@
    ]
   },
   "AMETISTA BRASIL AMETISTA BRASIL": {
-   "est": "concluida",
+   "est": "marcada",
    "ev": [
     {
      "t": 1796056307874,
@@ -22816,15 +22780,19 @@
     {
      "t": 1796069031529,
      "e": "concluida"
+    },
+    {
+     "t": 1796654719671,
+     "e": "apareceu"
     }
    ],
    "man": [
     {
-     "pob": "30/11 15:30",
+     "pob": "07/12 18:00",
      "navio": "AMETISTA BRASIL AMETISTA BRASIL",
-     "m": "E",
-     "de": "",
-     "para": "AF GNL",
+     "m": "S",
+     "de": "AF GNL",
+     "para": "",
      "secao": "BAIA DE GUANABARA"
     }
    ],
@@ -22839,6 +22807,16 @@
      "para": "AF GNL",
      "ult": 1796058161789,
      "st": "realizada"
+    },
+    {
+     "m": "S",
+     "pob": "07/12 18:00",
+     "ts": 1796677200000,
+     "vis": 1796654719671,
+     "de": "AF GNL",
+     "para": "",
+     "ult": 1796654719671,
+     "st": "prevista"
     }
    ]
   },
@@ -23115,7 +23093,7 @@
      "vis": 1796641226387,
      "de": "A6PARTE1",
      "para": "",
-     "ult": 1796649509026,
+     "ult": 1796654719671,
      "st": "prevista"
     }
    ]
@@ -23969,7 +23947,7 @@
      "vis": 1796600625661,
      "de": "",
      "para": "TECONT1",
-     "ult": 1796649509026,
+     "ult": 1796654719671,
      "st": "prevista"
     },
     {
@@ -23989,7 +23967,7 @@
      "vis": 1796600625661,
      "de": "TECONT1",
      "para": "",
-     "ult": 1796649509026,
+     "ult": 1796654719671,
      "st": "prevista"
     }
    ]
@@ -24056,17 +24034,13 @@
     {
      "t": 1796641226387,
      "e": "alterada"
+    },
+    {
+     "t": 1796654719671,
+     "e": "alterada"
     }
    ],
    "man": [
-    {
-     "pob": "07/12 09:30",
-     "navio": "MSC AMALFI MSC AMALFI",
-     "m": "E",
-     "de": "",
-     "para": "TECONT3",
-     "secao": "BAIA DE GUANABARA"
-    },
     {
      "pob": "08/12 09:00",
      "navio": "MSC AMALFI MSC AMALFI",
@@ -24116,7 +24090,7 @@
      "de": "",
      "para": "TECONT3",
      "ult": 1796649509026,
-     "st": "prevista"
+     "st": "realizada"
     },
     {
      "m": "E",
@@ -24145,7 +24119,7 @@
      "vis": 1796641226387,
      "de": "TECONT3",
      "para": "",
-     "ult": 1796649509026,
+     "ult": 1796654719671,
      "st": "prevista"
     }
    ]
@@ -24164,14 +24138,14 @@
      "navio": "ONE MAGNIFICENCE ONE MAGNIFICENCE",
      "m": "E",
      "de": "",
-     "para": "TECONT3",
+     "para": "TECONT2",
      "secao": "BAIA DE GUANABARA"
     },
     {
      "pob": "10/12 10:00",
      "navio": "ONE MAGNIFICENCE ONE MAGNIFICENCE",
      "m": "S",
-     "de": "TECONT3",
+     "de": "TECONT2",
      "para": "",
      "secao": "BAIA DE GUANABARA"
     }
@@ -24184,8 +24158,8 @@
      "ts": 1796828400000,
      "vis": 1796408343535,
      "de": "",
-     "para": "TECONT3",
-     "ult": 1796649509026,
+     "para": "TECONT2",
+     "ult": 1796654719671,
      "st": "prevista"
     },
     {
@@ -24193,9 +24167,9 @@
      "pob": "10/12 10:00",
      "ts": 1796907600000,
      "vis": 1796408343535,
-     "de": "TECONT3",
+     "de": "TECONT2",
      "para": "",
-     "ult": 1796649509026,
+     "ult": 1796654719671,
      "st": "prevista"
     }
    ]
@@ -24327,7 +24301,7 @@
    ]
   },
   "MARLIN MARLIN": {
-   "est": "concluida",
+   "est": "marcada",
    "ev": [
     {
      "t": 1796413534237,
@@ -24336,15 +24310,19 @@
     {
      "t": 1796578076343,
      "e": "concluida"
+    },
+    {
+     "t": 1796654719671,
+     "e": "apareceu"
     }
    ],
    "man": [
     {
-     "pob": "06/12 12:30",
+     "pob": "08/12 04:30",
      "navio": "MARLIN MARLIN",
-     "m": "E",
-     "de": "",
-     "para": "PS-2",
+     "m": "S",
+     "de": "PS-2",
+     "para": "",
      "secao": "BAIA DE GUANABARA"
     }
    ],
@@ -24359,6 +24337,16 @@
      "para": "PS-2",
      "ult": 1796573175472,
      "st": "realizada"
+    },
+    {
+     "m": "S",
+     "pob": "08/12 04:30",
+     "ts": 1796715000000,
+     "vis": 1796654719671,
+     "de": "PS-2",
+     "para": "",
+     "ult": 1796654719671,
+     "st": "prevista"
     }
    ]
   },
@@ -24397,7 +24385,7 @@
      "vis": 1796429059932,
      "de": "",
      "para": "PÁTIO 8/9",
-     "ult": 1796649509026,
+     "ult": 1796654719671,
      "st": "prevista"
     },
     {
@@ -24407,7 +24395,7 @@
      "vis": 1796429059932,
      "de": "PÁTIO 8/9",
      "para": "",
-     "ult": 1796649509026,
+     "ult": 1796654719671,
      "st": "prevista"
     }
    ]
@@ -24505,7 +24493,7 @@
      "vis": 1796470233531,
      "de": "",
      "para": "TECONTPROLONG",
-     "ult": 1796649509026,
+     "ult": 1796654719671,
      "st": "prevista"
     },
     {
@@ -24515,7 +24503,7 @@
      "vis": 1796475636189,
      "de": "TECONTPROLONG",
      "para": "",
-     "ult": 1796649509026,
+     "ult": 1796654719671,
      "st": "prevista"
     }
    ]
@@ -24594,11 +24582,15 @@
     {
      "t": 1796492801451,
      "e": "apareceu"
+    },
+    {
+     "t": 1796654719671,
+     "e": "alterada"
     }
    ],
    "man": [
     {
-     "pob": "07/12 16:00",
+     "pob": "07/12 18:00",
      "navio": "SCENIC ECLIPSE SCENIC ECLIPSE",
      "m": "E",
      "de": "",
@@ -24616,6 +24608,16 @@
      "de": "",
      "para": "RNVGUILHEMCTB",
      "ult": 1796649509026,
+     "st": "remarcada"
+    },
+    {
+     "m": "E",
+     "pob": "07/12 18:00",
+     "ts": 1796677200000,
+     "vis": 1796654719671,
+     "de": "",
+     "para": "RNVGUILHEMCTB",
+     "ult": 1796654719671,
      "st": "prevista"
     }
    ]
@@ -24715,7 +24717,7 @@
      "vis": 1796525132862,
      "de": "TECONTPROLONG",
      "para": "",
-     "ult": 1796649509026,
+     "ult": 1796654719671,
      "st": "prevista"
     }
    ]
@@ -24757,11 +24759,15 @@
    ]
   },
   "POSH HAWK POSH HAWK": {
-   "est": "marcada",
+   "est": "concluida",
    "ev": [
     {
      "t": 1796573175472,
      "e": "apareceu"
+    },
+    {
+     "t": 1796654719671,
+     "e": "concluida"
     }
    ],
    "man": [
@@ -24784,16 +24790,20 @@
      "de": "",
      "para": "LARGO",
      "ult": 1796649509026,
-     "st": "prevista"
+     "st": "realizada"
     }
    ]
   },
   "POSH EAGLE POSH EAGLE": {
-   "est": "marcada",
+   "est": "concluida",
    "ev": [
     {
      "t": 1796592632897,
      "e": "apareceu"
+    },
+    {
+     "t": 1796654719671,
+     "e": "concluida"
     }
    ],
    "man": [
@@ -24816,7 +24826,7 @@
      "de": "",
      "para": "LARGO",
      "ult": 1796649509026,
-     "st": "prevista"
+     "st": "realizada"
     }
    ]
   },
@@ -24851,7 +24861,7 @@
      "vis": 1796643447651,
      "de": "",
      "para": "FEITICEIRA - 2F03",
-     "ult": 1796649509026,
+     "ult": 1796654719671,
      "st": "prevista"
     },
     {
@@ -24893,7 +24903,7 @@
      "vis": 1796613333853,
      "de": "",
      "para": "LARGO",
-     "ult": 1796649509026,
+     "ult": 1796654719671,
      "st": "prevista"
     }
    ]
@@ -24933,7 +24943,7 @@
      "vis": 1796641226387,
      "de": "",
      "para": "TECONT2",
-     "ult": 1796649509026,
+     "ult": 1796654719671,
      "st": "prevista"
     },
     {
@@ -24943,7 +24953,7 @@
      "vis": 1796641226387,
      "de": "TECONT2",
      "para": "",
-     "ult": 1796649509026,
+     "ult": 1796654719671,
      "st": "prevista"
     }
    ]
@@ -24975,7 +24985,7 @@
      "vis": 1796649509026,
      "de": "",
      "para": "A10",
-     "ult": 1796649509026,
+     "ult": 1796654719671,
      "st": "prevista"
     }
    ]
@@ -25007,7 +25017,221 @@
      "vis": 1796649509026,
      "de": "",
      "para": "RNVSAL",
-     "ult": 1796649509026,
+     "ult": 1796654719671,
+     "st": "prevista"
+    }
+   ]
+  },
+  "WINDCAT HAARLEM WINDCAT HAARLEM": {
+   "est": "marcada",
+   "ev": [
+    {
+     "t": 1796654719671,
+     "e": "apareceu"
+    }
+   ],
+   "man": [
+    {
+     "pob": "08/12 08:00",
+     "navio": "WINDCAT HAARLEM WINDCAT HAARLEM",
+     "m": "E",
+     "de": "",
+     "para": "LARGO",
+     "secao": "BAIA DE GUANABARA"
+    }
+   ],
+   "nome": "WINDCAT HAARLEM WINDCAT HAARLEM",
+   "mov": [
+    {
+     "m": "E",
+     "pob": "08/12 08:00",
+     "ts": 1796727600000,
+     "vis": 1796654719671,
+     "de": "",
+     "para": "LARGO",
+     "ult": 1796654719671,
+     "st": "prevista"
+    }
+   ]
+  },
+  "LINDE G LINDE G": {
+   "est": "marcada",
+   "ev": [
+    {
+     "t": 1796654719671,
+     "e": "apareceu"
+    }
+   ],
+   "man": [
+    {
+     "pob": "08/12 15:00",
+     "navio": "LINDE-G LINDE-G",
+     "m": "E",
+     "de": "",
+     "para": "AF06 OESTE",
+     "secao": "BAIA DE GUANABARA"
+    }
+   ],
+   "nome": "LINDE-G LINDE-G",
+   "mov": [
+    {
+     "m": "E",
+     "pob": "08/12 15:00",
+     "ts": 1796752800000,
+     "vis": 1796654719671,
+     "de": "",
+     "para": "AF06 OESTE",
+     "ult": 1796654719671,
+     "st": "prevista"
+    }
+   ]
+  },
+  "MSC DAKAR X MSC DAKAR X": {
+   "est": "marcada",
+   "ev": [
+    {
+     "t": 1796654719671,
+     "e": "apareceu"
+    }
+   ],
+   "man": [
+    {
+     "pob": "10/12 06:00",
+     "navio": "MSC DAKAR X MSC DAKAR X",
+     "m": "E",
+     "de": "",
+     "para": "TECONT3",
+     "secao": "BAIA DE GUANABARA"
+    },
+    {
+     "pob": "11/12 08:00",
+     "navio": "MSC DAKAR X MSC DAKAR X",
+     "m": "S",
+     "de": "TECONT3",
+     "para": "",
+     "secao": "BAIA DE GUANABARA"
+    }
+   ],
+   "nome": "MSC DAKAR X MSC DAKAR X",
+   "mov": [
+    {
+     "m": "E",
+     "pob": "10/12 06:00",
+     "ts": 1796893200000,
+     "vis": 1796654719671,
+     "de": "",
+     "para": "TECONT3",
+     "ult": 1796654719671,
+     "st": "prevista"
+    },
+    {
+     "m": "S",
+     "pob": "11/12 08:00",
+     "ts": 1796986800000,
+     "vis": 1796654719671,
+     "de": "TECONT3",
+     "para": "",
+     "ult": 1796654719671,
+     "st": "prevista"
+    }
+   ]
+  },
+  "MSC JAGUAR IX MSC JAGUAR IX": {
+   "est": "marcada",
+   "ev": [
+    {
+     "t": 1796654719671,
+     "e": "apareceu"
+    }
+   ],
+   "man": [
+    {
+     "pob": "11/12 10:00",
+     "navio": "MSC JAGUAR IX MSC JAGUAR IX",
+     "m": "E",
+     "de": "",
+     "para": "TECONT3",
+     "secao": "BAIA DE GUANABARA"
+    },
+    {
+     "pob": "12/12 05:00",
+     "navio": "MSC JAGUAR IX MSC JAGUAR IX",
+     "m": "S",
+     "de": "TECONT3",
+     "para": "",
+     "secao": "BAIA DE GUANABARA"
+    }
+   ],
+   "nome": "MSC JAGUAR IX MSC JAGUAR IX",
+   "mov": [
+    {
+     "m": "E",
+     "pob": "11/12 10:00",
+     "ts": 1796994000000,
+     "vis": 1796654719671,
+     "de": "",
+     "para": "TECONT3",
+     "ult": 1796654719671,
+     "st": "prevista"
+    },
+    {
+     "m": "S",
+     "pob": "12/12 05:00",
+     "ts": 1797062400000,
+     "vis": 1796654719671,
+     "de": "TECONT3",
+     "para": "",
+     "ult": 1796654719671,
+     "st": "prevista"
+    }
+   ]
+  },
+  "MSC LICIA X MSC LICIA X": {
+   "est": "marcada",
+   "ev": [
+    {
+     "t": 1796654719671,
+     "e": "apareceu"
+    }
+   ],
+   "man": [
+    {
+     "pob": "12/12 14:00",
+     "navio": "MSC LICIA X MSC LICIA X",
+     "m": "E",
+     "de": "",
+     "para": "TECONT3",
+     "secao": "BAIA DE GUANABARA"
+    },
+    {
+     "pob": "13/12 05:00",
+     "navio": "MSC LICIA X MSC LICIA X",
+     "m": "S",
+     "de": "TECONT3",
+     "para": "",
+     "secao": "BAIA DE GUANABARA"
+    }
+   ],
+   "nome": "MSC LICIA X MSC LICIA X",
+   "mov": [
+    {
+     "m": "E",
+     "pob": "12/12 14:00",
+     "ts": 1797094800000,
+     "vis": 1796654719671,
+     "de": "",
+     "para": "TECONT3",
+     "ult": 1796654719671,
+     "st": "prevista"
+    },
+    {
+     "m": "S",
+     "pob": "13/12 05:00",
+     "ts": 1797148800000,
+     "vis": 1796654719671,
+     "de": "TECONT3",
+     "para": "",
+     "ult": 1796654719671,
      "st": "prevista"
     }
    ]
@@ -25015,9 +25239,9 @@
  },
  "ok": true,
  "erro": "",
- "atualizado": "2026-12-07T13:18:29.026Z",
- "ultimoSucesso": "2026-12-07T13:18:29.026Z",
- "total": 43,
+ "atualizado": "2026-12-07T14:45:19.671Z",
+ "ultimoSucesso": "2026-12-07T14:45:19.671Z",
+ "total": 51,
  "secoes": [
   "BAIA DE GUANABARA",
   "BAIA DE SEPETIBA",
