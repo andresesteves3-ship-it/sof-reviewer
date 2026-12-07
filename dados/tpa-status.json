@@ -1,13 +1,13 @@
 {
  "ok": true,
  "erro": "",
- "atualizado": "2026-12-07T21:45:36.758Z",
- "ultimoSucesso": "2026-12-07T21:45:36.758Z",
+ "atualizado": "2026-12-07T23:00:55.690Z",
+ "ultimoSucesso": "2026-12-07T23:00:55.690Z",
  "dias": [
   {
    "data": "07/12/2026",
    "reqs": 3,
-   "escaladas": 2
+   "escaladas": 3
   },
   {
    "data": "08/12/2026",
@@ -17,15 +17,15 @@
  ],
  "da9": [
   {
-   "req": "25053712-1",
+   "req": "25053713-1",
    "data": "07/12/2026",
    "n": 1,
    "erro": "",
    "aviso": ""
   }
  ],
- "novos": 0,
- "total": 580,
+ "novos": 1,
+ "total": 581,
  "diag": {
   "da9": [
    {
