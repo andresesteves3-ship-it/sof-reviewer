@@ -1,8 +1,8 @@
 {
  "ok": true,
  "erro": "",
- "atualizado": "2026-12-08T05:13:44.034Z",
- "ultimoSucesso": "2026-12-08T05:13:44.034Z",
+ "atualizado": "2026-12-08T06:31:02.745Z",
+ "ultimoSucesso": "2026-12-08T06:31:02.745Z",
  "total": 12,
  "dias": [
   {
@@ -45,22 +45,14 @@
  },
  "tempos": {
   "visualizar": 0,
-  "login": 9526,
+  "login": 9803,
   "dias": {
-   "08/12/2026": 11461,
-   "09/12/2026": 9123,
-   "07/12/2026": 11957
+   "08/12/2026": 12671,
+   "09/12/2026": 9214,
+   "07/12/2026": 12321
   },
-  "total": 42107
+  "total": 44059
  },
  "pdfsSeparados": true,
- "falhasSeguidas": 0,
- "pdfs": {
-  "em": "2026-12-08T05:15:29.414Z",
-  "ms": 48,
-  "feitos": 0,
-  "erros": 0,
-  "faltam": 0
- },
- "pdfsEm": "2026-12-08T05:15:29.414Z"
+ "falhasSeguidas": 0
 }
