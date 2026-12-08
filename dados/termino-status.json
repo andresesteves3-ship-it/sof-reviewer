@@ -1,14 +1,12 @@
 {
  "ok": true,
  "erro": "",
- "atualizado": "2026-12-07T23:00:52.763Z",
- "ultimoSucesso": "2026-12-07T23:00:52.763Z",
+ "atualizado": "2026-12-08T05:01:00.271Z",
+ "ultimoSucesso": "2026-12-08T05:01:00.271Z",
  "diag": {
-  "cartoes": 1,
+  "cartoes": 0,
   "comPrevisao": 0,
-  "amostra": [
-   "BBG MASTER | TÉRMINO PREVISTO / — / no ritmo real — / operação concluída"
-  ]
+  "amostra": []
  },
  "falhasSeguidas": 0
 }
