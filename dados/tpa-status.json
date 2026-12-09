@@ -1,8 +1,8 @@
 {
  "ok": true,
  "erro": "",
- "atualizado": "2026-12-09T22:44:15.363Z",
- "ultimoSucesso": "2026-12-09T22:44:15.363Z",
+ "atualizado": "2026-12-09T23:22:53.946Z",
+ "ultimoSucesso": "2026-12-09T23:22:53.946Z",
  "dias": [
   {
    "data": "09/12/2026",
@@ -11,90 +11,13 @@
   },
   {
    "data": "10/12/2026",
-   "erro": "O site do OGMO devolveu uma página em branco (tela de requisições)."
+   "reqs": 11,
+   "escaladas": 0
   }
  ],
- "da9": [
-  {
-   "req": "25053740-1",
-   "data": "09/12/2026",
-   "n": 23,
-   "erro": "",
-   "aviso": ""
-  },
-  {
-   "req": "25053741-1",
-   "data": "09/12/2026",
-   "n": 1,
-   "erro": "",
-   "aviso": ""
-  },
-  {
-   "req": "25053746-1",
-   "data": "09/12/2026",
-   "n": 9,
-   "erro": "",
-   "aviso": ""
-  },
-  {
-   "req": "25053749-1",
-   "data": "09/12/2026",
-   "n": 25,
-   "erro": "",
-   "aviso": ""
-  },
-  {
-   "req": "25053738-1",
-   "data": "09/12/2026",
-   "n": 30,
-   "erro": "",
-   "aviso": ""
-  },
-  {
-   "req": "25053739-1",
-   "data": "09/12/2026",
-   "n": 1,
-   "erro": "",
-   "aviso": ""
-  },
-  {
-   "req": "25053744-1",
-   "data": "09/12/2026",
-   "n": 33,
-   "erro": "",
-   "aviso": ""
-  },
-  {
-   "req": "25053745-1",
-   "data": "09/12/2026",
-   "n": 16,
-   "erro": "",
-   "aviso": ""
-  }
- ],
- "novos": 3,
+ "da9": [],
+ "novos": 0,
  "total": 603,
- "diag": {
-  "da9": [
-   {
-    "tag": "A",
-    "id": "",
-    "name": "",
-    "val": "",
-    "tit": "Gera DA9 da Requisição Selecionada (Exce",
-    "vis": false,
-    "on": "return SubmitClickConfirm('IWIMAGE5','', true, '');"
-   },
-   {
-    "tag": "IMG",
-    "id": "IWIMAGE5",
-    "name": "IWIMAGE5",
-    "val": "",
-    "tit": "Gera DA9 da Requisição Selecionada (Exce",
-    "vis": true,
-    "on": ""
-   }
-  ]
- },
+ "diag": {},
  "falhasSeguidas": 0
 }
