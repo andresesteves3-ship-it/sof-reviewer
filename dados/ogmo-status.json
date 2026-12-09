@@ -1,9 +1,9 @@
 {
  "ok": true,
  "erro": "",
- "atualizado": "2026-12-09T08:46:05.304Z",
- "ultimoSucesso": "2026-12-09T08:46:05.304Z",
- "total": 20,
+ "atualizado": "2026-12-09T10:16:07.844Z",
+ "ultimoSucesso": "2026-12-09T10:16:07.844Z",
+ "total": 22,
  "dias": [
   {
    "data": "08/12/2026",
@@ -12,7 +12,7 @@
   },
   {
    "data": "09/12/2026",
-   "n": 5,
+   "n": 7,
    "erro": ""
   },
   {
@@ -29,39 +29,30 @@
   "equipesLidas": 0,
   "canceladasPuladas": 1,
   "canceladasLidas": 0,
-  "semAtualizar": 0,
+  "semAtualizar": 1,
   "ontemRepetido": 0,
   "quemPediu": {
-   "lidas": 0,
-   "erros": 1,
-   "ms": 58979,
-   "parou": "O site do OGMO devolveu uma página em branco (tela de requisições).",
+   "lidas": 2,
+   "erros": 0,
+   "ms": 11613,
    "voltar": {
-    "ok": 0,
+    "ok": 2,
     "recuperou": 0,
-    "nomes": "",
+    "nomes": "INPUT | IWBUTTON5 | IWBUTTON5 | ",
     "bloqueado": ""
    }
   }
  },
  "tempos": {
-  "visualizar": 58979,
-  "login": 9562,
+  "visualizar": 11613,
+  "login": 9585,
   "dias": {
-   "09/12/2026": 66504,
-   "10/12/2026": 14948,
-   "08/12/2026": 29084
+   "09/12/2026": 21722,
+   "10/12/2026": 15034,
+   "08/12/2026": 95251
   },
-  "total": 120138
+  "total": 141643
  },
  "pdfsSeparados": true,
- "falhasSeguidas": 0,
- "pdfs": {
-  "em": "2026-12-09T08:49:28.226Z",
-  "ms": 22605,
-  "feitos": 4,
-  "erros": 0,
-  "faltam": 0
- },
- "pdfsEm": "2026-12-09T08:49:28.226Z"
+ "falhasSeguidas": 0
 }
