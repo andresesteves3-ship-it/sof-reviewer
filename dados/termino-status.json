@@ -1,15 +1,15 @@
 {
  "ok": true,
  "erro": "",
- "atualizado": "2026-12-10T11:00:45.965Z",
- "ultimoSucesso": "2026-12-10T11:00:45.965Z",
+ "atualizado": "2026-12-10T17:00:55.084Z",
+ "ultimoSucesso": "2026-12-10T17:00:55.084Z",
  "diag": {
   "cartoes": 3,
-  "comPrevisao": 1,
+  "comPrevisao": 2,
   "amostra": [
    "ELLA | TÉRMINO PREVISTO / — / no ritmo real — / operação concluída",
-   "EFFY N | TÉRMINO PREVISTO / 12 dez / no ritmo real 12 dez / dentro do prazo",
-   "UHL FABLE | TÉRMINO PREVISTO / — / no ritmo real — / PRANCHA T/DIA"
+   "EFFY N | TÉRMINO PREVISTO / 11 dez / no ritmo real 11 dez / dentro do prazo",
+   "UHL FABLE | TÉRMINO PREVISTO / — / no ritmo real 12 dez / PRANCHA T/DIA"
   ]
  },
  "falhasSeguidas": 0
