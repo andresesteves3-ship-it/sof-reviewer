@@ -1,12 +1,14 @@
 {
  "ok": true,
  "erro": "",
- "atualizado": "2026-12-10T01:01:48.925Z",
- "ultimoSucesso": "2026-12-10T01:01:48.925Z",
+ "atualizado": "2026-12-10T05:00:49.801Z",
+ "ultimoSucesso": "2026-12-10T05:00:49.801Z",
  "diag": {
-  "cartoes": 0,
+  "cartoes": 1,
   "comPrevisao": 0,
-  "amostra": []
+  "amostra": [
+   "EFFY N | TÉRMINO PREVISTO / 12 dez / no ritmo real — / dentro do prazo"
+  ]
  },
  "falhasSeguidas": 0
 }
