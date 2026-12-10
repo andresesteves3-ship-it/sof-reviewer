@@ -1,4 +1,10 @@
 {
- "atualizado": "2026-12-10T05:00:49.801Z",
- "navios": {}
+ "atualizado": "2026-12-10T11:00:45.965Z",
+ "navios": {
+  "EFFY N": {
+   "dia": "2026-12-12",
+   "txt": "12 dez",
+   "sit": "dentro do prazo"
+  }
+ }
 }
