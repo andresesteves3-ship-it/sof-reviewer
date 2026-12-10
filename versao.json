@@ -1,4 +1,4 @@
 {
- "v": "0.202.0",
- "resumo": "E-mails de pagamento sem a palavra dobra e código com a sigla da função."
+ "v": "0.202.1",
+ "resumo": "Assunto do e-mail de dobra sem PAGAMENTO na frente."
 }
