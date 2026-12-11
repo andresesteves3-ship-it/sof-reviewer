@@ -1,8 +1,8 @@
 {
  "ok": true,
  "erro": "",
- "atualizado": "2026-12-10T23:00:45.870Z",
- "ultimoSucesso": "2026-12-10T23:00:45.870Z",
+ "atualizado": "2026-12-11T05:00:43.985Z",
+ "ultimoSucesso": "2026-12-11T05:00:43.985Z",
  "diag": {
   "cartoes": 4,
   "comPrevisao": 2,
@@ -10,7 +10,7 @@
    "ELLA | TÉRMINO PREVISTO / — / no ritmo real — / operação concluída",
    "EFFY N | TÉRMINO PREVISTO / 11 dez / no ritmo real 11 dez / dentro do prazo",
    "KEIAKI FORTUNE | TÉRMINO PREVISTO / — / prazo 14 dez / PRANCHA",
-   "UHL FABLE | TÉRMINO PREVISTO / — / no ritmo real 12 dez / PRANCHA T/DIA"
+   "UHL FABLE | TÉRMINO PREVISTO / — / no ritmo real 11 dez / PRANCHA T/DIA"
   ]
  },
  "falhasSeguidas": 0
