@@ -1,6 +1,11 @@
 {
- "atualizado": "2026-12-11T11:40:28.301Z",
+ "atualizado": "2026-12-11T17:00:45.702Z",
  "navios": {
+  "UHL FABLE": {
+   "dia": "2026-12-12",
+   "txt": "12 dez",
+   "sit": ""
+  },
   "EFFY N": {
    "dia": "2026-12-11",
    "txt": "11 dez",
@@ -10,11 +15,6 @@
    "dia": "2026-12-13",
    "txt": "13 dez",
    "sit": "dentro do prazo"
-  },
-  "UHL FABLE": {
-   "dia": "2026-12-11",
-   "txt": "11 dez",
-   "sit": ""
   }
  }
 }
