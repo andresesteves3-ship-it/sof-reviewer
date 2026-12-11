@@ -54,5 +54,13 @@
   "total": 211261
  },
  "pdfsSeparados": true,
- "falhasSeguidas": 0
+ "falhasSeguidas": 0,
+ "pdfs": {
+  "em": "2026-12-11T06:20:29.497Z",
+  "ms": 21307,
+  "feitos": 1,
+  "erros": 0,
+  "faltam": 0
+ },
+ "pdfsEm": "2026-12-11T06:20:29.497Z"
 }
