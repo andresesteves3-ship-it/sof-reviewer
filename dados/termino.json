@@ -1,9 +1,14 @@
 {
- "atualizado": "2026-12-11T05:00:43.985Z",
+ "atualizado": "2026-12-11T11:00:51.173Z",
  "navios": {
   "EFFY N": {
    "dia": "2026-12-11",
    "txt": "11 dez",
+   "sit": "dentro do prazo"
+  },
+  "KEYAKI FORTUNE": {
+   "dia": "2026-12-13",
+   "txt": "13 dez",
    "sit": "dentro do prazo"
   },
   "UHL FABLE": {
