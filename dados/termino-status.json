@@ -1,14 +1,14 @@
 {
  "ok": true,
  "erro": "",
- "atualizado": "2026-12-12T11:00:52.975Z",
- "ultimoSucesso": "2026-12-12T11:00:52.975Z",
+ "atualizado": "2026-12-12T17:00:53.121Z",
+ "ultimoSucesso": "2026-12-12T17:00:53.121Z",
  "diag": {
   "cartoes": 3,
   "comPrevisao": 1,
   "amostra": [
-   "ELLA | TÉRMINO PREVISTO / — / no ritmo real — / operação concluída",
    "EFFY N | TÉRMINO PREVISTO / — / no ritmo real — / operação concluída",
+   "ELLA | TÉRMINO PREVISTO / — / no ritmo real — / operação concluída",
    "KEYAKI FORTUNE | TÉRMINO PREVISTO / 13 dez / no ritmo real 13 dez / dentro do prazo"
   ]
  },
