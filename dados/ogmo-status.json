@@ -1,15 +1,15 @@
 {
  "ok": false,
- "erro": "O site do OGMO deu \"500 - Erro de servidor interno\" (menu depois do login). Site: HTTP 500. Frames=[{\"sel\":0,\"tab\":0,\"inp\":0,\"txt\":\"Erro do Servidor 500 - Erro de servidor interno. Existe um problema com o recurso que você está procurando e ele não pode ser exibido.\"}]",
- "atualizado": "2026-12-14T10:15:54.518Z",
+ "erro": "O site do OGMO deu \"500 - Erro de servidor interno\" (tela de login). Site: HTTP 500. Frames=[{\"sel\":0,\"tab\":0,\"inp\":0,\"txt\":\"Erro do Servidor 500 - Erro de servidor interno. Existe um problema com o recurso que você está procurando e ele não pode ser exibido.\"}]",
+ "atualizado": "2026-12-14T10:26:37.400Z",
  "ultimoSucesso": "2026-12-14T08:45:48.963Z",
  "site": true,
  "tentativasEntrada": 3,
  "errosEntrada": [
-  "O site do OGMO deu \"500 - Erro de servidor interno\" (tela Requisição de Trabalha Site: HTTP 500.",
   "O site do OGMO deu \"500 - Erro de servidor interno\" (tela de login). Site: HTTP 500.",
-  "O site do OGMO deu \"500 - Erro de servidor interno\" (menu depois do login). Site: HTTP 500."
+  "O site do OGMO deu \"500 - Erro de servidor interno\" (tela de login). Site: HTTP 500.",
+  "O site do OGMO deu \"500 - Erro de servidor interno\" (tela de login). Site: HTTP 500."
  ],
- "proxTentativa": "2026-12-14T10:27:31.836Z",
- "falhasSeguidas": 1
+ "repeticao": true,
+ "falhasSeguidas": 2
 }
