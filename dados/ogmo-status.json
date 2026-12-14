@@ -1,23 +1,58 @@
 {
- "ok": false,
- "erro": "O site do OGMO deu \"500 - Erro de servidor interno\" (tela de login). Site: HTTP 500. Frames=[{\"sel\":0,\"tab\":0,\"inp\":0,\"txt\":\"Erro do Servidor 500 - Erro de servidor interno. Existe um problema com o recurso que você está procurando e ele não pode ser exibido.\"}]",
- "atualizado": "2026-12-14T10:26:37.400Z",
- "ultimoSucesso": "2026-12-14T08:45:48.963Z",
- "site": true,
- "tentativasEntrada": 3,
- "errosEntrada": [
-  "O site do OGMO deu \"500 - Erro de servidor interno\" (tela de login). Site: HTTP 500.",
-  "O site do OGMO deu \"500 - Erro de servidor interno\" (tela de login). Site: HTTP 500.",
-  "O site do OGMO deu \"500 - Erro de servidor interno\" (tela de login). Site: HTTP 500."
+ "ok": true,
+ "erro": "",
+ "atualizado": "2026-12-14T11:45:58.380Z",
+ "ultimoSucesso": "2026-12-14T11:45:58.380Z",
+ "total": 12,
+ "dias": [
+  {
+   "data": "13/12/2026",
+   "n": 8,
+   "erro": ""
+  },
+  {
+   "data": "14/12/2026",
+   "n": 4,
+   "erro": ""
+  },
+  {
+   "data": "15/12/2026",
+   "n": 0,
+   "erro": ""
+  }
  ],
- "repeticao": true,
- "falhasSeguidas": 2,
- "pdfs": {
-  "em": "2026-12-14T10:28:57.651Z",
-  "ms": 62,
-  "feitos": 0,
-  "erros": 0,
-  "faltam": 0
+ "diag": {
+  "frames": 1,
+  "tentativasEntrada": 1,
+  "recuperacoes": 1,
+  "reaproveitadas": 0,
+  "equipesLidas": 1,
+  "canceladasPuladas": 0,
+  "canceladasLidas": 0,
+  "semAtualizar": 1,
+  "ontemRepetido": 1,
+  "quemPediu": {
+   "lidas": 0,
+   "erros": 0,
+   "ms": 0,
+   "voltar": {
+    "ok": 0,
+    "recuperou": 0,
+    "nomes": "",
+    "bloqueado": ""
+   }
+  }
  },
- "pdfsEm": "2026-12-14T10:28:57.651Z"
+ "tempos": {
+  "visualizar": 0,
+  "login": 9644,
+  "dias": {
+   "14/12/2026": 66261,
+   "15/12/2026": 14942,
+   "13/12/2026": 0
+  },
+  "total": 90878
+ },
+ "pdfsSeparados": true,
+ "falhasSeguidas": 0
 }
