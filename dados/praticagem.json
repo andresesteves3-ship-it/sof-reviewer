@@ -1801,7 +1801,7 @@
      "vis": 1797137138897,
      "de": "TECONT2",
      "para": "",
-     "ult": 1797252052796,
+     "ult": 1797257962568,
      "st": "prevista"
     }
    ]
@@ -3111,7 +3111,7 @@
      "vis": 1796923031457,
      "de": "LARGO",
      "para": "",
-     "ult": 1797252052796,
+     "ult": 1797257962568,
      "st": "prevista"
     }
    ]
@@ -4988,11 +4988,15 @@
     {
      "t": 1797171332666,
      "e": "apareceu"
+    },
+    {
+     "t": 1797257962568,
+     "e": "alterada"
     }
    ],
    "man": [
     {
-     "pob": "15/12 16:00",
+     "pob": "15/12 15:00",
      "navio": "AKER WAYFARER AKER WAYFARER",
      "m": "E",
      "de": "",
@@ -5114,13 +5118,23 @@
     },
     {
      "m": "E",
+     "pob": "15/12 15:00",
+     "ts": 1797357600000,
+     "vis": 1797257962568,
+     "de": "",
+     "para": "SIDERURG2",
+     "ult": 1797257962568,
+     "st": "prevista"
+    },
+    {
+     "m": "E",
      "pob": "15/12 16:00",
      "ts": 1797361200000,
      "vis": 1797171332666,
      "de": "",
      "para": "SIDERURG2",
      "ult": 1797252052796,
-     "st": "prevista"
+     "st": "remarcada"
     }
    ]
   },
@@ -6031,12 +6045,8 @@
    ]
   },
   "SKANDI SALVADOR SKANDI SALVADOR": {
-   "est": "concluida",
+   "est": "marcada",
    "ev": [
-    {
-     "t": 1795705210307,
-     "e": "alterada"
-    },
     {
      "t": 1795718938671,
      "e": "concluida"
@@ -6112,15 +6122,19 @@
     {
      "t": 1796982932753,
      "e": "concluida"
+    },
+    {
+     "t": 1797257962568,
+     "e": "apareceu"
     }
    ],
    "man": [
     {
-     "pob": "11/12 05:00",
+     "pob": "15/12 06:00",
      "navio": "SKANDI SALVADOR SKANDI SALVADOR",
-     "m": "S",
-     "de": "A14-PETRB",
-     "para": "",
+     "m": "E",
+     "de": "",
+     "para": "SIDERURG2",
      "secao": "BAIA DE GUANABARA"
     }
    ],
@@ -6375,6 +6389,16 @@
      "para": "",
      "ult": 1796975600087,
      "st": "realizada"
+    },
+    {
+     "m": "E",
+     "pob": "15/12 06:00",
+     "ts": 1797325200000,
+     "vis": 1797257962568,
+     "de": "",
+     "para": "SIDERURG2",
+     "ult": 1797257962568,
+     "st": "prevista"
     }
    ]
   },
@@ -6551,7 +6575,7 @@
      "vis": 1797192032605,
      "de": "I COMPRIDA",
      "para": "",
-     "ult": 1797252052796,
+     "ult": 1797257962568,
      "st": "prevista"
     }
    ]
@@ -6828,17 +6852,13 @@
     {
      "t": 1796994450703,
      "e": "alterada"
+    },
+    {
+     "t": 1797257962568,
+     "e": "alterada"
     }
    ],
    "man": [
-    {
-     "pob": "14/12 08:30",
-     "navio": "MSC SPLENDIDA MSC SPLENDIDA",
-     "m": "E",
-     "de": "",
-     "para": "A4",
-     "secao": "BAIA DE GUANABARA"
-    },
     {
      "pob": "14/12 20:00",
      "navio": "MSC SPLENDIDA MSC SPLENDIDA",
@@ -6960,7 +6980,7 @@
      "de": "",
      "para": "A4",
      "ult": 1797252052796,
-     "st": "prevista"
+     "st": "realizada"
     },
     {
      "m": "E",
@@ -6979,7 +6999,7 @@
      "vis": 1795627651416,
      "de": "A4",
      "para": "",
-     "ult": 1797252052796,
+     "ult": 1797257962568,
      "st": "prevista"
     },
     {
@@ -6989,7 +7009,7 @@
      "vis": 1795631780922,
      "de": "",
      "para": "TPASSAGE2",
-     "ult": 1797252052796,
+     "ult": 1797257962568,
      "st": "prevista"
     },
     {
@@ -6999,7 +7019,7 @@
      "vis": 1795631780922,
      "de": "TPASSAGE2",
      "para": "",
-     "ult": 1797252052796,
+     "ult": 1797257962568,
      "st": "prevista"
     },
     {
@@ -7009,7 +7029,7 @@
      "vis": 1795700727400,
      "de": "",
      "para": "A4",
-     "ult": 1797252052796,
+     "ult": 1797257962568,
      "st": "prevista"
     },
     {
@@ -7019,7 +7039,7 @@
      "vis": 1795700727400,
      "de": "A4",
      "para": "",
-     "ult": 1797252052796,
+     "ult": 1797257962568,
      "st": "prevista"
     }
    ]
@@ -12038,60 +12058,6 @@
      "de": "PÁTIO 9",
      "para": "",
      "ult": 1795253889894,
-     "st": "realizada"
-    }
-   ]
-  },
-  "BOMAR OSPREY BOMAR OSPREY": {
-   "est": "concluida",
-   "ev": [
-    {
-     "t": 1794515683002,
-     "e": "apareceu"
-    },
-    {
-     "t": 1794574874220,
-     "e": "concluida"
-    },
-    {
-     "t": 1794616787799,
-     "e": "apareceu"
-    },
-    {
-     "t": 1794664786434,
-     "e": "concluida"
-    }
-   ],
-   "man": [
-    {
-     "pob": "14/11 08:30",
-     "navio": "BOMAR OSPREY BOMAR OSPREY",
-     "m": "S",
-     "de": "COSAN",
-     "para": "",
-     "secao": "BAIA DE GUANABARA"
-    }
-   ],
-   "nome": "BOMAR OSPREY BOMAR OSPREY",
-   "mov": [
-    {
-     "m": "E",
-     "pob": "13/11 08:00",
-     "ts": 1794567600000,
-     "vis": 1794515683002,
-     "de": "",
-     "para": "COSAN",
-     "ult": 1794569738900,
-     "st": "realizada"
-    },
-    {
-     "m": "S",
-     "pob": "14/11 08:30",
-     "ts": 1794655800000,
-     "vis": 1794616787799,
-     "de": "COSAN",
-     "para": "",
-     "ult": 1794653739177,
      "st": "realizada"
     }
    ]
@@ -17255,7 +17221,7 @@
    ]
   },
   "ABU AL ABYAD ABU AL ABYAD": {
-   "est": "concluida",
+   "est": "marcada",
    "ev": [
     {
      "t": 1795458658025,
@@ -17288,15 +17254,19 @@
     {
      "t": 1796902223757,
      "e": "concluida"
+    },
+    {
+     "t": 1797257962568,
+     "e": "apareceu"
     }
    ],
    "man": [
     {
-     "pob": "10/12 06:30",
+     "pob": "14/12 19:00",
      "navio": "ABU AL ABYAD ABU AL ABYAD",
      "m": "M",
-     "de": "PÁTIO 9",
-     "para": "A10",
+     "de": "A10",
+     "para": "PÁTIO 9",
      "secao": "BAIA DE GUANABARA"
     }
    ],
@@ -17341,6 +17311,16 @@
      "para": "A10",
      "ult": 1796885238219,
      "st": "realizada"
+    },
+    {
+     "m": "M",
+     "pob": "14/12 19:00",
+     "ts": 1797285600000,
+     "vis": 1797257962568,
+     "de": "A10",
+     "para": "PÁTIO 9",
+     "ult": 1797257962568,
+     "st": "prevista"
     }
    ]
   },
@@ -17472,6 +17452,10 @@
     {
      "t": 1797212728733,
      "e": "alterada"
+    },
+    {
+     "t": 1797257962568,
+     "e": "alterada"
     }
    ],
    "man": [
@@ -17484,7 +17468,7 @@
      "secao": "BAIA DE GUANABARA"
     },
     {
-     "pob": "15/12 06:00",
+     "pob": "14/12 19:00",
      "navio": "COSCO MALAYSIA COSCO MALAYSIA",
      "m": "S",
      "de": "TECONTPROLONG",
@@ -17531,7 +17515,7 @@
      "vis": 1797212728733,
      "de": "",
      "para": "TECONTPROLONG",
-     "ult": 1797252052796,
+     "ult": 1797257962568,
      "st": "prevista"
     },
     {
@@ -17546,13 +17530,23 @@
     },
     {
      "m": "S",
+     "pob": "14/12 19:00",
+     "ts": 1797285600000,
+     "vis": 1797257962568,
+     "de": "TECONTPROLONG",
+     "para": "",
+     "ult": 1797257962568,
+     "st": "prevista"
+    },
+    {
+     "m": "S",
      "pob": "15/12 06:00",
      "ts": 1797325200000,
      "vis": 1796699741008,
      "de": "TECONTPROLONG",
      "para": "",
      "ult": 1797252052796,
-     "st": "prevista"
+     "st": "remarcada"
     }
    ]
   },
@@ -18567,7 +18561,7 @@
      "vis": 1795631780922,
      "de": "",
      "para": "A5",
-     "ult": 1797252052796,
+     "ult": 1797257962568,
      "st": "prevista"
     },
     {
@@ -18577,7 +18571,7 @@
      "vis": 1795631780922,
      "de": "A5",
      "para": "",
-     "ult": 1797252052796,
+     "ult": 1797257962568,
      "st": "prevista"
     },
     {
@@ -18587,7 +18581,7 @@
      "vis": 1795700727400,
      "de": "",
      "para": "A4",
-     "ult": 1797252052796,
+     "ult": 1797257962568,
      "st": "prevista"
     },
     {
@@ -18597,7 +18591,7 @@
      "vis": 1795700727400,
      "de": "A4",
      "para": "",
-     "ult": 1797252052796,
+     "ult": 1797257962568,
      "st": "prevista"
     }
    ]
@@ -22751,7 +22745,7 @@
      "vis": 1796470233531,
      "de": "",
      "para": "TECONTPROLONG",
-     "ult": 1797252052796,
+     "ult": 1797257962568,
      "st": "prevista"
     },
     {
@@ -22761,7 +22755,7 @@
      "vis": 1796475636189,
      "de": "TECONTPROLONG",
      "para": "",
-     "ult": 1797252052796,
+     "ult": 1797257962568,
      "st": "prevista"
     }
    ]
@@ -24103,7 +24097,7 @@
      "vis": 1797249008650,
      "de": "TECONT3",
      "para": "",
-     "ult": 1797252052796,
+     "ult": 1797257962568,
      "st": "prevista"
     },
     {
@@ -24873,7 +24867,7 @@
      "vis": 1796746542311,
      "de": "",
      "para": "TECONT3",
-     "ult": 1797252052796,
+     "ult": 1797257962568,
      "st": "prevista"
     },
     {
@@ -24883,7 +24877,7 @@
      "vis": 1796746542311,
      "de": "TECONT3",
      "para": "",
-     "ult": 1797252052796,
+     "ult": 1797257962568,
      "st": "prevista"
     }
    ]
@@ -25187,7 +25181,7 @@
      "vis": 1797243571880,
      "de": "PS-1",
      "para": "WPT 82",
-     "ult": 1797252052796,
+     "ult": 1797257962568,
      "st": "prevista"
     }
    ]
@@ -25273,7 +25267,7 @@
      "vis": 1797207329774,
      "de": "PÁTIO 9",
      "para": "",
-     "ult": 1797252052796,
+     "ult": 1797257962568,
      "st": "prevista"
     }
    ]
@@ -25571,7 +25565,7 @@
    ]
   },
   "SKANDI BUZIOS SKANDI BUZIOS": {
-   "est": "concluida",
+   "est": "marcada",
    "ev": [
     {
      "t": 1796941622517,
@@ -25580,15 +25574,19 @@
     {
      "t": 1797089502579,
      "e": "concluida"
+    },
+    {
+     "t": 1797257962568,
+     "e": "apareceu"
     }
    ],
    "man": [
     {
-     "pob": "12/12 09:30",
+     "pob": "15/12 12:30",
      "navio": "SKANDI BUZIOS SKANDI BUZIOS",
-     "m": "E",
-     "de": "",
-     "para": "TERMINAL BARDELA",
+     "m": "S",
+     "de": "TERMINAL BARDELA",
+     "para": "",
      "secao": "BAIA DE GUANABARA"
     }
    ],
@@ -25603,6 +25601,16 @@
      "para": "TERMINAL BARDELA",
      "ult": 1797083128798,
      "st": "realizada"
+    },
+    {
+     "m": "S",
+     "pob": "15/12 12:30",
+     "ts": 1797348600000,
+     "vis": 1797257962568,
+     "de": "TERMINAL BARDELA",
+     "para": "",
+     "ult": 1797257962568,
+     "st": "prevista"
     }
    ]
   },
@@ -25805,7 +25813,7 @@
      "vis": 1797182790045,
      "de": "",
      "para": "TOLEO",
-     "ult": 1797252052796,
+     "ult": 1797257962568,
      "st": "prevista"
     },
     {
@@ -25859,7 +25867,7 @@
      "vis": 1797104870397,
      "de": "",
      "para": "TECONTPROLONG",
-     "ult": 1797252052796,
+     "ult": 1797257962568,
      "st": "prevista"
     },
     {
@@ -25879,7 +25887,7 @@
      "vis": 1797019120587,
      "de": "TECONTPROLONG",
      "para": "",
-     "ult": 1797252052796,
+     "ult": 1797257962568,
      "st": "prevista"
     }
    ]
@@ -25911,7 +25919,7 @@
      "vis": 1797021803324,
      "de": "",
      "para": "AFGRAGOATÁ",
-     "ult": 1797252052796,
+     "ult": 1797257962568,
      "st": "prevista"
     }
    ]
@@ -25975,7 +25983,7 @@
      "vis": 1797212728733,
      "de": "TECONT1",
      "para": "",
-     "ult": 1797252052796,
+     "ult": 1797257962568,
      "st": "prevista"
     },
     {
@@ -26087,7 +26095,7 @@
      "vis": 1797223529312,
      "de": "TECONT5",
      "para": "",
-     "ult": 1797252052796,
+     "ult": 1797257962568,
      "st": "prevista"
     }
    ]
@@ -26149,7 +26157,7 @@
      "vis": 1797249008650,
      "de": "",
      "para": "TECONT3",
-     "ult": 1797252052796,
+     "ult": 1797257962568,
      "st": "prevista"
     },
     {
@@ -26179,7 +26187,7 @@
      "vis": 1797252052796,
      "de": "TECONT3",
      "para": "",
-     "ult": 1797252052796,
+     "ult": 1797257962568,
      "st": "prevista"
     }
    ]
@@ -26211,7 +26219,7 @@
      "vis": 1797089502579,
      "de": "",
      "para": "TERMTRIGO",
-     "ult": 1797252052796,
+     "ult": 1797257962568,
      "st": "prevista"
     }
    ]
@@ -26251,7 +26259,7 @@
      "vis": 1797089502579,
      "de": "",
      "para": "TECONT3",
-     "ult": 1797252052796,
+     "ult": 1797257962568,
      "st": "prevista"
     },
     {
@@ -26261,7 +26269,7 @@
      "vis": 1797089502579,
      "de": "TECONT3",
      "para": "",
-     "ult": 1797252052796,
+     "ult": 1797257962568,
      "st": "prevista"
     }
    ]
@@ -26379,7 +26387,7 @@
      "vis": 1797164129842,
      "de": "TECONT4",
      "para": "",
-     "ult": 1797252052796,
+     "ult": 1797257962568,
      "st": "prevista"
     }
    ]
@@ -26411,7 +26419,7 @@
      "vis": 1797164129842,
      "de": "",
      "para": "WPT 64",
-     "ult": 1797252052796,
+     "ult": 1797257962568,
      "st": "prevista"
     }
    ]
@@ -26443,7 +26451,7 @@
      "vis": 1797181543479,
      "de": "",
      "para": "WPT 65",
-     "ult": 1797252052796,
+     "ult": 1797257962568,
      "st": "prevista"
     }
    ]
@@ -26483,7 +26491,7 @@
      "vis": 1797181543479,
      "de": "",
      "para": "TECONTPROLONG",
-     "ult": 1797252052796,
+     "ult": 1797257962568,
      "st": "prevista"
     },
     {
@@ -26493,7 +26501,7 @@
      "vis": 1797181543479,
      "de": "TECONTPROLONG",
      "para": "",
-     "ult": 1797252052796,
+     "ult": 1797257962568,
      "st": "prevista"
     }
    ]
@@ -26533,7 +26541,7 @@
      "vis": 1797182790045,
      "de": "",
      "para": "TECONT1",
-     "ult": 1797252052796,
+     "ult": 1797257962568,
      "st": "prevista"
     },
     {
@@ -26543,17 +26551,17 @@
      "vis": 1797182790045,
      "de": "TECONT1",
      "para": "",
-     "ult": 1797252052796,
+     "ult": 1797257962568,
      "st": "prevista"
     }
    ]
   }
  },
- "ok": false,
- "erro": "fetch failed",
- "atualizado": "2026-12-14T13:47:17.095Z",
- "ultimoSucesso": "2026-12-14T12:40:52.796Z",
- "total": 41,
+ "ok": true,
+ "erro": "",
+ "atualizado": "2026-12-14T14:19:22.568Z",
+ "ultimoSucesso": "2026-12-14T14:19:22.568Z",
+ "total": 43,
  "secoes": [
   "BAIA DE GUANABARA",
   "BAIA DE SEPETIBA",
