@@ -11,5 +11,13 @@
   "O site do OGMO deu \"500 - Erro de servidor interno\" (tela de login). Site: HTTP 500."
  ],
  "repeticao": true,
- "falhasSeguidas": 2
+ "falhasSeguidas": 2,
+ "pdfs": {
+  "em": "2026-12-14T10:28:57.651Z",
+  "ms": 62,
+  "feitos": 0,
+  "erros": 0,
+  "faltam": 0
+ },
+ "pdfsEm": "2026-12-14T10:28:57.651Z"
 }
