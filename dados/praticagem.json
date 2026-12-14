@@ -26549,9 +26549,9 @@
    ]
   }
  },
- "ok": true,
- "erro": "",
- "atualizado": "2026-12-14T12:40:52.796Z",
+ "ok": false,
+ "erro": "fetch failed",
+ "atualizado": "2026-12-14T13:47:17.095Z",
  "ultimoSucesso": "2026-12-14T12:40:52.796Z",
  "total": 41,
  "secoes": [
