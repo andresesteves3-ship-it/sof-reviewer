@@ -1,15 +1,58 @@
 {
- "ok": false,
- "erro": "O site do OGMO devolveu uma página em branco (tela Requisição de Trabalhadores). Site: HTTP 200. Frames=[{\"sel\":0,\"tab\":0,\"inp\":0,\"txt\":\"\"}]",
- "atualizado": "2026-12-16T17:01:05.571Z",
- "ultimoSucesso": "2026-12-16T15:31:07.590Z",
- "site": true,
- "tentativasEntrada": 3,
- "errosEntrada": [
-  "O site do OGMO devolveu uma página em branco (menu depois do login). Site: HTTP 200.",
-  "O site do OGMO devolveu uma página em branco (menu depois do login). Site: HTTP 200.",
-  "O site do OGMO devolveu uma página em branco (tela Requisição de Trabalhadores). Site: HTTP 200."
+ "ok": true,
+ "erro": "",
+ "atualizado": "2026-12-16T17:12:38.346Z",
+ "ultimoSucesso": "2026-12-16T17:12:38.346Z",
+ "total": 9,
+ "dias": [
+  {
+   "data": "15/12/2026",
+   "n": 4,
+   "erro": ""
+  },
+  {
+   "data": "16/12/2026",
+   "n": 5,
+   "erro": ""
+  },
+  {
+   "data": "17/12/2026",
+   "n": 0,
+   "erro": ""
+  }
  ],
- "proxTentativa": "2026-12-16T17:13:32.289Z",
- "falhasSeguidas": 1
+ "diag": {
+  "frames": 1,
+  "tentativasEntrada": 1,
+  "recuperacoes": 0,
+  "reaproveitadas": 0,
+  "equipesLidas": 4,
+  "canceladasPuladas": 0,
+  "canceladasLidas": 0,
+  "semAtualizar": 0,
+  "ontemRepetido": 1,
+  "quemPediu": {
+   "lidas": 0,
+   "erros": 0,
+   "ms": 0,
+   "voltar": {
+    "ok": 0,
+    "recuperou": 0,
+    "nomes": "",
+    "bloqueado": ""
+   }
+  }
+ },
+ "tempos": {
+  "visualizar": 0,
+  "login": 10648,
+  "dias": {
+   "16/12/2026": 13260,
+   "17/12/2026": 14998,
+   "15/12/2026": 0
+  },
+  "total": 38960
+ },
+ "pdfsSeparados": true,
+ "falhasSeguidas": 0
 }
