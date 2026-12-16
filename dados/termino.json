@@ -1,4 +1,10 @@
 {
- "atualizado": "2026-12-16T11:00:57.536Z",
- "navios": {}
+ "atualizado": "2026-12-16T17:01:09.478Z",
+ "navios": {
+  "WADOWICE II": {
+   "dia": "2026-12-28",
+   "txt": "28 dez",
+   "sit": ""
+  }
+ }
 }
