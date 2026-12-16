@@ -1,38 +1,44 @@
 {
  "ok": true,
  "erro": "",
- "atualizado": "2026-12-16T08:34:08.965Z",
- "ultimoSucesso": "2026-12-16T08:34:08.965Z",
+ "atualizado": "2026-12-16T14:04:51.235Z",
+ "ultimoSucesso": "2026-12-16T14:04:51.235Z",
  "dias": [
   {
    "data": "16/12/2026",
-   "reqs": 4,
-   "escaladas": 2
+   "reqs": 5,
+   "escaladas": 5
   },
   {
    "data": "17/12/2026",
-   "reqs": 0,
-   "escaladas": 0
+   "erro": "O site do OGMO devolveu uma página em branco (tela de requisições)."
   }
  ],
  "da9": [
   {
-   "req": "25053819-1",
+   "req": "25053821-1",
    "data": "16/12/2026",
-   "n": 33,
+   "n": 23,
    "erro": "",
    "aviso": ""
   },
   {
-   "req": "25053820-1",
+   "req": "25053822-1",
    "data": "16/12/2026",
    "n": 1,
    "erro": "",
    "aviso": ""
+  },
+  {
+   "req": "25053823-1",
+   "data": "16/12/2026",
+   "n": 8,
+   "erro": "",
+   "aviso": ""
   }
  ],
- "novos": 0,
- "total": 635,
+ "novos": 1,
+ "total": 636,
  "diag": {
   "da9": [
    {
