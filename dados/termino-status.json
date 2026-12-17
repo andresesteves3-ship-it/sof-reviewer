@@ -1,14 +1,13 @@
 {
  "ok": true,
  "erro": "",
- "atualizado": "2026-12-17T11:10:05.835Z",
- "ultimoSucesso": "2026-12-17T11:10:05.835Z",
+ "atualizado": "2026-12-17T17:01:10.602Z",
+ "ultimoSucesso": "2026-12-17T17:01:10.602Z",
  "diag": {
-  "cartoes": 2,
+  "cartoes": 1,
   "comPrevisao": 1,
   "amostra": [
-   "WADOWICE II | TÉRMINO PREVISTO / 17 dez / no ritmo real 28 dez / PRANCHA T/DIA",
-   "KEYAKI FORTUNE | TÉRMINO PREVISTO / — / no ritmo real — / operação concluída"
+   "WADOWICE II | TÉRMINO PREVISTO / 18 dez / no ritmo real 31 dez / PRANCHA T/DIA"
   ]
  },
  "falhasSeguidas": 0
