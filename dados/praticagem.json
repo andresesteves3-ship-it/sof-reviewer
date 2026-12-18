@@ -373,7 +373,7 @@
      "vis": 1797597450501,
      "de": "",
      "para": "BRASKEM",
-     "ult": 1797601291349,
+     "ult": 1797603203919,
      "st": "prevista"
     }
    ]
@@ -1061,7 +1061,7 @@
      "vis": 1797595535905,
      "de": "",
      "para": "TECONTPROLONG",
-     "ult": 1797601291349,
+     "ult": 1797603203919,
      "st": "prevista"
     },
     {
@@ -1081,7 +1081,7 @@
      "vis": 1797601291349,
      "de": "TECONTPROLONG",
      "para": "TECONT4",
-     "ult": 1797601291349,
+     "ult": 1797603203919,
      "st": "prevista"
     },
     {
@@ -1091,7 +1091,7 @@
      "vis": 1797601291349,
      "de": "TECONT4",
      "para": "",
-     "ult": 1797601291349,
+     "ult": 1797603203919,
      "st": "prevista"
     }
    ]
@@ -1825,7 +1825,7 @@
      "vis": 1797601291349,
      "de": "",
      "para": "TECONT4",
-     "ult": 1797601291349,
+     "ult": 1797603203919,
      "st": "prevista"
     },
     {
@@ -1835,7 +1835,7 @@
      "vis": 1797601291349,
      "de": "TECONT4",
      "para": "",
-     "ult": 1797601291349,
+     "ult": 1797603203919,
      "st": "prevista"
     }
    ]
@@ -4717,7 +4717,7 @@
      "vis": 1797593616738,
      "de": "TECONT4",
      "para": "",
-     "ult": 1797601291349,
+     "ult": 1797603203919,
      "st": "prevista"
     }
    ]
@@ -5832,11 +5832,15 @@
     {
      "t": 1797591688125,
      "e": "alterada"
+    },
+    {
+     "t": 1797603203919,
+     "e": "alterada"
     }
    ],
    "man": [
     {
-     "pob": "18/12 13:00",
+     "pob": "18/12 16:00",
      "navio": "SKANDI ACHIEVER SKANDI ACHIEVER",
      "m": "S",
      "de": "BACS",
@@ -5944,6 +5948,16 @@
      "de": "BACS",
      "para": "",
      "ult": 1797601291349,
+     "st": "remarcada"
+    },
+    {
+     "m": "S",
+     "pob": "18/12 16:00",
+     "ts": 1797620400000,
+     "vis": 1797603203919,
+     "de": "BACS",
+     "para": "",
+     "ult": 1797603203919,
      "st": "prevista"
     }
    ]
@@ -7155,7 +7169,7 @@
      "vis": 1795631780922,
      "de": "",
      "para": "TPASSAGE1",
-     "ult": 1797601291349,
+     "ult": 1797603203919,
      "st": "prevista"
     },
     {
@@ -7165,7 +7179,7 @@
      "vis": 1795631780922,
      "de": "TPASSAGE1",
      "para": "",
-     "ult": 1797601291349,
+     "ult": 1797603203919,
      "st": "prevista"
     },
     {
@@ -7175,7 +7189,7 @@
      "vis": 1795700727400,
      "de": "",
      "para": "A4",
-     "ult": 1797601291349,
+     "ult": 1797603203919,
      "st": "prevista"
     },
     {
@@ -7185,7 +7199,7 @@
      "vis": 1795700727400,
      "de": "A4",
      "para": "",
-     "ult": 1797601291349,
+     "ult": 1797603203919,
      "st": "prevista"
     }
    ]
@@ -7831,7 +7845,7 @@
    ]
   },
   "WINDEA CURIE WINDEA CURIE": {
-   "est": "marcada",
+   "est": "concluida",
    "ev": [
     {
      "t": 1793922693949,
@@ -7884,6 +7898,10 @@
     {
      "t": 1797517488708,
      "e": "apareceu"
+    },
+    {
+     "t": 1797603203919,
+     "e": "concluida"
     }
    ],
    "man": [
@@ -7966,7 +7984,7 @@
      "de": "",
      "para": "LARGO",
      "ult": 1797601291349,
-     "st": "prevista"
+     "st": "realizada"
     }
    ]
   },
@@ -11889,7 +11907,7 @@
      "vis": 1797593616738,
      "de": "TECONT3",
      "para": "",
-     "ult": 1797601291349,
+     "ult": 1797603203919,
      "st": "prevista"
     }
    ]
@@ -12899,7 +12917,7 @@
    ]
   },
   "CMA CGM SILVER CMA CGM SILVER": {
-   "est": "marcada",
+   "est": "concluida",
    "ev": [
     {
      "t": 1795025886665,
@@ -12968,6 +12986,10 @@
     {
      "t": 1797591688125,
      "e": "apareceu"
+    },
+    {
+     "t": 1797603203919,
+     "e": "concluida"
     }
    ],
    "man": [
@@ -13150,7 +13172,7 @@
      "de": "VISITA",
      "para": "",
      "ult": 1797601291349,
-     "st": "prevista"
+     "st": "realizada"
     }
    ]
   },
@@ -14017,7 +14039,7 @@
      "vis": 1797542529179,
      "de": "PS-2",
      "para": "",
-     "ult": 1797601291349,
+     "ult": 1797603203919,
      "st": "prevista"
     }
    ]
@@ -16477,7 +16499,7 @@
      "vis": 1797565542836,
      "de": "",
      "para": "TECONT5",
-     "ult": 1797601291349,
+     "ult": 1797603203919,
      "st": "prevista"
     },
     {
@@ -16497,7 +16519,7 @@
      "vis": 1797519654746,
      "de": "TECONT5",
      "para": "",
-     "ult": 1797601291349,
+     "ult": 1797603203919,
      "st": "prevista"
     }
    ]
@@ -16955,7 +16977,7 @@
      "vis": 1795631780922,
      "de": "",
      "para": "A4",
-     "ult": 1797601291349,
+     "ult": 1797603203919,
      "st": "prevista"
     },
     {
@@ -16965,7 +16987,7 @@
      "vis": 1795631780922,
      "de": "A4",
      "para": "",
-     "ult": 1797601291349,
+     "ult": 1797603203919,
      "st": "prevista"
     },
     {
@@ -16975,7 +16997,7 @@
      "vis": 1795700727400,
      "de": "",
      "para": "A4",
-     "ult": 1797601291349,
+     "ult": 1797603203919,
      "st": "prevista"
     },
     {
@@ -16985,7 +17007,7 @@
      "vis": 1795700727400,
      "de": "A4",
      "para": "",
-     "ult": 1797601291349,
+     "ult": 1797603203919,
      "st": "prevista"
     }
    ]
@@ -20791,7 +20813,7 @@
      "vis": 1797593616738,
      "de": "",
      "para": "TECONT3",
-     "ult": 1797601291349,
+     "ult": 1797603203919,
      "st": "prevista"
     },
     {
@@ -20801,7 +20823,7 @@
      "vis": 1797593616738,
      "de": "TECONT3",
      "para": "",
-     "ult": 1797601291349,
+     "ult": 1797603203919,
      "st": "prevista"
     }
    ]
@@ -21275,7 +21297,7 @@
      "vis": 1796470233531,
      "de": "",
      "para": "TECONTPROLONG",
-     "ult": 1797601291349,
+     "ult": 1797603203919,
      "st": "prevista"
     },
     {
@@ -21285,7 +21307,7 @@
      "vis": 1796475636189,
      "de": "TECONTPROLONG",
      "para": "",
-     "ult": 1797601291349,
+     "ult": 1797603203919,
      "st": "prevista"
     }
    ]
@@ -23487,7 +23509,7 @@
      "vis": 1796746542311,
      "de": "",
      "para": "TECONT3",
-     "ult": 1797601291349,
+     "ult": 1797603203919,
      "st": "prevista"
     },
     {
@@ -23497,7 +23519,7 @@
      "vis": 1796746542311,
      "de": "TECONT3",
      "para": "",
-     "ult": 1797601291349,
+     "ult": 1797603203919,
      "st": "prevista"
     }
    ]
@@ -24575,7 +24597,7 @@
      "vis": 1797104870397,
      "de": "",
      "para": "TECONTPROLONG",
-     "ult": 1797601291349,
+     "ult": 1797603203919,
      "st": "prevista"
     },
     {
@@ -24595,7 +24617,7 @@
      "vis": 1797019120587,
      "de": "TECONTPROLONG",
      "para": "",
-     "ult": 1797601291349,
+     "ult": 1797603203919,
      "st": "prevista"
     }
    ]
@@ -25625,7 +25647,7 @@
      "vis": 1797269106614,
      "de": "",
      "para": "A4",
-     "ult": 1797601291349,
+     "ult": 1797603203919,
      "st": "prevista"
     },
     {
@@ -25635,7 +25657,7 @@
      "vis": 1797269106614,
      "de": "A4",
      "para": "",
-     "ult": 1797601291349,
+     "ult": 1797603203919,
      "st": "prevista"
     }
    ]
@@ -25783,7 +25805,7 @@
      "vis": 1797348205635,
      "de": "",
      "para": "TOLEO",
-     "ult": 1797601291349,
+     "ult": 1797603203919,
      "st": "prevista"
     },
     {
@@ -25793,7 +25815,7 @@
      "vis": 1797436850147,
      "de": "TOLEO",
      "para": "",
-     "ult": 1797601291349,
+     "ult": 1797603203919,
      "st": "prevista"
     }
    ]
@@ -25889,7 +25911,7 @@
      "vis": 1797601291349,
      "de": "LARGO",
      "para": "",
-     "ult": 1797601291349,
+     "ult": 1797603203919,
      "st": "prevista"
     }
    ]
@@ -26175,7 +26197,7 @@
      "vis": 1797595535905,
      "de": "TECONT1",
      "para": "",
-     "ult": 1797601291349,
+     "ult": 1797603203919,
      "st": "prevista"
     }
    ]
@@ -26317,7 +26339,7 @@
      "vis": 1797425065874,
      "de": "",
      "para": "TECONT2",
-     "ult": 1797601291349,
+     "ult": 1797603203919,
      "st": "prevista"
     },
     {
@@ -26327,7 +26349,7 @@
      "vis": 1797425065874,
      "de": "TECONT2",
      "para": "",
-     "ult": 1797601291349,
+     "ult": 1797603203919,
      "st": "prevista"
     }
    ]
@@ -26367,7 +26389,7 @@
      "vis": 1797425909363,
      "de": "",
      "para": "TECONT3",
-     "ult": 1797601291349,
+     "ult": 1797603203919,
      "st": "prevista"
     },
     {
@@ -26377,7 +26399,7 @@
      "vis": 1797425909363,
      "de": "TECONT3",
      "para": "",
-     "ult": 1797601291349,
+     "ult": 1797603203919,
      "st": "prevista"
     }
    ]
@@ -26596,6 +26618,10 @@
     {
      "t": 1797530222918,
      "e": "apareceu"
+    },
+    {
+     "t": 1797603203919,
+     "e": "alterada"
     }
    ],
    "man": [
@@ -26608,7 +26634,7 @@
      "secao": "BAIA DE GUANABARA"
     },
     {
-     "pob": "19/12 08:30",
+     "pob": "19/12 18:00",
      "navio": "XIAMEN EXPRESS XIAMEN EXPRESS",
      "m": "S",
      "de": "TECONT2",
@@ -26625,7 +26651,7 @@
      "vis": 1797530222918,
      "de": "",
      "para": "TECONT2",
-     "ult": 1797601291349,
+     "ult": 1797603203919,
      "st": "prevista"
     },
     {
@@ -26636,6 +26662,16 @@
      "de": "TECONT2",
      "para": "",
      "ult": 1797601291349,
+     "st": "remarcada"
+    },
+    {
+     "m": "S",
+     "pob": "19/12 18:00",
+     "ts": 1797714000000,
+     "vis": 1797603203919,
+     "de": "TECONT2",
+     "para": "",
+     "ult": 1797603203919,
      "st": "prevista"
     }
    ]
@@ -26667,7 +26703,7 @@
      "vis": 1797595535905,
      "de": "",
      "para": "VISITA S",
-     "ult": 1797601291349,
+     "ult": 1797603203919,
      "st": "prevista"
     }
    ]
@@ -26707,7 +26743,7 @@
      "vis": 1797601291349,
      "de": "",
      "para": "TECONT3",
-     "ult": 1797601291349,
+     "ult": 1797603203919,
      "st": "prevista"
     },
     {
@@ -26717,7 +26753,107 @@
      "vis": 1797601291349,
      "de": "TECONT3",
      "para": "",
-     "ult": 1797601291349,
+     "ult": 1797603203919,
+     "st": "prevista"
+    }
+   ]
+  },
+  "XIN WEI HAI XIN WEI HAI": {
+   "est": "marcada",
+   "ev": [
+    {
+     "t": 1797603203919,
+     "e": "apareceu"
+    }
+   ],
+   "man": [
+    {
+     "pob": "19/12 22:30",
+     "navio": "XIN WEI HAI XIN WEI HAI",
+     "m": "E",
+     "de": "",
+     "para": "TECONTPROLONG",
+     "secao": "BAIA DE GUANABARA"
+    },
+    {
+     "pob": "20/12 10:00",
+     "navio": "XIN WEI HAI XIN WEI HAI",
+     "m": "S",
+     "de": "TECONTPROLONG",
+     "para": "",
+     "secao": "BAIA DE GUANABARA"
+    }
+   ],
+   "nome": "XIN WEI HAI XIN WEI HAI",
+   "mov": [
+    {
+     "m": "E",
+     "pob": "19/12 22:30",
+     "ts": 1797730200000,
+     "vis": 1797603203919,
+     "de": "",
+     "para": "TECONTPROLONG",
+     "ult": 1797603203919,
+     "st": "prevista"
+    },
+    {
+     "m": "S",
+     "pob": "20/12 10:00",
+     "ts": 1797771600000,
+     "vis": 1797603203919,
+     "de": "TECONTPROLONG",
+     "para": "",
+     "ult": 1797603203919,
+     "st": "prevista"
+    }
+   ]
+  },
+  "CMA CGM FRANCOISE SAGAN CMA CGM FRANCOISE SAGAN": {
+   "est": "marcada",
+   "ev": [
+    {
+     "t": 1797603203919,
+     "e": "apareceu"
+    }
+   ],
+   "man": [
+    {
+     "pob": "20/12 14:00",
+     "navio": "CMA CGM FRANCOISE SAGAN CMA CGM FRANCOISE SAGAN",
+     "m": "E",
+     "de": "",
+     "para": "TECONT1",
+     "secao": "BAIA DE GUANABARA"
+    },
+    {
+     "pob": "21/12 07:00",
+     "navio": "CMA CGM FRANCOISE SAGAN CMA CGM FRANCOISE SAGAN",
+     "m": "S",
+     "de": "TECONT1",
+     "para": "",
+     "secao": "BAIA DE GUANABARA"
+    }
+   ],
+   "nome": "CMA CGM FRANCOISE SAGAN CMA CGM FRANCOISE SAGAN",
+   "mov": [
+    {
+     "m": "E",
+     "pob": "20/12 14:00",
+     "ts": 1797786000000,
+     "vis": 1797603203919,
+     "de": "",
+     "para": "TECONT1",
+     "ult": 1797603203919,
+     "st": "prevista"
+    },
+    {
+     "m": "S",
+     "pob": "21/12 07:00",
+     "ts": 1797847200000,
+     "vis": 1797603203919,
+     "de": "TECONT1",
+     "para": "",
+     "ult": 1797603203919,
      "st": "prevista"
     }
    ]
@@ -26725,9 +26861,9 @@
  },
  "ok": true,
  "erro": "",
- "atualizado": "2026-12-18T13:41:31.349Z",
- "ultimoSucesso": "2026-12-18T13:41:31.349Z",
- "total": 45,
+ "atualizado": "2026-12-18T14:13:23.919Z",
+ "ultimoSucesso": "2026-12-18T14:13:23.919Z",
+ "total": 47,
  "secoes": [
   "BAIA DE GUANABARA",
   "BAIA DE SEPETIBA",
