@@ -1,13 +1,13 @@
 {
  "ok": true,
  "erro": "",
- "atualizado": "2026-12-19T05:00:58.747Z",
- "ultimoSucesso": "2026-12-19T05:00:58.747Z",
+ "atualizado": "2026-12-19T10:14:25.504Z",
+ "ultimoSucesso": "2026-12-19T10:14:25.504Z",
  "diag": {
   "cartoes": 1,
   "comPrevisao": 1,
   "amostra": [
-   "WADOWICE II | TÉRMINO PREVISTO / 20 dez / no ritmo real 29 dez / PRANCHA T/DIA"
+   "WADOWICE II | TÉRMINO PREVISTO / 20 dez / no ritmo real 28 dez / PRANCHA T/DIA"
   ]
  },
  "falhasSeguidas": 0
