@@ -373,7 +373,7 @@
      "vis": 1797597450501,
      "de": "",
      "para": "BRASKEM",
-     "ult": 1797763545218,
+     "ult": 1797768943004,
      "st": "prevista"
     }
    ]
@@ -1811,7 +1811,7 @@
      "vis": 1797601291349,
      "de": "TECONT4",
      "para": "",
-     "ult": 1797763545218,
+     "ult": 1797768943004,
      "st": "prevista"
     }
    ]
@@ -6881,7 +6881,7 @@
      "vis": 1795631780922,
      "de": "",
      "para": "TPASSAGE1",
-     "ult": 1797763545218,
+     "ult": 1797768943004,
      "st": "prevista"
     },
     {
@@ -6891,7 +6891,7 @@
      "vis": 1795631780922,
      "de": "TPASSAGE1",
      "para": "",
-     "ult": 1797763545218,
+     "ult": 1797768943004,
      "st": "prevista"
     },
     {
@@ -6901,7 +6901,7 @@
      "vis": 1795700727400,
      "de": "",
      "para": "A4",
-     "ult": 1797763545218,
+     "ult": 1797768943004,
      "st": "prevista"
     },
     {
@@ -6911,7 +6911,7 @@
      "vis": 1795700727400,
      "de": "A4",
      "para": "",
-     "ult": 1797763545218,
+     "ult": 1797768943004,
      "st": "prevista"
     }
    ]
@@ -10429,7 +10429,7 @@
    ]
   },
   "MILTON SANTOS MILTON SANTOS": {
-   "est": "marcada",
+   "est": "concluida",
    "ev": [
     {
      "t": 1794598547403,
@@ -10470,6 +10470,10 @@
     {
      "t": 1797711175105,
      "e": "apareceu"
+    },
+    {
+     "t": 1797768943004,
+     "e": "concluida"
     }
    ],
    "man": [
@@ -10542,7 +10546,7 @@
      "de": "",
      "para": "AF GNL",
      "ult": 1797763545218,
-     "st": "prevista"
+     "st": "realizada"
     }
    ]
   },
@@ -12990,74 +12994,6 @@
      "de": "PP-1",
      "para": "",
      "ult": 1796840794123,
-     "st": "realizada"
-    }
-   ]
-  },
-  "COOPER ISLAND COOPER ISLAND": {
-   "est": "concluida",
-   "ev": [
-    {
-     "t": 1795065324102,
-     "e": "apareceu"
-    },
-    {
-     "t": 1795093568449,
-     "e": "concluida"
-    },
-    {
-     "t": 1795140683906,
-     "e": "apareceu"
-    },
-    {
-     "t": 1795150828134,
-     "e": "alterada"
-    },
-    {
-     "t": 1795172105575,
-     "e": "concluida"
-    }
-   ],
-   "man": [
-    {
-     "pob": "20/11 06:00",
-     "navio": "COOPER ISLAND COOPER ISLAND",
-     "m": "S",
-     "de": "FEITICEIRA - 2F03",
-     "para": "",
-     "secao": "BAIA DE GUANABARA"
-    }
-   ],
-   "nome": "COOPER ISLAND COOPER ISLAND",
-   "mov": [
-    {
-     "m": "E",
-     "pob": "19/11 09:00",
-     "ts": 1795089600000,
-     "vis": 1795065324102,
-     "de": "",
-     "para": "FEITICEIRA - 2F03",
-     "ult": 1795092724663,
-     "st": "realizada"
-    },
-    {
-     "m": "S",
-     "pob": "20/11 02:30",
-     "ts": 1795152600000,
-     "vis": 1795140683906,
-     "de": "FEITICEIRA - 2F03",
-     "para": "",
-     "ult": 1795140683906,
-     "st": "realizada"
-    },
-    {
-     "m": "S",
-     "pob": "20/11 06:00",
-     "ts": 1795165200000,
-     "vis": 1795150828134,
-     "de": "FEITICEIRA - 2F03",
-     "para": "",
-     "ult": 1795167026614,
      "st": "realizada"
     }
    ]
@@ -16525,7 +16461,7 @@
      "vis": 1795631780922,
      "de": "",
      "para": "A4",
-     "ult": 1797763545218,
+     "ult": 1797768943004,
      "st": "prevista"
     },
     {
@@ -16535,7 +16471,7 @@
      "vis": 1795631780922,
      "de": "A4",
      "para": "",
-     "ult": 1797763545218,
+     "ult": 1797768943004,
      "st": "prevista"
     },
     {
@@ -16545,7 +16481,7 @@
      "vis": 1795700727400,
      "de": "",
      "para": "A4",
-     "ult": 1797763545218,
+     "ult": 1797768943004,
      "st": "prevista"
     },
     {
@@ -16555,7 +16491,7 @@
      "vis": 1795700727400,
      "de": "A4",
      "para": "",
-     "ult": 1797763545218,
+     "ult": 1797768943004,
      "st": "prevista"
     }
    ]
@@ -20107,7 +20043,7 @@
    ]
   },
   "ALESSANDRO VOLTA ALESSANDRO VOLTA": {
-   "est": "marcada",
+   "est": "cancelada",
    "ev": [
     {
      "t": 1796385153370,
@@ -20136,6 +20072,10 @@
     {
      "t": 1797630365643,
      "e": "apareceu"
+    },
+    {
+     "t": 1797768943004,
+     "e": "cancelada"
     }
    ],
    "man": [
@@ -20188,7 +20128,7 @@
      "de": "WPT 61",
      "para": "I. REDONDA",
      "ult": 1797763545218,
-     "st": "prevista"
+     "st": "cancelada"
     }
    ]
   },
@@ -20943,7 +20883,7 @@
      "vis": 1797703246875,
      "de": "",
      "para": "TECONTPROLONG",
-     "ult": 1797763545218,
+     "ult": 1797768943004,
      "st": "prevista"
     },
     {
@@ -20953,7 +20893,7 @@
      "vis": 1796475636189,
      "de": "TECONTPROLONG",
      "para": "",
-     "ult": 1797763545218,
+     "ult": 1797768943004,
      "st": "prevista"
     }
    ]
@@ -23155,7 +23095,7 @@
      "vis": 1796746542311,
      "de": "",
      "para": "TECONT3",
-     "ult": 1797763545218,
+     "ult": 1797768943004,
      "st": "prevista"
     },
     {
@@ -23165,7 +23105,7 @@
      "vis": 1796746542311,
      "de": "TECONT3",
      "para": "",
-     "ult": 1797763545218,
+     "ult": 1797768943004,
      "st": "prevista"
     }
    ]
@@ -24279,7 +24219,7 @@
      "vis": 1797104870397,
      "de": "",
      "para": "TECONTPROLONG",
-     "ult": 1797763545218,
+     "ult": 1797768943004,
      "st": "prevista"
     },
     {
@@ -24299,7 +24239,7 @@
      "vis": 1797019120587,
      "de": "TECONTPROLONG",
      "para": "",
-     "ult": 1797763545218,
+     "ult": 1797768943004,
      "st": "prevista"
     }
    ]
@@ -24631,7 +24571,7 @@
    ]
   },
   "CETUS SPADE CETUS SPADE": {
-   "est": "concluida",
+   "est": "marcada",
    "ev": [
     {
      "t": 1797089502579,
@@ -24640,15 +24580,19 @@
     {
      "t": 1797338605075,
      "e": "concluida"
+    },
+    {
+     "t": 1797768943004,
+     "e": "apareceu"
     }
    ],
    "man": [
     {
-     "pob": "15/12 05:00",
+     "pob": "21/12 01:00",
      "navio": "CETUS SPADE CETUS SPADE",
-     "m": "E",
-     "de": "",
-     "para": "TERMTRIGO",
+     "m": "S",
+     "de": "TERMTRIGO",
+     "para": "",
      "secao": "BAIA DE GUANABARA"
     }
    ],
@@ -24663,6 +24607,16 @@
      "para": "TERMTRIGO",
      "ult": 1797336683823,
      "st": "realizada"
+    },
+    {
+     "m": "S",
+     "pob": "21/12 01:00",
+     "ts": 1797825600000,
+     "vis": 1797768943004,
+     "de": "TERMTRIGO",
+     "para": "",
+     "ult": 1797768943004,
+     "st": "prevista"
     }
    ]
   },
@@ -25329,7 +25283,7 @@
      "vis": 1797269106614,
      "de": "",
      "para": "A4",
-     "ult": 1797763545218,
+     "ult": 1797768943004,
      "st": "prevista"
     },
     {
@@ -25339,7 +25293,7 @@
      "vis": 1797269106614,
      "de": "A4",
      "para": "",
-     "ult": 1797763545218,
+     "ult": 1797768943004,
      "st": "prevista"
     }
    ]
@@ -25511,7 +25465,7 @@
      "vis": 1797615337970,
      "de": "",
      "para": "TOLEO",
-     "ult": 1797763545218,
+     "ult": 1797768943004,
      "st": "prevista"
     },
     {
@@ -25521,7 +25475,7 @@
      "vis": 1797615337970,
      "de": "TOLEO",
      "para": "",
-     "ult": 1797763545218,
+     "ult": 1797768943004,
      "st": "prevista"
     }
    ]
@@ -26033,7 +25987,7 @@
    ]
   },
   "MSC INGRID MSC INGRID": {
-   "est": "cancelada",
+   "est": "marcada",
    "ev": [
     {
      "t": 1797425065874,
@@ -26050,11 +26004,15 @@
     {
      "t": 1797695141513,
      "e": "cancelada"
+    },
+    {
+     "t": 1797768943004,
+     "e": "voltou"
     }
    ],
    "man": [
     {
-     "pob": "20/12 04:00",
+     "pob": "21/12 20:00",
      "navio": "MSC INGRID MSC INGRID",
      "m": "E",
      "de": "",
@@ -26062,7 +26020,7 @@
      "secao": "BAIA DE GUANABARA"
     },
     {
-     "pob": "21/12 08:00",
+     "pob": "22/12 12:00",
      "navio": "MSC INGRID MSC INGRID",
      "m": "S",
      "de": "TECONT2",
@@ -26121,6 +26079,26 @@
      "para": "",
      "ult": 1797684339809,
      "st": "cancelada"
+    },
+    {
+     "m": "E",
+     "pob": "21/12 20:00",
+     "ts": 1797894000000,
+     "vis": 1797768943004,
+     "de": "",
+     "para": "TECONT2",
+     "ult": 1797768943004,
+     "st": "prevista"
+    },
+    {
+     "m": "S",
+     "pob": "22/12 12:00",
+     "ts": 1797951600000,
+     "vis": 1797768943004,
+     "de": "TECONT2",
+     "para": "",
+     "ult": 1797768943004,
+     "st": "prevista"
     }
    ]
   },
@@ -26130,11 +26108,15 @@
     {
      "t": 1797425909363,
      "e": "apareceu"
+    },
+    {
+     "t": 1797768943004,
+     "e": "alterada"
     }
    ],
    "man": [
     {
-     "pob": "21/12 10:00",
+     "pob": "21/12 18:30",
      "navio": "MSC INSA MSC INSA",
      "m": "E",
      "de": "",
@@ -26160,6 +26142,16 @@
      "de": "",
      "para": "TECONT3",
      "ult": 1797763545218,
+     "st": "remarcada"
+    },
+    {
+     "m": "E",
+     "pob": "21/12 18:30",
+     "ts": 1797888600000,
+     "vis": 1797768943004,
+     "de": "",
+     "para": "TECONT3",
+     "ult": 1797768943004,
      "st": "prevista"
     },
     {
@@ -26169,13 +26161,13 @@
      "vis": 1797425909363,
      "de": "TECONT3",
      "para": "",
-     "ult": 1797763545218,
+     "ult": 1797768943004,
      "st": "prevista"
     }
    ]
   },
   "ZHI YUAN KOU ZHI YUAN KOU": {
-   "est": "concluida",
+   "est": "marcada",
    "ev": [
     {
      "t": 1797436850147,
@@ -26184,15 +26176,19 @@
     {
      "t": 1797530222918,
      "e": "concluida"
+    },
+    {
+     "t": 1797768943004,
+     "e": "apareceu"
     }
    ],
    "man": [
     {
-     "pob": "17/12 13:00",
+     "pob": "20/12 15:00",
      "navio": "ZHI YUAN KOU ZHI YUAN KOU",
-     "m": "E",
-     "de": "",
-     "para": "FEITICEIRA - 2F03",
+     "m": "S",
+     "de": "FEITICEIRA - 2F03",
+     "para": "",
      "secao": "BAIA DE GUANABARA"
     }
    ],
@@ -26207,6 +26203,16 @@
      "para": "FEITICEIRA - 2F03",
      "ult": 1797526570844,
      "st": "realizada"
+    },
+    {
+     "m": "S",
+     "pob": "20/12 15:00",
+     "ts": 1797789600000,
+     "vis": 1797768943004,
+     "de": "FEITICEIRA - 2F03",
+     "para": "",
+     "ult": 1797768943004,
+     "st": "prevista"
     }
    ]
   },
@@ -26556,6 +26562,10 @@
     {
      "t": 1797750052671,
      "e": "alterada"
+    },
+    {
+     "t": 1797768943004,
+     "e": "alterada"
     }
    ],
    "man": [
@@ -26568,7 +26578,7 @@
      "secao": "BAIA DE GUANABARA"
     },
     {
-     "pob": "21/12 06:00",
+     "pob": "21/12 13:00",
      "navio": "MSC MIGSAN MSC MIGSAN",
      "m": "S",
      "de": "TECONT2",
@@ -26595,7 +26605,7 @@
      "vis": 1797750052671,
      "de": "",
      "para": "TECONT2",
-     "ult": 1797763545218,
+     "ult": 1797768943004,
      "st": "prevista"
     },
     {
@@ -26616,6 +26626,16 @@
      "de": "TECONT2",
      "para": "",
      "ult": 1797763545218,
+     "st": "remarcada"
+    },
+    {
+     "m": "S",
+     "pob": "21/12 13:00",
+     "ts": 1797868800000,
+     "vis": 1797768943004,
+     "de": "TECONT2",
+     "para": "",
+     "ult": 1797768943004,
      "st": "prevista"
     }
    ]
@@ -26689,7 +26709,7 @@
      "vis": 1797695141513,
      "de": "TECONT1",
      "para": "",
-     "ult": 1797763545218,
+     "ult": 1797768943004,
      "st": "prevista"
     }
    ]
@@ -26757,7 +26777,7 @@
      "vis": 1797703246875,
      "de": "",
      "para": "TECONTPROLONG",
-     "ult": 1797763545218,
+     "ult": 1797768943004,
      "st": "prevista"
     },
     {
@@ -26767,7 +26787,7 @@
      "vis": 1797703246875,
      "de": "TECONTPROLONG",
      "para": "",
-     "ult": 1797763545218,
+     "ult": 1797768943004,
      "st": "prevista"
     }
    ]
@@ -26799,7 +26819,7 @@
      "vis": 1797617614759,
      "de": "",
      "para": "COSAN",
-     "ult": 1797763545218,
+     "ult": 1797768943004,
      "st": "prevista"
     }
    ]
@@ -26857,7 +26877,7 @@
      "vis": 1797763545218,
      "de": "",
      "para": "TECONT1",
-     "ult": 1797763545218,
+     "ult": 1797768943004,
      "st": "prevista"
     },
     {
@@ -26877,7 +26897,7 @@
      "vis": 1797622907809,
      "de": "TECONT1",
      "para": "",
-     "ult": 1797763545218,
+     "ult": 1797768943004,
      "st": "prevista"
     }
    ]
@@ -26939,7 +26959,7 @@
      "vis": 1797750052671,
      "de": "",
      "para": "TECONTPROLONG",
-     "ult": 1797763545218,
+     "ult": 1797768943004,
      "st": "prevista"
     },
     {
@@ -26959,7 +26979,7 @@
      "vis": 1797695141513,
      "de": "TECONTPROLONG",
      "para": "",
-     "ult": 1797763545218,
+     "ult": 1797768943004,
      "st": "prevista"
     },
     {
@@ -27065,7 +27085,7 @@
      "vis": 1797731004088,
      "de": "WPT 81",
      "para": "PP-2",
-     "ult": 1797763545218,
+     "ult": 1797768943004,
      "st": "prevista"
     }
    ]
@@ -27088,6 +27108,10 @@
     {
      "t": 1797750052671,
      "e": "alterada"
+    },
+    {
+     "t": 1797768943004,
+     "e": "alterada"
     }
    ],
    "man": [
@@ -27100,7 +27124,7 @@
      "secao": "BAIA DE GUANABARA"
     },
     {
-     "pob": "21/12 08:00",
+     "pob": "21/12 12:00",
      "navio": "MSC URSULA VI MSC URSULA VI",
      "m": "S",
      "de": "TECONT3",
@@ -27147,7 +27171,7 @@
      "vis": 1797750052671,
      "de": "",
      "para": "TECONT3",
-     "ult": 1797763545218,
+     "ult": 1797768943004,
      "st": "prevista"
     },
     {
@@ -27158,6 +27182,48 @@
      "de": "TECONT3",
      "para": "",
      "ult": 1797763545218,
+     "st": "remarcada"
+    },
+    {
+     "m": "S",
+     "pob": "21/12 12:00",
+     "ts": 1797865200000,
+     "vis": 1797768943004,
+     "de": "TECONT3",
+     "para": "",
+     "ult": 1797768943004,
+     "st": "prevista"
+    }
+   ]
+  },
+  "SEVEN WAVES SEVEN WAVES": {
+   "est": "marcada",
+   "ev": [
+    {
+     "t": 1797768943004,
+     "e": "apareceu"
+    }
+   ],
+   "man": [
+    {
+     "pob": "21/12 10:00",
+     "navio": "SEVEN WAVES SEVEN WAVES",
+     "m": "E",
+     "de": "",
+     "para": "SIDERURG3",
+     "secao": "BAIA DE GUANABARA"
+    }
+   ],
+   "nome": "SEVEN WAVES SEVEN WAVES",
+   "mov": [
+    {
+     "m": "E",
+     "pob": "21/12 10:00",
+     "ts": 1797858000000,
+     "vis": 1797768943004,
+     "de": "",
+     "para": "SIDERURG3",
+     "ult": 1797768943004,
      "st": "prevista"
     }
    ]
@@ -27165,9 +27231,9 @@
  },
  "ok": true,
  "erro": "",
- "atualizado": "2026-12-20T10:45:45.218Z",
- "ultimoSucesso": "2026-12-20T10:45:45.218Z",
- "total": 37,
+ "atualizado": "2026-12-20T12:15:43.004Z",
+ "ultimoSucesso": "2026-12-20T12:15:43.004Z",
+ "total": 40,
  "secoes": [
   "BAIA DE GUANABARA",
   "BAIA DE SEPETIBA",
