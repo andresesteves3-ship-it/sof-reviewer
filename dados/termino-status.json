@@ -1,13 +1,13 @@
 {
  "ok": true,
  "erro": "",
- "atualizado": "2026-12-22T17:01:13.517Z",
- "ultimoSucesso": "2026-12-22T17:01:13.517Z",
+ "atualizado": "2026-12-22T21:38:15.682Z",
+ "ultimoSucesso": "2026-12-22T21:38:15.682Z",
  "diag": {
   "cartoes": 2,
   "comPrevisao": 1,
   "amostra": [
-   "CETUS SPADE | TÉRMINO PREVISTO / — / PRANCHA / aguardando o primeiro turno",
+   "CETUS SPADE | TÉRMINO PREVISTO / 24 dez / no ritmo real — / PRANCHA T/DIA",
    "WADOWICE II | TÉRMINO PREVISTO / 26 dez / no ritmo real 29 dez / PRANCHA T/DIA"
   ]
  },
