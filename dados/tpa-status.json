@@ -1,23 +1,73 @@
 {
  "ok": true,
  "erro": "",
- "atualizado": "2026-12-22T15:47:36.742Z",
- "ultimoSucesso": "2026-12-22T15:47:36.742Z",
+ "atualizado": "2026-12-22T20:01:31.422Z",
+ "ultimoSucesso": "2026-12-22T20:01:31.422Z",
  "dias": [
   {
    "data": "22/12/2026",
-   "reqs": 18,
-   "escaladas": 8
+   "reqs": 20,
+   "escaladas": 12
   },
   {
    "data": "23/12/2026",
-   "reqs": 12,
+   "reqs": 14,
    "escaladas": 0
   }
  ],
- "da9": [],
- "novos": 0,
- "total": 656,
- "diag": {},
+ "da9": [
+  {
+   "req": "25053886-1",
+   "data": "22/12/2026",
+   "n": 1,
+   "erro": "",
+   "aviso": ""
+  },
+  {
+   "req": "25053896-1",
+   "data": "22/12/2026",
+   "n": 28,
+   "erro": "",
+   "aviso": ""
+  },
+  {
+   "req": "25053897-1",
+   "data": "22/12/2026",
+   "n": 1,
+   "erro": "",
+   "aviso": ""
+  },
+  {
+   "req": "25053908-1",
+   "data": "22/12/2026",
+   "n": 48,
+   "erro": "",
+   "aviso": ""
+  }
+ ],
+ "novos": 3,
+ "total": 659,
+ "diag": {
+  "da9": [
+   {
+    "tag": "A",
+    "id": "",
+    "name": "",
+    "val": "",
+    "tit": "Gera DA9 da Requisição Selecionada (Exce",
+    "vis": false,
+    "on": "return SubmitClickConfirm('IWIMAGE5','', true, '');"
+   },
+   {
+    "tag": "IMG",
+    "id": "IWIMAGE5",
+    "name": "IWIMAGE5",
+    "val": "",
+    "tit": "Gera DA9 da Requisição Selecionada (Exce",
+    "vis": true,
+    "on": ""
+   }
+  ]
+ },
  "falhasSeguidas": 0
 }
