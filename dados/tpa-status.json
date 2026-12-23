@@ -1,8 +1,8 @@
 {
  "ok": true,
  "erro": "",
- "atualizado": "2026-12-23T23:01:11.413Z",
- "ultimoSucesso": "2026-12-23T23:01:11.413Z",
+ "atualizado": "2026-12-23T23:21:30.754Z",
+ "ultimoSucesso": "2026-12-23T23:21:30.754Z",
  "dias": [
   {
    "data": "23/12/2026",
@@ -11,62 +11,13 @@
   },
   {
    "data": "24/12/2026",
-   "erro": "O site do OGMO devolveu uma página em branco (tela de requisições)."
+   "reqs": 6,
+   "escaladas": 0
   }
  ],
- "da9": [
-  {
-   "req": "25053906-1",
-   "data": "23/12/2026",
-   "n": 16,
-   "erro": "",
-   "aviso": ""
-  },
-  {
-   "req": "25053907-1",
-   "data": "23/12/2026",
-   "n": 1,
-   "erro": "",
-   "aviso": ""
-  },
-  {
-   "req": "25053913-1",
-   "data": "23/12/2026",
-   "n": 1,
-   "erro": "",
-   "aviso": ""
-  },
-  {
-   "req": "25053917-1",
-   "data": "23/12/2026",
-   "n": 42,
-   "erro": "",
-   "aviso": ""
-  }
- ],
- "novos": 1,
+ "da9": [],
+ "novos": 0,
  "total": 661,
- "diag": {
-  "da9": [
-   {
-    "tag": "A",
-    "id": "",
-    "name": "",
-    "val": "",
-    "tit": "Gera DA9 da Requisição Selecionada (Exce",
-    "vis": false,
-    "on": "return SubmitClickConfirm('IWIMAGE5','', true, '');"
-   },
-   {
-    "tag": "IMG",
-    "id": "IWIMAGE5",
-    "name": "IWIMAGE5",
-    "val": "",
-    "tit": "Gera DA9 da Requisição Selecionada (Exce",
-    "vis": true,
-    "on": ""
-   }
-  ]
- },
+ "diag": {},
  "falhasSeguidas": 0
 }
