@@ -1,14 +1,14 @@
 {
- "atualizado": "2026-12-23T23:01:20.310Z",
+ "atualizado": "2026-12-24T02:51:28.161Z",
  "navios": {
+  "WADOWICE II": {
+   "dia": "2026-12-27",
+   "txt": "27 dez",
+   "sit": ""
+  },
   "CETUS SPADE": {
    "dia": "2026-12-24",
    "txt": "24 dez",
-   "sit": ""
-  },
-  "WADOWICE II": {
-   "dia": "2026-12-28",
-   "txt": "28 dez",
    "sit": ""
   }
  }

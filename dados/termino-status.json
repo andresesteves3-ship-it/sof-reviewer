@@ -1,14 +1,14 @@
 {
  "ok": true,
  "erro": "",
- "atualizado": "2026-12-23T23:01:20.310Z",
- "ultimoSucesso": "2026-12-23T23:01:20.310Z",
+ "atualizado": "2026-12-24T02:51:28.161Z",
+ "ultimoSucesso": "2026-12-24T02:51:28.161Z",
  "diag": {
   "cartoes": 2,
   "comPrevisao": 2,
   "amostra": [
-   "CETUS SPADE | TÉRMINO PREVISTO / 24 dez / no ritmo real 24 dez / PRANCHA T/DIA",
-   "WADOWICE II | TÉRMINO PREVISTO / 26 dez / no ritmo real 28 dez / PRANCHA T/DIA"
+   "WADOWICE II | TÉRMINO PREVISTO / 26 dez / no ritmo real 27 dez / PRANCHA T/DIA",
+   "CETUS SPADE | TÉRMINO PREVISTO / 24 dez / no ritmo real 24 dez / PRANCHA T/DIA"
   ]
  },
  "falhasSeguidas": 0
