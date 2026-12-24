@@ -657,12 +657,8 @@
    ]
   },
   "LOG IN PANTANAL LOG IN PANTANAL": {
-   "est": "cancelada",
+   "est": "marcada",
    "ev": [
-    {
-     "t": 1796992531322,
-     "e": "apareceu"
-    },
     {
      "t": 1796996367489,
      "e": "alterada"
@@ -738,11 +734,15 @@
     {
      "t": 1798129371032,
      "e": "cancelada"
+    },
+    {
+     "t": 1798137048792,
+     "e": "voltou"
     }
    ],
    "man": [
     {
-     "pob": "25/12 20:00",
+     "pob": "27/12 03:00",
      "navio": "LOG-IN PANTANAL LOG-IN PANTANAL",
      "m": "E",
      "de": "",
@@ -750,7 +750,7 @@
      "secao": "BAIA DE GUANABARA"
     },
     {
-     "pob": "26/12 04:00",
+     "pob": "27/12 15:30",
      "navio": "LOG-IN PANTANAL LOG-IN PANTANAL",
      "m": "S",
      "de": "TECONT1",
@@ -760,26 +760,6 @@
    ],
    "nome": "LOG-IN PANTANAL LOG-IN PANTANAL",
    "mov": [
-    {
-     "m": "S",
-     "pob": "14/11 20:30",
-     "ts": 1794699000000,
-     "vis": 1794598547403,
-     "de": "TECONT1",
-     "para": "",
-     "ult": 1794653739177,
-     "st": "remarcada"
-    },
-    {
-     "m": "S",
-     "pob": "14/11 21:00",
-     "ts": 1794700800000,
-     "vis": 1794664786434,
-     "de": "TECONT1",
-     "para": "",
-     "ult": 1794676398178,
-     "st": "remarcada"
-    },
     {
      "m": "S",
      "pob": "14/11 23:30",
@@ -1159,6 +1139,26 @@
      "para": "",
      "ult": 1798125344317,
      "st": "cancelada"
+    },
+    {
+     "m": "E",
+     "pob": "27/12 03:00",
+     "ts": 1798351200000,
+     "vis": 1798137048792,
+     "de": "",
+     "para": "TECONT1",
+     "ult": 1798137048792,
+     "st": "prevista"
+    },
+    {
+     "m": "S",
+     "pob": "27/12 15:30",
+     "ts": 1798396200000,
+     "vis": 1798137048792,
+     "de": "TECONT1",
+     "para": "",
+     "ult": 1798137048792,
+     "st": "prevista"
     }
    ]
   },
@@ -1455,7 +1455,7 @@
      "vis": 1797952651727,
      "de": "TECONT4",
      "para": "",
-     "ult": 1798130216289,
+     "ult": 1798137048792,
      "st": "prevista"
     }
    ]
@@ -2703,7 +2703,7 @@
      "vis": 1798125344317,
      "de": "",
      "para": "LARGO",
-     "ult": 1798130216289,
+     "ult": 1798137048792,
      "st": "prevista"
     }
    ]
@@ -5583,12 +5583,8 @@
    ]
   },
   "SKANDI SALVADOR SKANDI SALVADOR": {
-   "est": "marcada",
+   "est": "concluida",
    "ev": [
-    {
-     "t": 1796941622517,
-     "e": "alterada"
-    },
     {
      "t": 1796943678380,
      "e": "alterada"
@@ -5664,6 +5660,10 @@
     {
      "t": 1798119946498,
      "e": "alterada"
+    },
+    {
+     "t": 1798137048792,
+     "e": "concluida"
     }
    ],
    "man": [
@@ -6046,7 +6046,7 @@
      "de": "SIDERURG2",
      "para": "WPT 63",
      "ult": 1798130216289,
-     "st": "prevista"
+     "st": "realizada"
     }
    ]
   },
@@ -6687,7 +6687,7 @@
      "vis": 1795700727400,
      "de": "",
      "para": "A4",
-     "ult": 1798130216289,
+     "ult": 1798137048792,
      "st": "prevista"
     },
     {
@@ -6707,7 +6707,7 @@
      "vis": 1798062653453,
      "de": "A4",
      "para": "COPACABANA",
-     "ult": 1798130216289,
+     "ult": 1798137048792,
      "st": "prevista"
     }
    ]
@@ -7805,12 +7805,8 @@
    ]
   },
   "BLUE ORCA BLUE ORCA": {
-   "est": "marcada",
+   "est": "concluida",
    "ev": [
-    {
-     "t": 1795116292344,
-     "e": "alterada"
-    },
     {
      "t": 1795140683906,
      "e": "alterada"
@@ -7886,6 +7882,10 @@
     {
      "t": 1798048420208,
      "e": "apareceu"
+    },
+    {
+     "t": 1798137048792,
+     "e": "concluida"
     }
    ],
    "man": [
@@ -8048,7 +8048,7 @@
      "de": "",
      "para": "MACLAREN D",
      "ult": 1798130216289,
-     "st": "prevista"
+     "st": "realizada"
     }
    ]
   },
@@ -9465,7 +9465,7 @@
      "vis": 1798119946498,
      "de": "",
      "para": "SIDERURG3",
-     "ult": 1798130216289,
+     "ult": 1798137048792,
      "st": "prevista"
     }
    ]
@@ -9601,7 +9601,7 @@
      "vis": 1798072784676,
      "de": "AF GNL",
      "para": "PP-1",
-     "ult": 1798130216289,
+     "ult": 1798137048792,
      "st": "prevista"
     }
    ]
@@ -11639,7 +11639,7 @@
      "vis": 1798072784676,
      "de": "PP-1",
      "para": "",
-     "ult": 1798130216289,
+     "ult": 1798137048792,
      "st": "prevista"
     }
    ]
@@ -11941,7 +11941,7 @@
      "vis": 1798129371032,
      "de": "",
      "para": "TECONTPROLONG",
-     "ult": 1798130216289,
+     "ult": 1798137048792,
      "st": "prevista"
     },
     {
@@ -11961,7 +11961,7 @@
      "vis": 1798079748124,
      "de": "TECONTPROLONG",
      "para": "",
-     "ult": 1798130216289,
+     "ult": 1798137048792,
      "st": "prevista"
     }
    ]
@@ -13509,7 +13509,7 @@
      "vis": 1798129371032,
      "de": "TECONTPROLONG",
      "para": "",
-     "ult": 1798130216289,
+     "ult": 1798137048792,
      "st": "prevista"
     }
    ]
@@ -14819,7 +14819,7 @@
      "vis": 1795700727400,
      "de": "",
      "para": "A4",
-     "ult": 1798130216289,
+     "ult": 1798137048792,
      "st": "prevista"
     },
     {
@@ -14829,7 +14829,7 @@
      "vis": 1795700727400,
      "de": "A4",
      "para": "",
-     "ult": 1798130216289,
+     "ult": 1798137048792,
      "st": "prevista"
     }
    ]
@@ -16109,7 +16109,7 @@
    ]
   },
   "VALOR VALOR": {
-   "est": "marcada",
+   "est": "concluida",
    "ev": [
     {
      "t": 1795873894623,
@@ -16178,6 +16178,10 @@
     {
      "t": 1798109144776,
      "e": "alterada"
+    },
+    {
+     "t": 1798137048792,
+     "e": "concluida"
     }
    ],
    "man": [
@@ -16350,7 +16354,7 @@
      "de": "TECONT2",
      "para": "",
      "ult": 1798130216289,
-     "st": "prevista"
+     "st": "realizada"
     }
    ]
   },
@@ -17855,7 +17859,7 @@
      "vis": 1798048420208,
      "de": "",
      "para": "TECONT2",
-     "ult": 1798130216289,
+     "ult": 1798137048792,
      "st": "prevista"
     },
     {
@@ -17865,7 +17869,7 @@
      "vis": 1798048420208,
      "de": "TECONT2",
      "para": "",
-     "ult": 1798130216289,
+     "ult": 1798137048792,
      "st": "prevista"
     }
    ]
@@ -18867,7 +18871,7 @@
      "vis": 1798125344317,
      "de": "WPT 81",
      "para": "",
-     "ult": 1798130216289,
+     "ult": 1798137048792,
      "st": "prevista"
     }
    ]
@@ -21683,7 +21687,7 @@
      "vis": 1798125344317,
      "de": "",
      "para": "NITPORTOS",
-     "ult": 1798130216289,
+     "ult": 1798137048792,
      "st": "prevista"
     }
    ]
@@ -23048,17 +23052,13 @@
     {
      "t": 1798079748124,
      "e": "alterada"
+    },
+    {
+     "t": 1798137048792,
+     "e": "alterada"
     }
    ],
    "man": [
-    {
-     "pob": "24/12 12:00",
-     "navio": "STOLT VIRTUE STOLT VIRTUE",
-     "m": "M",
-     "de": "WPT 63",
-     "para": "TOLEO",
-     "secao": "BAIA DE GUANABARA"
-    },
     {
      "pob": "25/12 12:00",
      "navio": "STOLT VIRTUE STOLT VIRTUE",
@@ -23158,7 +23158,7 @@
      "de": "WPT 63",
      "para": "TOLEO",
      "ult": 1798130216289,
-     "st": "prevista"
+     "st": "realizada"
     },
     {
      "m": "S",
@@ -23167,7 +23167,7 @@
      "vis": 1798002040268,
      "de": "TOLEO",
      "para": "",
-     "ult": 1798130216289,
+     "ult": 1798137048792,
      "st": "prevista"
     }
    ]
@@ -23211,7 +23211,7 @@
      "vis": 1797104870397,
      "de": "",
      "para": "TECONTPROLONG",
-     "ult": 1798130216289,
+     "ult": 1798137048792,
      "st": "prevista"
     },
     {
@@ -23231,7 +23231,7 @@
      "vis": 1797019120587,
      "de": "TECONTPROLONG",
      "para": "",
-     "ult": 1798130216289,
+     "ult": 1798137048792,
      "st": "prevista"
     }
    ]
@@ -23803,7 +23803,7 @@
      "vis": 1798050377418,
      "de": "",
      "para": "TECONT3",
-     "ult": 1798130216289,
+     "ult": 1798137048792,
      "st": "prevista"
     },
     {
@@ -23813,7 +23813,7 @@
      "vis": 1798050377418,
      "de": "TECONT3",
      "para": "",
-     "ult": 1798130216289,
+     "ult": 1798137048792,
      "st": "prevista"
     }
    ]
@@ -24453,7 +24453,7 @@
      "vis": 1797269106614,
      "de": "",
      "para": "A4",
-     "ult": 1798130216289,
+     "ult": 1798137048792,
      "st": "prevista"
     },
     {
@@ -24463,7 +24463,7 @@
      "vis": 1797269106614,
      "de": "A4",
      "para": "",
-     "ult": 1798130216289,
+     "ult": 1798137048792,
      "st": "prevista"
     }
    ]
@@ -25583,7 +25583,7 @@
      "vis": 1798054251739,
      "de": "TECONT3",
      "para": "",
-     "ult": 1798130216289,
+     "ult": 1798137048792,
      "st": "prevista"
     }
    ]
@@ -25805,7 +25805,7 @@
      "vis": 1798027294052,
      "de": "A7PARTE2",
      "para": "",
-     "ult": 1798130216289,
+     "ult": 1798137048792,
      "st": "prevista"
     }
    ]
@@ -26993,7 +26993,7 @@
      "vis": 1798033599186,
      "de": "BNIC-AMRJ",
      "para": "",
-     "ult": 1798130216289,
+     "ult": 1798137048792,
      "st": "prevista"
     }
    ]
@@ -27121,7 +27121,7 @@
      "vis": 1797811560663,
      "de": "",
      "para": "TPASSAGE2",
-     "ult": 1798130216289,
+     "ult": 1798137048792,
      "st": "prevista"
     },
     {
@@ -27131,7 +27131,7 @@
      "vis": 1797811560663,
      "de": "TPASSAGE2",
      "para": "",
-     "ult": 1798130216289,
+     "ult": 1798137048792,
      "st": "prevista"
     }
    ]
@@ -27341,7 +27341,7 @@
      "vis": 1797857144353,
      "de": "",
      "para": "TECONTPROLONG",
-     "ult": 1798130216289,
+     "ult": 1798137048792,
      "st": "prevista"
     },
     {
@@ -27351,7 +27351,7 @@
      "vis": 1797857144353,
      "de": "TECONTPROLONG",
      "para": "",
-     "ult": 1798130216289,
+     "ult": 1798137048792,
      "st": "prevista"
     }
    ]
@@ -27443,7 +27443,7 @@
      "vis": 1798130216289,
      "de": "TECONT1",
      "para": "",
-     "ult": 1798130216289,
+     "ult": 1798137048792,
      "st": "prevista"
     }
    ]
@@ -27543,13 +27543,13 @@
      "vis": 1798072784676,
      "de": "PP-2",
      "para": "WPT 91",
-     "ult": 1798130216289,
+     "ult": 1798137048792,
      "st": "prevista"
     }
    ]
   },
   "BRASIL KNUTSEN BRASIL KNUTSEN": {
-   "est": "marcada",
+   "est": "concluida",
    "ev": [
     {
      "t": 1797888388005,
@@ -27562,6 +27562,10 @@
     {
      "t": 1798119946498,
      "e": "apareceu"
+    },
+    {
+     "t": 1798137048792,
+     "e": "concluida"
     }
    ],
    "man": [
@@ -27594,7 +27598,7 @@
      "de": "VISITA N",
      "para": "",
      "ult": 1798130216289,
-     "st": "prevista"
+     "st": "realizada"
     }
    ]
   },
@@ -27669,7 +27673,7 @@
      "vis": 1797945807261,
      "de": "",
      "para": "TECONTPROLONG",
-     "ult": 1798130216289,
+     "ult": 1798137048792,
      "st": "prevista"
     },
     {
@@ -27679,7 +27683,7 @@
      "vis": 1797945807261,
      "de": "TECONTPROLONG",
      "para": "",
-     "ult": 1798130216289,
+     "ult": 1798137048792,
      "st": "prevista"
     }
    ]
@@ -27843,7 +27847,7 @@
      "vis": 1798079748124,
      "de": "",
      "para": "TECONTPROLONG",
-     "ult": 1798130216289,
+     "ult": 1798137048792,
      "st": "prevista"
     },
     {
@@ -27853,13 +27857,13 @@
      "vis": 1797954685941,
      "de": "TECONTPROLONG",
      "para": "",
-     "ult": 1798130216289,
+     "ult": 1798137048792,
      "st": "prevista"
     }
    ]
   },
   "ORIONIS ORIONIS": {
-   "est": "concluida",
+   "est": "marcada",
    "ev": [
     {
      "t": 1798037452756,
@@ -27868,15 +27872,19 @@
     {
      "t": 1798109144776,
      "e": "concluida"
+    },
+    {
+     "t": 1798137048792,
+     "e": "apareceu"
     }
    ],
    "man": [
     {
-     "pob": "24/12 06:00",
+     "pob": "24/12 21:00",
      "navio": "ORIONIS ORIONIS",
-     "m": "E",
-     "de": "",
-     "para": "FEITICEIRA - 2F03",
+     "m": "S",
+     "de": "FEITICEIRA - 2F03",
+     "para": "",
      "secao": "BAIA DE GUANABARA"
     }
    ],
@@ -27891,6 +27899,16 @@
      "para": "FEITICEIRA - 2F03",
      "ult": 1798101750704,
      "st": "realizada"
+    },
+    {
+     "m": "S",
+     "pob": "24/12 21:00",
+     "ts": 1798156800000,
+     "vis": 1798137048792,
+     "de": "FEITICEIRA - 2F03",
+     "para": "",
+     "ult": 1798137048792,
+     "st": "prevista"
     }
    ]
   },
@@ -27983,7 +28001,7 @@
      "vis": 1798048420208,
      "de": "",
      "para": "TECONT2",
-     "ult": 1798130216289,
+     "ult": 1798137048792,
      "st": "prevista"
     },
     {
@@ -27993,7 +28011,7 @@
      "vis": 1798054251739,
      "de": "TECONT2",
      "para": "",
-     "ult": 1798130216289,
+     "ult": 1798137048792,
      "st": "prevista"
     },
     {
@@ -28035,7 +28053,7 @@
      "vis": 1798050377418,
      "de": "",
      "para": "LARGO",
-     "ult": 1798130216289,
+     "ult": 1798137048792,
      "st": "prevista"
     }
    ]
@@ -28079,7 +28097,7 @@
      "vis": 1798079748124,
      "de": "",
      "para": "TECONT1",
-     "ult": 1798130216289,
+     "ult": 1798137048792,
      "st": "prevista"
     },
     {
@@ -28099,7 +28117,7 @@
      "vis": 1798054251739,
      "de": "TECONT1",
      "para": "",
-     "ult": 1798130216289,
+     "ult": 1798137048792,
      "st": "prevista"
     }
    ]
@@ -28131,7 +28149,7 @@
      "vis": 1798062653453,
      "de": "",
      "para": "I COMPRIDA",
-     "ult": 1798130216289,
+     "ult": 1798137048792,
      "st": "prevista"
     }
    ]
@@ -28191,7 +28209,7 @@
      "vis": 1798129371032,
      "de": "",
      "para": "PÁTIO 8/9",
-     "ult": 1798130216289,
+     "ult": 1798137048792,
      "st": "prevista"
     }
    ]
@@ -28223,7 +28241,39 @@
      "vis": 1798072784676,
      "de": "",
      "para": "PS-1",
-     "ult": 1798130216289,
+     "ult": 1798137048792,
+     "st": "prevista"
+    }
+   ]
+  },
+  "ANDRE REBOUCAS ANDRE REBOUCAS": {
+   "est": "marcada",
+   "ev": [
+    {
+     "t": 1798137048792,
+     "e": "apareceu"
+    }
+   ],
+   "man": [
+    {
+     "pob": "24/12 20:00",
+     "navio": "ANDRE REBOUCAS ANDRE REBOUCAS",
+     "m": "E",
+     "de": "",
+     "para": "WPT 81",
+     "secao": "BAIA DE GUANABARA"
+    }
+   ],
+   "nome": "ANDRE REBOUCAS ANDRE REBOUCAS",
+   "mov": [
+    {
+     "m": "E",
+     "pob": "24/12 20:00",
+     "ts": 1798153200000,
+     "vis": 1798137048792,
+     "de": "",
+     "para": "WPT 81",
+     "ult": 1798137048792,
      "st": "prevista"
     }
    ]
@@ -28231,9 +28281,9 @@
  },
  "ok": true,
  "erro": "",
- "atualizado": "2026-12-24T16:36:56.289Z",
- "ultimoSucesso": "2026-12-24T16:36:56.289Z",
- "total": 49,
+ "atualizado": "2026-12-24T18:30:48.792Z",
+ "ultimoSucesso": "2026-12-24T18:30:48.792Z",
+ "total": 48,
  "secoes": [
   "BAIA DE GUANABARA",
   "BAIA DE SEPETIBA",
