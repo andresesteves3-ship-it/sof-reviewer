@@ -1,13 +1,14 @@
 {
  "ok": true,
  "erro": "",
- "atualizado": "2026-12-26T05:01:37.055Z",
- "ultimoSucesso": "2026-12-26T05:01:37.055Z",
+ "atualizado": "2026-12-26T11:01:12.064Z",
+ "ultimoSucesso": "2026-12-26T11:01:12.064Z",
  "diag": {
-  "cartoes": 2,
+  "cartoes": 3,
   "comPrevisao": 2,
   "amostra": [
    "CETUS SPADE | TÉRMINO PREVISTO / 24 dez / no ritmo real 24 dez / PRANCHA T/DIA",
+   "PAUWGRACHT | TÉRMINO PREVISTO / — / no ritmo real — / operação concluída",
    "WADOWICE II | TÉRMINO PREVISTO / 26 dez / no ritmo real 27 dez / PRANCHA T/DIA"
   ]
  },
