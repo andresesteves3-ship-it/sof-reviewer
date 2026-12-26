@@ -1,9 +1,9 @@
 {
  "ok": true,
  "erro": "",
- "atualizado": "2026-12-26T11:46:02.404Z",
- "ultimoSucesso": "2026-12-26T11:46:02.404Z",
- "total": 5,
+ "atualizado": "2026-12-26T13:15:43.830Z",
+ "ultimoSucesso": "2026-12-26T13:15:43.830Z",
+ "total": 10,
  "dias": [
   {
    "data": "25/12/2026",
@@ -12,7 +12,7 @@
   },
   {
    "data": "26/12/2026",
-   "n": 3,
+   "n": 8,
    "erro": ""
   },
   {
@@ -24,43 +24,36 @@
  "diag": {
   "frames": 1,
   "tentativasEntrada": 1,
-  "recuperacoes": 0,
+  "recuperacoes": 1,
   "reaproveitadas": 0,
-  "equipesLidas": 1,
+  "equipesLidas": 2,
   "canceladasPuladas": 0,
   "canceladasLidas": 0,
   "semAtualizar": 0,
   "ontemRepetido": 1,
   "quemPediu": {
-   "lidas": 0,
-   "erros": 0,
-   "ms": 0,
+   "lidas": 1,
+   "erros": 1,
+   "ms": 75859,
+   "parou": "locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator('inpu",
    "voltar": {
     "ok": 0,
     "recuperou": 0,
-    "nomes": "",
+    "nomes": "INPUT | IWBUTTON5 | IWBUTTON5 | ",
     "bloqueado": ""
    }
   }
  },
  "tempos": {
-  "visualizar": 0,
-  "login": 9615,
+  "visualizar": 75859,
+  "login": 9805,
   "dias": {
-   "26/12/2026": 5769,
-   "27/12/2026": 14957,
+   "26/12/2026": 91115,
+   "27/12/2026": 55269,
    "25/12/2026": 0
   },
-  "total": 30374
+  "total": 156240
  },
  "pdfsSeparados": true,
- "falhasSeguidas": 0,
- "pdfs": {
-  "em": "2026-12-26T11:47:40.482Z",
-  "ms": 47,
-  "feitos": 0,
-  "erros": 0,
-  "faltam": 0
- },
- "pdfsEm": "2026-12-26T11:47:40.482Z"
+ "falhasSeguidas": 0
 }
