@@ -1,6 +1,6 @@
 /* SOF Reviewer — integrado ao Painel dos Assistentes (código da análise; a tela fica no index.html) */
 
-let lastData=null, workbook=null, rows=[], fileLabel='', colInfo=null, docIsSOF=false, curArea=null, areaNote='', hdrInfo=null, stowPlans=[];
+let lastData=null, workbook=null, rows=[], fileLabel='', colInfo=null, docIsSOF=false, curArea=null, areaNote='', hdrInfo=null, stowPlans=[], vzRows=[];
 const SOF_RX=/statement\s+of\s+facts?/i;
 const $=id=>document.getElementById(id);
 const MONTHS={jan:0,feb:1,fev:1,mar:2,apr:3,abr:3,may:4,mai:4,jun:5,jul:6,aug:7,ago:7,sep:8,set:8,oct:9,out:9,nov:10,dec:11,dez:11};
@@ -325,7 +325,7 @@ function buildHeader(ws,hdrIdx){
 }
 
 function extractRows(wb){
-  const stow=[]; stowPlans=[];
+  const stow=[]; stowPlans=[]; vzRows=[];
   let best=[]; colInfo=null; areaNote=''; curArea=null; hdrInfo=null; docIsSOF=SOF_RX.test((wb.Props&&wb.Props.Title)||'');
   const meta=(wb.Workbook&&wb.Workbook.Sheets)||[], anyVisible=wb.SheetNames.some((n,i)=>!(meta[i]&&meta[i].Hidden));
   wb.SheetNames.forEach((name,si)=>{
@@ -364,12 +364,14 @@ function extractRows(wb){
       const prodOnly=!base&&cols.hdr>=0&&i>cols.hdr&&[volV,wV,tV].some(x=>x!==null&&x!==0)&&!/total|cumul|accum|acum|saldo|balanc|remain/i.test(joined);
       // linha só com texto na coluna de descrição (ex.: título de seção): entra para a conferência de texto
       const textOnly=!base&&!prodOnly&&cols.d!==undefined&&cols.hdr>=0&&i>cols.hdr&&(footIdx<0||i<footIdx)&&/[A-Za-z]{3}/.test(vals[cols.d]||'');
+      // v0.219.1: linha com data e sem horário, sem descrição e sem produção = período incluído e não preenchido
+      if(!base&&!prodOnly&&!textOnly&&cols.hdr>=0&&i>cols.hdr&&(footIdx<0||i<footIdx)&&dateValue&&parseDateValue(dateValue))(candidate.vz=candidate.vz||[]).push({sheet:name,row:rowNumber,date:dateValue});
       if(base||prodOnly||textOnly){
         candidate.push({sheet:name,row:rowNumber,values:vals,operationalDate:currentDate,periodBlock,isPeriodTotal,isGrandTotal,vol:volV,w:wV,t:tV,prodOnly,textOnly,gang:cols.g!==undefined?(vals[cols.g]||''):undefined,hold:cols.h!==undefined?(vals[cols.h]||''):undefined});
       }
       if(isPeriodTotal)periodBlock++;
     });
-    if(candidate.length>best.length){best=candidate;colInfo=cols;areaNote=pa?XLSX.utils.encode_range(pa):'';hdrInfo=buildHeader(ws,cols.hdr)}
+    if(candidate.length>best.length){best=candidate;vzRows=candidate.vz||[];colInfo=cols;areaNote=pa?XLSX.utils.encode_range(pa):'';hdrInfo=buildHeader(ws,cols.hdr)}
   });
   curArea=null; stowPlans=stow;
   return best;
@@ -547,6 +549,10 @@ function checkMilestones(errors){
 function fmtMin2(ms){const m=Math.round(ms/60000);return m>=1440?Math.floor(m/1440)+'d '+Math.floor((m%1440)/60)+'h'+pad(m%60):Math.floor(m/60)+'h'+pad(m%60)}
 
 // Produção lançada em linha marcada como "Not worked" ou "Awaiting"
+function checkPeriodoVazio(errors){
+  (vzRows||[]).forEach(v=>errors.push(issue('Período sem horário e sem descrição ('+v.date+')',[['Linha',ond(v.sheet,v.row)],['Data',v.date]],
+    'Preencha From, To e a descrição deste período, ou apague a linha se o período não existe.','ALTO',{k:'p-vz',t:'Períodos sem horário e sem descrição',c:['Linha','Data'],v:[ond(v.sheet,v.row),v.date]})));
+}
 function checkStopProduction(errors){
   rows.forEach(r=>{
     if(r.isPeriodTotal||r.isGrandTotal)return;
@@ -1299,6 +1305,7 @@ function analyzeCore(opts){
   // 5. Datas e demais verificações
   safe('Datas',()=>checkDates(errors,alerts));
   safe('Marcos do navio',()=>checkMilestones(errors));
+  safe('Período sem horário',()=>checkPeriodoVazio(errors));
   safe('Produção em linha paralisada',()=>checkStopProduction(errors));
   safe('Períodos por data',()=>checkCycles(errors));
   safe('Equipes (Gang)',()=>checkGangs(errors));
