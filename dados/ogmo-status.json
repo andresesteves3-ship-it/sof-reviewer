@@ -1,14 +1,14 @@
 {
  "ok": true,
  "erro": "",
- "atualizado": "2026-12-29T05:15:53.696Z",
- "ultimoSucesso": "2026-12-29T05:15:53.696Z",
- "total": 12,
+ "atualizado": "2026-12-29T06:15:27.107Z",
+ "ultimoSucesso": "2026-12-29T06:15:27.107Z",
+ "total": 2,
  "dias": [
   {
    "data": "28/12/2026",
-   "n": 10,
-   "erro": ""
+   "n": 0,
+   "erro": "Perdi a tela de requisições (página complete, 19725 bytes)."
   },
   {
    "data": "29/12/2026",
@@ -26,41 +26,33 @@
   "tentativasEntrada": 1,
   "recuperacoes": 0,
   "reaproveitadas": 0,
-  "equipesLidas": 1,
-  "canceladasPuladas": 2,
+  "equipesLidas": 0,
+  "canceladasPuladas": 0,
   "canceladasLidas": 0,
   "semAtualizar": 0,
   "ontemRepetido": 0,
   "quemPediu": {
-   "lidas": 1,
+   "lidas": 0,
    "erros": 0,
-   "ms": 5351,
+   "ms": 0,
    "voltar": {
-    "ok": 1,
+    "ok": 0,
     "recuperou": 0,
-    "nomes": "INPUT | IWBUTTON5 | IWBUTTON5 | ",
+    "nomes": "",
     "bloqueado": ""
    }
   }
  },
  "tempos": {
-  "visualizar": 5351,
-  "login": 9101,
+  "visualizar": 0,
+  "login": 9945,
   "dias": {
-   "29/12/2026": 2790,
-   "30/12/2026": 14940,
-   "28/12/2026": 25716
+   "29/12/2026": 2945,
+   "30/12/2026": 14981,
+   "28/12/2026": 140207
   },
-  "total": 52588
+  "total": 168130
  },
  "pdfsSeparados": true,
- "falhasSeguidas": 0,
- "pdfs": {
-  "em": "2026-12-29T05:17:32.799Z",
-  "ms": 52,
-  "feitos": 0,
-  "erros": 0,
-  "faltam": 0
- },
- "pdfsEm": "2026-12-29T05:17:32.799Z"
+ "falhasSeguidas": 0
 }
