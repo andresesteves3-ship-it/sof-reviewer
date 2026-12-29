@@ -1,14 +1,14 @@
 {
  "ok": true,
  "erro": "",
- "atualizado": "2026-12-29T11:01:16.560Z",
- "ultimoSucesso": "2026-12-29T11:01:16.560Z",
+ "atualizado": "2026-12-29T12:55:11.025Z",
+ "ultimoSucesso": "2026-12-29T12:55:11.025Z",
  "diag": {
   "cartoes": 2,
-  "comPrevisao": 0,
+  "comPrevisao": 1,
   "amostra": [
    "PAUWGRACHT | TÉRMINO PREVISTO / — / no ritmo real — / operação concluída",
-   "WADOWICE II | TÉRMINO PREVISTO / ontem 13:00 / PRANCHA / aguardando o primeiro turno"
+   "WADOWICE II | TÉRMINO PREVISTO / 28 dez / no ritmo real 28 dez / PRANCHA T/DIA"
   ]
  },
  "falhasSeguidas": 0
