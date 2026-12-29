@@ -1,13 +1,13 @@
 {
  "ok": true,
  "erro": "",
- "atualizado": "2026-12-28T23:01:08.616Z",
- "ultimoSucesso": "2026-12-28T23:01:08.616Z",
+ "atualizado": "2026-12-29T02:35:56.927Z",
+ "ultimoSucesso": "2026-12-29T02:35:56.927Z",
  "dias": [
   {
    "data": "28/12/2026",
    "reqs": 10,
-   "escaladas": 6
+   "escaladas": 8
   },
   {
    "data": "29/12/2026",
@@ -29,10 +29,24 @@
    "n": 1,
    "erro": "",
    "aviso": ""
+  },
+  {
+   "req": "25053956-1",
+   "data": "28/12/2026",
+   "n": 19,
+   "erro": "",
+   "aviso": ""
+  },
+  {
+   "req": "25053959-1",
+   "data": "28/12/2026",
+   "n": 1,
+   "erro": "",
+   "aviso": ""
   }
  ],
- "novos": 0,
- "total": 666,
+ "novos": 3,
+ "total": 669,
  "diag": {
   "da9": [
    {
