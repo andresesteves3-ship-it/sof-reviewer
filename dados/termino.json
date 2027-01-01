@@ -1,4 +1,15 @@
 {
- "atualizado": "2026-12-31T23:01:17.466Z",
- "navios": {}
+ "atualizado": "2027-01-01T02:59:45.990Z",
+ "navios": {
+  "EFFY N": {
+   "dia": "2027-04-27",
+   "txt": "27 abr",
+   "sit": "360,2 dias após o prazo"
+  },
+  "RUDDY": {
+   "dia": "2026-08-07",
+   "txt": "7 ago",
+   "sit": "363,0 dias após o prazo"
+  }
+ }
 }

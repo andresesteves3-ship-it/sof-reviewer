@@ -1,12 +1,15 @@
 {
  "ok": true,
  "erro": "",
- "atualizado": "2026-12-31T23:01:17.466Z",
- "ultimoSucesso": "2026-12-31T23:01:17.466Z",
+ "atualizado": "2027-01-01T02:59:45.990Z",
+ "ultimoSucesso": "2027-01-01T02:59:45.990Z",
  "diag": {
-  "cartoes": 1,
-  "comPrevisao": 0,
+  "cartoes": 4,
+  "comPrevisao": 2,
   "amostra": [
+   "EFFY N | TÉRMINO PREVISTO / 11 dez / no ritmo real 27 abr / 360,2 dias após o prazo",
+   "ELLA | TÉRMINO PREVISTO / — / no ritmo real — / operação concluída",
+   "RUDDY | TÉRMINO PREVISTO / 26 set / no ritmo real 7 ago / 363,0 dias após o prazo",
    "PAUWGRACHT | TÉRMINO PREVISTO / — / no ritmo real — / operação concluída"
   ]
  },
