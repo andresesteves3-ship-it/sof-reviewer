@@ -1,10 +1,10 @@
 {
  "ok": true,
  "erro": "",
- "atualizado": "2027-01-01T07:15:26.520Z",
- "ultimoSucesso": "2027-01-01T07:15:26.520Z",
+ "atualizado": "2027-01-01T15:19:19.441Z",
+ "ultimoSucesso": "2027-01-01T15:19:19.441Z",
  "arquivo": "2027-01-01.enc.json",
  "frentes": 28,
  "copias": 31,
- "apagadas": 1
+ "apagadas": 0
 }
