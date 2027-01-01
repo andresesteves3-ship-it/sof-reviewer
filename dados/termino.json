@@ -1,5 +1,5 @@
 {
- "atualizado": "2027-01-01T02:59:45.990Z",
+ "atualizado": "2027-01-01T05:00:52.233Z",
  "navios": {
   "EFFY N": {
    "dia": "2027-04-27",
@@ -10,6 +10,11 @@
    "dia": "2026-08-07",
    "txt": "7 ago",
    "sit": "363,0 dias após o prazo"
+  },
+  "BLUE FIN": {
+   "dia": "2027-06-12",
+   "txt": "12 jun",
+   "sit": ""
   }
  }
 }
