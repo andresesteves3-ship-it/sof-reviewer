@@ -1,8 +1,8 @@
 {
  "ok": true,
  "erro": "",
- "atualizado": "2027-01-02T04:15:44.845Z",
- "ultimoSucesso": "2027-01-02T04:15:44.845Z",
+ "atualizado": "2027-01-02T05:45:46.819Z",
+ "ultimoSucesso": "2027-01-02T05:45:46.819Z",
  "total": 0,
  "dias": [
   {
@@ -24,7 +24,7 @@
  "diag": {
   "frames": 1,
   "tentativasEntrada": 1,
-  "recuperacoes": 1,
+  "recuperacoes": 0,
   "reaproveitadas": 0,
   "equipesLidas": 0,
   "canceladasPuladas": 0,
@@ -45,22 +45,14 @@
  },
  "tempos": {
   "visualizar": 0,
-  "login": 9807,
+  "login": 9080,
   "dias": {
    "02/01/2027": 7258,
-   "03/01/2027": 60443,
-   "01/01/2027": 14967
+   "03/01/2027": 14983,
+   "01/01/2027": 14986
   },
-  "total": 92528
+  "total": 46359
  },
  "pdfsSeparados": true,
- "falhasSeguidas": 0,
- "pdfs": {
-  "em": "2027-01-02T04:18:02.005Z",
-  "ms": 50,
-  "feitos": 0,
-  "erros": 0,
-  "faltam": 0
- },
- "pdfsEm": "2027-01-02T04:18:02.005Z"
+ "falhasSeguidas": 0
 }
