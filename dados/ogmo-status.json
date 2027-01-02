@@ -1,14 +1,14 @@
 {
  "ok": true,
  "erro": "",
- "atualizado": "2027-01-02T05:45:46.819Z",
- "ultimoSucesso": "2027-01-02T05:45:46.819Z",
+ "atualizado": "2027-01-02T07:15:52.260Z",
+ "ultimoSucesso": "2027-01-02T07:15:52.260Z",
  "total": 0,
  "dias": [
   {
    "data": "01/01/2027",
    "n": 0,
-   "erro": ""
+   "erro": "O site do OGMO devolveu uma página em branco (tela de requisições)."
   },
   {
    "data": "02/01/2027",
@@ -45,22 +45,14 @@
  },
  "tempos": {
   "visualizar": 0,
-  "login": 9080,
+  "login": 9721,
   "dias": {
-   "02/01/2027": 7258,
-   "03/01/2027": 14983,
-   "01/01/2027": 14986
+   "02/01/2027": 7240,
+   "03/01/2027": 14944,
+   "01/01/2027": 69975
   },
-  "total": 46359
+  "total": 101913
  },
  "pdfsSeparados": true,
- "falhasSeguidas": 0,
- "pdfs": {
-  "em": "2027-01-02T05:47:25.105Z",
-  "ms": 46,
-  "feitos": 0,
-  "erros": 0,
-  "faltam": 0
- },
- "pdfsEm": "2027-01-02T05:47:25.105Z"
+ "falhasSeguidas": 0
 }
